@@ -1,21 +1,6 @@
 {
-  "generated_at": "2026-11-28T11:21:13.313738Z",
+  "generated_at": "2026-11-28T19:33:10.112251Z",
   "predictions": [
-    {
-      "id": 565876,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "FC Schalke 04 vs Borussia Dortmund",
-      "home_team": "FC Schalke 04",
-      "away_team": "Borussia Dortmund",
-      "home_team_id": 6,
-      "away_team_id": 4,
-      "league": "Bundesliga",
-      "comp_code": "BL1",
-      "kickoff": "2026-12-06T14:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
     {
       "id": 575423,
       "sport": "Football",
@@ -47,6 +32,21 @@
       "locked": true
     },
     {
+      "id": 565876,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "FC Schalke 04 vs Borussia Dortmund",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Dortmund",
+      "home_team_id": 6,
+      "away_team_id": 4,
+      "league": "Bundesliga",
+      "comp_code": "BL1",
+      "kickoff": "2026-12-06T14:30:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
       "id": 560660,
       "sport": "Football",
       "icon": "\u26bd",
@@ -58,21 +58,6 @@
       "league": "Premier League",
       "comp_code": "PL",
       "kickoff": "2026-11-29T14:05:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 558812,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Telstar 1963 vs FC Groningen",
-      "home_team": "Telstar 1963",
-      "away_team": "FC Groningen",
-      "home_team_id": 1912,
-      "away_team_id": 677,
-      "league": "Eredivisie",
-      "comp_code": "DED",
-      "kickoff": "2026-12-04T19:00:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -152,6 +137,21 @@
       "locked": true
     },
     {
+      "id": 558812,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Telstar 1963 vs FC Groningen",
+      "home_team": "Telstar 1963",
+      "away_team": "FC Groningen",
+      "home_team_id": 1912,
+      "away_team_id": 677,
+      "league": "Eredivisie",
+      "comp_code": "DED",
+      "kickoff": "2026-12-04T19:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
       "id": 558816,
       "sport": "Football",
       "icon": "\u26bd",
@@ -163,21 +163,6 @@
       "league": "Eredivisie",
       "comp_code": "DED",
       "kickoff": "2026-12-05T15:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 558826,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "PSV vs Go Ahead Eagles",
-      "home_team": "PSV",
-      "away_team": "Go Ahead Eagles",
-      "home_team_id": 674,
-      "away_team_id": 718,
-      "league": "Eredivisie",
-      "comp_code": "DED",
-      "kickoff": "2026-11-28T17:45:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -208,21 +193,6 @@
       "league": "Primera Division",
       "comp_code": "PD",
       "kickoff": "2026-11-28T20:00:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 565882,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "FC Bayern M\u00fcnchen vs SC Paderborn 07",
-      "home_team": "FC Bayern M\u00fcnchen",
-      "away_team": "SC Paderborn 07",
-      "home_team_id": 5,
-      "away_team_id": 29,
-      "league": "Bundesliga",
-      "comp_code": "BL1",
-      "kickoff": "2026-12-04T19:30:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -286,17 +256,46 @@
       "locked": true
     },
     {
-      "id": 561996,
+      "id": 558490,
       "sport": "Football",
       "icon": "\u26bd",
-      "match": "Birmingham City FC vs Watford FC",
-      "home_team": "Birmingham City FC",
-      "away_team": "Watford FC",
-      "home_team_id": 332,
-      "away_team_id": 346,
-      "league": "Championship",
-      "comp_code": "ELC",
-      "kickoff": "2026-12-08T20:00:00Z",
+      "match": "Como 1907 vs Bologna FC 1909",
+      "home_team": "Como 1907",
+      "away_team": "Bologna FC 1909",
+      "home_team_id": 7397,
+      "away_team_id": 103,
+      "league": "Serie A",
+      "comp_code": "SA",
+      "kickoff": "2026-12-12T19:45:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 567363,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Gil Vicente FC vs GD Estoril Praia",
+      "home_team": "Gil Vicente FC",
+      "away_team": "GD Estoril Praia",
+      "home_team_id": 5533,
+      "away_team_id": 582,
+      "league": "Primeira Liga",
+      "comp_code": "PPL",
+      "kickoff": "2026-11-29T18:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": "bb-21718236",
+      "sport": "Basketball",
+      "icon": "\ud83c\udfc0",
+      "match": "Boston Celtics vs Charlotte Hornets",
+      "home_team": "Boston Celtics",
+      "away_team": "Charlotte Hornets",
+      "home_team_id": 2,
+      "away_team_id": 4,
+      "league": "NBA",
+      "kickoff": "2026-12-02",
       "has_pick": true,
       "locked": true
     }
@@ -307,16 +306,16 @@
       "locked": true,
       "legs": [
         {
-          "id": 565876,
-          "icon": "\u26bd",
-          "match": "FC Schalke 04 vs Borussia Dortmund",
-          "meta": "Bundesliga"
-        },
-        {
           "id": 575423,
           "icon": "\u26bd",
           "match": "\u0160K Slovan Bratislava vs FK Shakhtar Donetsk",
           "meta": "UEFA Champions League"
+        },
+        {
+          "id": 564779,
+          "icon": "\u26bd",
+          "match": "M\u00e1laga CF vs FC Barcelona",
+          "meta": "Primera Division"
         }
       ]
     },
@@ -325,10 +324,10 @@
       "locked": true,
       "legs": [
         {
-          "id": 564779,
+          "id": 565876,
           "icon": "\u26bd",
-          "match": "M\u00e1laga CF vs FC Barcelona",
-          "meta": "Primera Division"
+          "match": "FC Schalke 04 vs Borussia Dortmund",
+          "meta": "Bundesliga"
         },
         {
           "id": 560660,
@@ -337,10 +336,10 @@
           "meta": "Premier League"
         },
         {
-          "id": 558812,
+          "id": 565879,
           "icon": "\u26bd",
-          "match": "Telstar 1963 vs FC Groningen",
-          "meta": "Eredivisie"
+          "match": "RB Leipzig vs 1. FSV Mainz 05",
+          "meta": "Bundesliga"
         }
       ]
     }
