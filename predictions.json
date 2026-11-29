@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:00:56.138028Z",
+  "generated_at": "2026-11-29T11:28:57.871324Z",
   "predictions": [
     {
       "id": 575423,
@@ -62,6 +62,21 @@
       "locked": true
     },
     {
+      "id": 558812,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Telstar 1963 vs FC Groningen",
+      "home_team": "Telstar 1963",
+      "away_team": "FC Groningen",
+      "home_team_id": 1912,
+      "away_team_id": 677,
+      "league": "Eredivisie",
+      "comp_code": "DED",
+      "kickoff": "2026-12-04T19:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
       "id": 565879,
       "sport": "Football",
       "icon": "\u26bd",
@@ -107,36 +122,6 @@
       "locked": true
     },
     {
-      "id": 558803,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "FC Groningen vs Feyenoord Rotterdam",
-      "home_team": "FC Groningen",
-      "away_team": "Feyenoord Rotterdam",
-      "home_team_id": 677,
-      "away_team_id": 675,
-      "league": "Eredivisie",
-      "comp_code": "DED",
-      "kickoff": "2026-12-13T13:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 558812,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Telstar 1963 vs FC Groningen",
-      "home_team": "Telstar 1963",
-      "away_team": "FC Groningen",
-      "home_team_id": 1912,
-      "away_team_id": 677,
-      "league": "Eredivisie",
-      "comp_code": "DED",
-      "kickoff": "2026-12-04T19:00:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 558816,
       "sport": "Football",
       "icon": "\u26bd",
@@ -148,6 +133,21 @@
       "league": "Eredivisie",
       "comp_code": "DED",
       "kickoff": "2026-12-05T15:30:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 558803,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "FC Groningen vs Feyenoord Rotterdam",
+      "home_team": "FC Groningen",
+      "away_team": "Feyenoord Rotterdam",
+      "home_team_id": 677,
+      "away_team_id": 675,
+      "league": "Eredivisie",
+      "comp_code": "DED",
+      "kickoff": "2026-12-13T13:30:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -212,20 +212,6 @@
       "locked": true
     },
     {
-      "id": "bb-21718250",
-      "sport": "Basketball",
-      "icon": "\ud83c\udfc0",
-      "match": "Memphis Grizzlies vs Milwaukee Bucks",
-      "home_team": "Memphis Grizzlies",
-      "away_team": "Milwaukee Bucks",
-      "home_team_id": 15,
-      "away_team_id": 17,
-      "league": "NBA",
-      "kickoff": "2026-12-12",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 560685,
       "sport": "Football",
       "icon": "\u26bd",
@@ -267,6 +253,20 @@
       "league": "Primera Division",
       "comp_code": "PD",
       "kickoff": "2026-11-30T20:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": "bb-21718250",
+      "sport": "Basketball",
+      "icon": "\ud83c\udfc0",
+      "match": "Memphis Grizzlies vs Milwaukee Bucks",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Milwaukee Bucks",
+      "home_team_id": 15,
+      "away_team_id": 17,
+      "league": "NBA",
+      "kickoff": "2026-12-12",
       "has_pick": true,
       "locked": true
     },
@@ -337,10 +337,10 @@
           "meta": "Premier League"
         },
         {
-          "id": 565879,
+          "id": 558812,
           "icon": "\u26bd",
-          "match": "RB Leipzig vs 1. FSV Mainz 05",
-          "meta": "Bundesliga"
+          "match": "Telstar 1963 vs FC Groningen",
+          "meta": "Eredivisie"
         }
       ]
     }

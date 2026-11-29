@@ -6153,13 +6153,6 @@
   "558812": {
     "home_recent": [
       {
-        "date": "2026-11-28",
-        "opponent": "SBV Excelsior",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
         "date": "2026-11-21",
         "opponent": "PEC Zwolle",
         "venue": "H",
@@ -6185,6 +6178,13 @@
         "opponent": "Go Ahead Eagles",
         "venue": "A",
         "score": "2-3",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "Feyenoord Rotterdam",
+        "venue": "H",
+        "score": "3-4",
         "result": "L"
       }
     ],
@@ -8694,6 +8694,13 @@
   "558501": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Parma Calcio 1913",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      },
+      {
         "date": "2026-11-22",
         "opponent": "AC Milan",
         "venue": "A",
@@ -8720,16 +8727,16 @@
         "venue": "H",
         "score": "5-1",
         "result": "W"
-      },
-      {
-        "date": "2026-10-25",
-        "opponent": "Atalanta BC",
-        "venue": "A",
-        "score": "4-4",
-        "result": "D"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-11-28",
+        "opponent": "Genoa CFC",
+        "venue": "H",
+        "score": "4-0",
+        "result": "W"
+      },
       {
         "date": "2026-11-22",
         "opponent": "Atalanta BC",
@@ -8756,13 +8763,6 @@
         "opponent": "Venezia FC",
         "venue": "A",
         "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-25",
-        "opponent": "ACF Fiorentina",
-        "venue": "H",
-        "score": "2-1",
         "result": "W"
       }
     ],
@@ -9002,13 +9002,6 @@
   "558817": {
     "home_recent": [
       {
-        "date": "2026-11-28",
-        "opponent": "SC Cambuur-Leeuwarden",
-        "venue": "A",
-        "score": "2-2",
-        "result": "D"
-      },
-      {
         "date": "2026-11-22",
         "opponent": "AZ",
         "venue": "H",
@@ -9035,6 +9028,13 @@
         "venue": "H",
         "score": "1-2",
         "result": "L"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "Willem II Tilburg",
+        "venue": "H",
+        "score": "3-2",
+        "result": "W"
       }
     ],
     "away_recent": [
@@ -9193,13 +9193,6 @@
     ],
     "away_recent": [
       {
-        "date": "2026-11-28",
-        "opponent": "Go Ahead Eagles",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
-      },
-      {
         "date": "2026-11-21",
         "opponent": "NEC",
         "venue": "A",
@@ -9226,6 +9219,13 @@
         "venue": "H",
         "score": "1-1",
         "result": "D"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "ADO Den Haag",
+        "venue": "A",
+        "score": "1-2",
+        "result": "L"
       }
     ],
     "h2h": null
@@ -9963,13 +9963,6 @@
     ],
     "away_recent": [
       {
-        "date": "2026-11-28",
-        "opponent": "Sparta Rotterdam",
-        "venue": "H",
-        "score": "2-2",
-        "result": "D"
-      },
-      {
         "date": "2026-11-21",
         "opponent": "FC Utrecht",
         "venue": "A",
@@ -9996,12 +9989,26 @@
         "venue": "A",
         "score": "6-1",
         "result": "W"
+      },
+      {
+        "date": "2026-10-18",
+        "opponent": "AZ",
+        "venue": "H",
+        "score": "2-2",
+        "result": "D"
       }
     ],
     "h2h": null
   },
   "558499": {
     "home_recent": [
+      {
+        "date": "2026-11-28",
+        "opponent": "FC Internazionale Milano",
+        "venue": "A",
+        "score": "0-4",
+        "result": "L"
+      },
       {
         "date": "2026-11-22",
         "opponent": "US Sassuolo Calcio",
@@ -10029,16 +10036,16 @@
         "venue": "H",
         "score": "2-0",
         "result": "W"
-      },
-      {
-        "date": "2026-10-25",
-        "opponent": "Venezia FC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-11-28",
+        "opponent": "SS Lazio",
+        "venue": "H",
+        "score": "1-2",
+        "result": "L"
+      },
       {
         "date": "2026-11-21",
         "opponent": "SSC Napoli",
@@ -10066,13 +10073,6 @@
         "venue": "H",
         "score": "1-3",
         "result": "L"
-      },
-      {
-        "date": "2026-10-23",
-        "opponent": "AC Monza",
-        "venue": "H",
-        "score": "3-2",
-        "result": "W"
       }
     ],
     "h2h": null
@@ -10311,13 +10311,6 @@
   "558818": {
     "home_recent": [
       {
-        "date": "2026-11-28",
-        "opponent": "PSV",
-        "venue": "A",
-        "score": "0-4",
-        "result": "L"
-      },
-      {
         "date": "2026-11-22",
         "opponent": "Fortuna Sittard",
         "venue": "H",
@@ -10344,6 +10337,13 @@
         "venue": "H",
         "score": "3-2",
         "result": "W"
+      },
+      {
+        "date": "2026-10-18",
+        "opponent": "PEC Zwolle",
+        "venue": "A",
+        "score": "1-4",
+        "result": "L"
       }
     ],
     "away_recent": [
@@ -10542,6 +10542,13 @@
   "558504": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Torino FC",
+        "venue": "A",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
         "date": "2026-11-21",
         "opponent": "US Lecce",
         "venue": "H",
@@ -10567,13 +10574,6 @@
         "opponent": "US Sassuolo Calcio",
         "venue": "A",
         "score": "6-2",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "Parma Calcio 1913",
-        "venue": "H",
-        "score": "2-1",
         "result": "W"
       }
     ],
@@ -11041,13 +11041,6 @@
     ],
     "away_recent": [
       {
-        "date": "2026-11-28",
-        "opponent": "Telstar 1963",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
         "date": "2026-11-21",
         "opponent": "Feyenoord Rotterdam",
         "venue": "A",
@@ -11073,6 +11066,13 @@
         "opponent": "Fortuna Sittard",
         "venue": "A",
         "score": "0-1",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-16",
+        "opponent": "SC Heerenveen",
+        "venue": "A",
+        "score": "0-4",
         "result": "L"
       }
     ],
@@ -11580,6 +11580,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Frosinone Calcio",
+        "venue": "A",
+        "score": "0-3",
+        "result": "L"
+      },
+      {
         "date": "2026-11-21",
         "opponent": "AS Roma",
         "venue": "H",
@@ -11606,13 +11613,6 @@
         "venue": "H",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "SS Lazio",
-        "venue": "A",
-        "score": "1-2",
-        "result": "L"
       }
     ],
     "h2h": null
@@ -14660,6 +14660,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Parma Calcio 1913",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      },
+      {
         "date": "2026-11-22",
         "opponent": "AC Milan",
         "venue": "A",
@@ -14686,13 +14693,6 @@
         "venue": "H",
         "score": "5-1",
         "result": "W"
-      },
-      {
-        "date": "2026-10-25",
-        "opponent": "Atalanta BC",
-        "venue": "A",
-        "score": "4-4",
-        "result": "D"
       }
     ],
     "h2h": null
@@ -17124,13 +17124,6 @@
     ],
     "away_recent": [
       {
-        "date": "2026-11-28",
-        "opponent": "PSV",
-        "venue": "A",
-        "score": "0-4",
-        "result": "L"
-      },
-      {
         "date": "2026-11-22",
         "opponent": "Fortuna Sittard",
         "venue": "H",
@@ -17157,6 +17150,13 @@
         "venue": "H",
         "score": "3-2",
         "result": "W"
+      },
+      {
+        "date": "2026-10-18",
+        "opponent": "PEC Zwolle",
+        "venue": "A",
+        "score": "1-4",
+        "result": "L"
       }
     ],
     "h2h": null
@@ -17740,13 +17740,6 @@
     ],
     "away_recent": [
       {
-        "date": "2026-11-28",
-        "opponent": "Telstar 1963",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
         "date": "2026-11-21",
         "opponent": "Feyenoord Rotterdam",
         "venue": "A",
@@ -17772,6 +17765,13 @@
         "opponent": "Fortuna Sittard",
         "venue": "A",
         "score": "0-1",
+        "result": "L"
+      },
+      {
+        "date": "2026-10-16",
+        "opponent": "SC Heerenveen",
+        "venue": "A",
+        "score": "0-4",
         "result": "L"
       }
     ],
@@ -17857,13 +17857,6 @@
   "558805": {
     "home_recent": [
       {
-        "date": "2026-11-28",
-        "opponent": "Go Ahead Eagles",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
-      },
-      {
         "date": "2026-11-21",
         "opponent": "NEC",
         "venue": "A",
@@ -17890,16 +17883,16 @@
         "venue": "H",
         "score": "1-1",
         "result": "D"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "ADO Den Haag",
+        "venue": "A",
+        "score": "1-2",
+        "result": "L"
       }
     ],
     "away_recent": [
-      {
-        "date": "2026-11-28",
-        "opponent": "SBV Excelsior",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      },
       {
         "date": "2026-11-21",
         "opponent": "PEC Zwolle",
@@ -17927,12 +17920,26 @@
         "venue": "A",
         "score": "2-3",
         "result": "L"
+      },
+      {
+        "date": "2026-10-17",
+        "opponent": "Feyenoord Rotterdam",
+        "venue": "H",
+        "score": "3-4",
+        "result": "L"
       }
     ],
     "h2h": null
   },
   "558498": {
     "home_recent": [
+      {
+        "date": "2026-11-28",
+        "opponent": "Torino FC",
+        "venue": "A",
+        "score": "2-1",
+        "result": "W"
+      },
       {
         "date": "2026-11-21",
         "opponent": "US Lecce",
@@ -17959,13 +17966,6 @@
         "opponent": "US Sassuolo Calcio",
         "venue": "A",
         "score": "6-2",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "Parma Calcio 1913",
-        "venue": "H",
-        "score": "2-1",
         "result": "W"
       }
     ],
@@ -18473,6 +18473,13 @@
   "558495": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Genoa CFC",
+        "venue": "H",
+        "score": "4-0",
+        "result": "W"
+      },
+      {
         "date": "2026-11-22",
         "opponent": "Atalanta BC",
         "venue": "A",
@@ -18499,16 +18506,16 @@
         "venue": "A",
         "score": "2-0",
         "result": "W"
-      },
-      {
-        "date": "2026-10-25",
-        "opponent": "ACF Fiorentina",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-11-28",
+        "opponent": "SS Lazio",
+        "venue": "H",
+        "score": "1-2",
+        "result": "L"
+      },
       {
         "date": "2026-11-21",
         "opponent": "SSC Napoli",
@@ -18536,13 +18543,6 @@
         "venue": "H",
         "score": "1-3",
         "result": "L"
-      },
-      {
-        "date": "2026-10-23",
-        "opponent": "AC Monza",
-        "venue": "H",
-        "score": "3-2",
-        "result": "W"
       }
     ],
     "h2h": null
@@ -19320,6 +19320,13 @@
   "558493": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Frosinone Calcio",
+        "venue": "A",
+        "score": "0-3",
+        "result": "L"
+      },
+      {
         "date": "2026-11-21",
         "opponent": "AS Roma",
         "venue": "H",
@@ -19346,13 +19353,6 @@
         "venue": "H",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-10-24",
-        "opponent": "SS Lazio",
-        "venue": "A",
-        "score": "1-2",
-        "result": "L"
       }
     ],
     "away_recent": [
@@ -19742,13 +19742,6 @@
     ],
     "away_recent": [
       {
-        "date": "2026-11-28",
-        "opponent": "Sparta Rotterdam",
-        "venue": "H",
-        "score": "2-2",
-        "result": "D"
-      },
-      {
         "date": "2026-11-21",
         "opponent": "FC Utrecht",
         "venue": "A",
@@ -19775,6 +19768,13 @@
         "venue": "A",
         "score": "6-1",
         "result": "W"
+      },
+      {
+        "date": "2026-10-18",
+        "opponent": "AZ",
+        "venue": "H",
+        "score": "2-2",
+        "result": "D"
       }
     ],
     "h2h": null
@@ -21124,6 +21124,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Milwaukee Bucks",
+        "venue": "A",
+        "score": "111-119",
+        "result": "L"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Minnesota Timberwolves",
         "venue": "H",
@@ -21150,19 +21157,19 @@
         "venue": "H",
         "score": "126-120",
         "result": "W"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Atlanta Hawks",
-        "venue": "H",
-        "score": "112-117",
-        "result": "L"
       }
     ],
     "h2h": null
   },
   "bb-21718222": {
     "home_recent": [
+      {
+        "date": "2026-11-28",
+        "opponent": "Philadelphia 76ers",
+        "venue": "H",
+        "score": "131-93",
+        "result": "W"
+      },
       {
         "date": "2026-11-25",
         "opponent": "Phoenix Suns",
@@ -21190,13 +21197,6 @@
         "venue": "A",
         "score": "119-104",
         "result": "W"
-      },
-      {
-        "date": "2026-11-16",
-        "opponent": "Miami Heat",
-        "venue": "A",
-        "score": "110-128",
-        "result": "L"
       }
     ],
     "away_recent": [
@@ -21329,6 +21329,13 @@
   "bb-21718224": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Oklahoma City Thunder",
+        "venue": "H",
+        "score": "119-111",
+        "result": "W"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Detroit Pistons",
         "venue": "A",
@@ -21354,13 +21361,6 @@
         "opponent": "Philadelphia 76ers",
         "venue": "A",
         "score": "129-132",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-19",
-        "opponent": "Portland Trail Blazers",
-        "venue": "H",
-        "score": "114-124",
         "result": "L"
       }
     ],
@@ -21531,6 +21531,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Chicago Bulls",
+        "venue": "A",
+        "score": "107-108",
+        "result": "L"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Philadelphia 76ers",
         "venue": "H",
@@ -21557,13 +21564,6 @@
         "venue": "A",
         "score": "119-128",
         "result": "L"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Houston Rockets",
-        "venue": "H",
-        "score": "104-119",
-        "result": "L"
       }
     ],
     "h2h": {
@@ -21581,6 +21581,13 @@
   },
   "bb-21718227": {
     "home_recent": [
+      {
+        "date": "2026-11-28",
+        "opponent": "Houston Rockets",
+        "venue": "A",
+        "score": "93-131",
+        "result": "L"
+      },
       {
         "date": "2026-11-27",
         "opponent": "Indiana Pacers",
@@ -21607,13 +21614,6 @@
         "opponent": "Milwaukee Bucks",
         "venue": "H",
         "score": "132-129",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Orlando Magic",
-        "venue": "A",
-        "score": "121-116",
         "result": "W"
       }
     ],
@@ -21747,6 +21747,13 @@
   "bb-21718229": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Indiana Pacers",
+        "venue": "H",
+        "score": "108-107",
+        "result": "W"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Charlotte Hornets",
         "venue": "A",
@@ -21773,13 +21780,6 @@
         "venue": "H",
         "score": "94-98",
         "result": "L"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Brooklyn Nets",
-        "venue": "A",
-        "score": "137-107",
-        "result": "W"
       }
     ],
     "away_recent": [
@@ -21842,6 +21842,13 @@
   "bb-21718230": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Philadelphia 76ers",
+        "venue": "H",
+        "score": "131-93",
+        "result": "W"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Phoenix Suns",
         "venue": "H",
@@ -21868,13 +21875,6 @@
         "venue": "A",
         "score": "119-104",
         "result": "W"
-      },
-      {
-        "date": "2026-11-16",
-        "opponent": "Miami Heat",
-        "venue": "A",
-        "score": "110-128",
-        "result": "L"
       }
     ],
     "away_recent": [
@@ -22256,6 +22256,13 @@
   "bb-21718235": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Houston Rockets",
+        "venue": "A",
+        "score": "93-131",
+        "result": "L"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Indiana Pacers",
         "venue": "A",
@@ -22281,13 +22288,6 @@
         "opponent": "Milwaukee Bucks",
         "venue": "H",
         "score": "132-129",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Orlando Magic",
-        "venue": "A",
-        "score": "121-116",
         "result": "W"
       }
     ],
@@ -22498,6 +22498,13 @@
   "bb-21718238": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Oklahoma City Thunder",
+        "venue": "H",
+        "score": "119-111",
+        "result": "W"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Detroit Pistons",
         "venue": "A",
@@ -22523,13 +22530,6 @@
         "opponent": "Philadelphia 76ers",
         "venue": "A",
         "score": "129-132",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-19",
-        "opponent": "Portland Trail Blazers",
-        "venue": "H",
-        "score": "114-124",
         "result": "L"
       }
     ],
@@ -22663,6 +22663,13 @@
   "bb-21718241": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Milwaukee Bucks",
+        "venue": "A",
+        "score": "111-119",
+        "result": "L"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Minnesota Timberwolves",
         "venue": "H",
@@ -22689,13 +22696,6 @@
         "venue": "H",
         "score": "126-120",
         "result": "W"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Atlanta Hawks",
-        "venue": "H",
-        "score": "112-117",
-        "result": "L"
       }
     ],
     "away_recent": [
@@ -22953,6 +22953,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Chicago Bulls",
+        "venue": "A",
+        "score": "107-108",
+        "result": "L"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Philadelphia 76ers",
         "venue": "H",
@@ -22978,13 +22985,6 @@
         "opponent": "Cleveland Cavaliers",
         "venue": "A",
         "score": "119-128",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Houston Rockets",
-        "venue": "H",
-        "score": "104-119",
         "result": "L"
       }
     ],
@@ -23158,6 +23158,13 @@
   "bb-21718246": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Indiana Pacers",
+        "venue": "H",
+        "score": "108-107",
+        "result": "W"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Charlotte Hornets",
         "venue": "A",
@@ -23184,13 +23191,6 @@
         "venue": "H",
         "score": "94-98",
         "result": "L"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Brooklyn Nets",
-        "venue": "A",
-        "score": "137-107",
-        "result": "W"
       }
     ],
     "away_recent": [
@@ -23378,6 +23378,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Houston Rockets",
+        "venue": "A",
+        "score": "93-131",
+        "result": "L"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Indiana Pacers",
         "venue": "A",
@@ -23403,13 +23410,6 @@
         "opponent": "Milwaukee Bucks",
         "venue": "H",
         "score": "132-129",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Orlando Magic",
-        "venue": "A",
-        "score": "121-116",
         "result": "W"
       }
     ],
@@ -23689,6 +23689,13 @@
   "bb-24975406": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Philadelphia 76ers",
+        "venue": "H",
+        "score": "131-93",
+        "result": "W"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Phoenix Suns",
         "venue": "H",
@@ -23715,13 +23722,6 @@
         "venue": "A",
         "score": "119-104",
         "result": "W"
-      },
-      {
-        "date": "2026-11-16",
-        "opponent": "Miami Heat",
-        "venue": "A",
-        "score": "110-128",
-        "result": "L"
       }
     ],
     "away_recent": [
@@ -23821,6 +23821,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Oklahoma City Thunder",
+        "venue": "H",
+        "score": "119-111",
+        "result": "W"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Detroit Pistons",
         "venue": "A",
@@ -23846,13 +23853,6 @@
         "opponent": "Philadelphia 76ers",
         "venue": "A",
         "score": "129-132",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-19",
-        "opponent": "Portland Trail Blazers",
-        "venue": "H",
-        "score": "114-124",
         "result": "L"
       }
     ],
@@ -24103,6 +24103,13 @@
   "bb-24975411": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Milwaukee Bucks",
+        "venue": "A",
+        "score": "111-119",
+        "result": "L"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Minnesota Timberwolves",
         "venue": "H",
@@ -24129,13 +24136,6 @@
         "venue": "H",
         "score": "126-120",
         "result": "W"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Atlanta Hawks",
-        "venue": "H",
-        "score": "112-117",
-        "result": "L"
       }
     ],
     "away_recent": [
@@ -24257,6 +24257,13 @@
   "bb-24975413": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Chicago Bulls",
+        "venue": "A",
+        "score": "107-108",
+        "result": "L"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Philadelphia 76ers",
         "venue": "H",
@@ -24282,13 +24289,6 @@
         "opponent": "Cleveland Cavaliers",
         "venue": "A",
         "score": "119-128",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Houston Rockets",
-        "venue": "H",
-        "score": "104-119",
         "result": "L"
       }
     ],
@@ -24422,6 +24422,13 @@
   "bb-24975415": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Indiana Pacers",
+        "venue": "H",
+        "score": "108-107",
+        "result": "W"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Charlotte Hornets",
         "venue": "A",
@@ -24448,13 +24455,6 @@
         "venue": "H",
         "score": "94-98",
         "result": "L"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Brooklyn Nets",
-        "venue": "A",
-        "score": "137-107",
-        "result": "W"
       }
     ],
     "away_recent": [
@@ -24719,6 +24719,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Indiana Pacers",
+        "venue": "H",
+        "score": "108-107",
+        "result": "W"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Charlotte Hornets",
         "venue": "A",
@@ -24745,13 +24752,6 @@
         "venue": "H",
         "score": "94-98",
         "result": "L"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Brooklyn Nets",
-        "venue": "A",
-        "score": "137-107",
-        "result": "W"
       }
     ],
     "h2h": null
@@ -24796,6 +24796,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Chicago Bulls",
+        "venue": "A",
+        "score": "107-108",
+        "result": "L"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Philadelphia 76ers",
         "venue": "H",
@@ -24821,13 +24828,6 @@
         "opponent": "Cleveland Cavaliers",
         "venue": "A",
         "score": "119-128",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Houston Rockets",
-        "venue": "H",
-        "score": "104-119",
         "result": "L"
       }
     ],
@@ -25023,6 +25023,13 @@
   "bb-24975422": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Oklahoma City Thunder",
+        "venue": "H",
+        "score": "119-111",
+        "result": "W"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Detroit Pistons",
         "venue": "A",
@@ -25048,13 +25055,6 @@
         "opponent": "Philadelphia 76ers",
         "venue": "A",
         "score": "129-132",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-19",
-        "opponent": "Portland Trail Blazers",
-        "venue": "H",
-        "score": "114-124",
         "result": "L"
       }
     ],
@@ -25155,6 +25155,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Milwaukee Bucks",
+        "venue": "A",
+        "score": "111-119",
+        "result": "L"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Minnesota Timberwolves",
         "venue": "H",
@@ -25181,13 +25188,6 @@
         "venue": "H",
         "score": "126-120",
         "result": "W"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Atlanta Hawks",
-        "venue": "H",
-        "score": "112-117",
-        "result": "L"
       }
     ],
     "h2h": {
@@ -25510,6 +25510,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Philadelphia 76ers",
+        "venue": "H",
+        "score": "131-93",
+        "result": "W"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Phoenix Suns",
         "venue": "H",
@@ -25536,13 +25543,6 @@
         "venue": "A",
         "score": "119-104",
         "result": "W"
-      },
-      {
-        "date": "2026-11-16",
-        "opponent": "Miami Heat",
-        "venue": "A",
-        "score": "110-128",
-        "result": "L"
       }
     ],
     "h2h": {
@@ -25598,6 +25598,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Oklahoma City Thunder",
+        "venue": "H",
+        "score": "119-111",
+        "result": "W"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Detroit Pistons",
         "venue": "A",
@@ -25623,13 +25630,6 @@
         "opponent": "Philadelphia 76ers",
         "venue": "A",
         "score": "129-132",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-19",
-        "opponent": "Portland Trail Blazers",
-        "venue": "H",
-        "score": "114-124",
         "result": "L"
       }
     ],
@@ -25733,6 +25733,13 @@
   "bb-21718252": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Houston Rockets",
+        "venue": "A",
+        "score": "93-131",
+        "result": "L"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Indiana Pacers",
         "venue": "A",
@@ -25758,13 +25765,6 @@
         "opponent": "Milwaukee Bucks",
         "venue": "H",
         "score": "132-129",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Orlando Magic",
-        "venue": "A",
-        "score": "121-116",
         "result": "W"
       }
     ],
@@ -26316,6 +26316,13 @@
   "bb-21718259": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Milwaukee Bucks",
+        "venue": "A",
+        "score": "111-119",
+        "result": "L"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Minnesota Timberwolves",
         "venue": "H",
@@ -26342,13 +26349,6 @@
         "venue": "H",
         "score": "126-120",
         "result": "W"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Atlanta Hawks",
-        "venue": "H",
-        "score": "112-117",
-        "result": "L"
       }
     ],
     "away_recent": [
@@ -26393,6 +26393,13 @@
   "bb-21718260": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Chicago Bulls",
+        "venue": "A",
+        "score": "107-108",
+        "result": "L"
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Philadelphia 76ers",
         "venue": "H",
@@ -26418,13 +26425,6 @@
         "opponent": "Cleveland Cavaliers",
         "venue": "A",
         "score": "119-128",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Houston Rockets",
-        "venue": "H",
-        "score": "104-119",
         "result": "L"
       }
     ],
@@ -26470,6 +26470,13 @@
   "bb-21718261": {
     "home_recent": [
       {
+        "date": "2026-11-28",
+        "opponent": "Indiana Pacers",
+        "venue": "H",
+        "score": "108-107",
+        "result": "W"
+      },
+      {
         "date": "2026-11-25",
         "opponent": "Charlotte Hornets",
         "venue": "A",
@@ -26496,16 +26503,16 @@
         "venue": "H",
         "score": "94-98",
         "result": "L"
-      },
-      {
-        "date": "2026-11-18",
-        "opponent": "Brooklyn Nets",
-        "venue": "A",
-        "score": "137-107",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-11-28",
+        "opponent": "Philadelphia 76ers",
+        "venue": "H",
+        "score": "131-93",
+        "result": "W"
+      },
       {
         "date": "2026-11-25",
         "opponent": "Phoenix Suns",
@@ -26533,13 +26540,6 @@
         "venue": "A",
         "score": "119-104",
         "result": "W"
-      },
-      {
-        "date": "2026-11-16",
-        "opponent": "Miami Heat",
-        "venue": "A",
-        "score": "110-128",
-        "result": "L"
       }
     ],
     "h2h": null

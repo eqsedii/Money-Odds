@@ -2,6 +2,16 @@
   "total_analyzed_since_start": 1447,
   "history": [
     {
+      "date": "2026-11-15",
+      "id": 555101,
+      "sport": "Football",
+      "match": "Botafogo FR vs EC Bahia",
+      "league": "Campeonato Brasileiro S\u00e9rie A",
+      "pick": "BTTS - Yes",
+      "result": "win",
+      "final_score": "1-2"
+    },
+    {
       "date": "2026-11-14",
       "id": 561968,
       "sport": "Football",
@@ -400,6 +410,36 @@
       "pick": "Vit\u00f3ria SC Win",
       "result": "loss",
       "final_score": "1-1"
+    },
+    {
+      "date": "2026-11-14",
+      "id": "bb-21718206",
+      "sport": "Basketball",
+      "match": "Chicago Bulls vs Indiana Pacers",
+      "league": "NBA",
+      "pick": "Indiana Pacers Win",
+      "result": "loss",
+      "final_score": "108-107"
+    },
+    {
+      "date": "2026-11-14",
+      "id": "bb-21718207",
+      "sport": "Basketball",
+      "match": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "league": "NBA",
+      "pick": "Oklahoma City Thunder Win",
+      "result": "loss",
+      "final_score": "119-111"
+    },
+    {
+      "date": "2026-11-14",
+      "id": "bb-21718208",
+      "sport": "Basketball",
+      "match": "Houston Rockets vs Philadelphia 76ers",
+      "league": "NBA",
+      "pick": "Houston Rockets Win",
+      "result": "win",
+      "final_score": "131-93"
     },
     {
       "date": "2026-11-13",
@@ -4960,46 +5000,6 @@
       "pick": "Under 2.5 Goals",
       "result": "win",
       "final_score": "1-0"
-    },
-    {
-      "date": "2026-10-22",
-      "id": 555078,
-      "sport": "Football",
-      "match": "S\u00e3o Paulo FC vs SC Corinthians Paulista",
-      "league": "Campeonato Brasileiro S\u00e9rie A",
-      "pick": "S\u00e3o Paulo FC Win",
-      "result": "loss",
-      "final_score": "0-0"
-    },
-    {
-      "date": "2026-10-22",
-      "id": 555077,
-      "sport": "Football",
-      "match": "SE Palmeiras vs Clube do Remo",
-      "league": "Campeonato Brasileiro S\u00e9rie A",
-      "pick": "SE Palmeiras Win",
-      "result": "win",
-      "final_score": "6-1"
-    },
-    {
-      "date": "2026-10-21",
-      "id": 555076,
-      "sport": "Football",
-      "match": "SC Internacional vs Coritiba FBC",
-      "league": "Campeonato Brasileiro S\u00e9rie A",
-      "pick": "SC Internacional Win",
-      "result": "win",
-      "final_score": "1-0"
-    },
-    {
-      "date": "2026-10-21",
-      "id": 561925,
-      "sport": "Football",
-      "match": "Cardiff City FC vs West Ham United FC",
-      "league": "Championship",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "3-3"
     }
   ]
 }
