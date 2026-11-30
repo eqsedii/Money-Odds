@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:57:19.807315Z",
+  "generated_at": "2026-11-30T02:35:15.288517Z",
   "predictions": [
     {
       "id": 575423,
@@ -62,6 +62,21 @@
       "locked": true
     },
     {
+      "id": 564778,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "RCD Espanyol de Barcelona vs RC Celta de Vigo",
+      "home_team": "RCD Espanyol de Barcelona",
+      "away_team": "RC Celta de Vigo",
+      "home_team_id": 80,
+      "away_team_id": 558,
+      "league": "Primera Division",
+      "comp_code": "PD",
+      "kickoff": "2026-12-14T20:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
       "id": 565879,
       "sport": "Football",
       "icon": "\u26bd",
@@ -103,6 +118,36 @@
       "league": "UEFA Champions League",
       "comp_code": "CL",
       "kickoff": "2026-12-08T20:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 567382,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "FC Porto vs CF Estrela da Amadora",
+      "home_team": "FC Porto",
+      "away_team": "CF Estrela da Amadora",
+      "home_team_id": 503,
+      "away_team_id": 9136,
+      "league": "Primeira Liga",
+      "comp_code": "PPL",
+      "kickoff": "2026-12-13T20:30:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 558816,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Willem II Tilburg vs Feyenoord Rotterdam",
+      "home_team": "Willem II Tilburg",
+      "away_team": "Feyenoord Rotterdam",
+      "home_team_id": 672,
+      "away_team_id": 675,
+      "league": "Eredivisie",
+      "comp_code": "DED",
+      "kickoff": "2026-12-05T15:30:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -152,21 +197,6 @@
       "locked": true
     },
     {
-      "id": 567382,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "FC Porto vs CF Estrela da Amadora",
-      "home_team": "FC Porto",
-      "away_team": "CF Estrela da Amadora",
-      "home_team_id": 503,
-      "away_team_id": 9136,
-      "league": "Primeira Liga",
-      "comp_code": "PPL",
-      "kickoff": "2026-12-13T20:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 564763,
       "sport": "Football",
       "icon": "\u26bd",
@@ -182,21 +212,6 @@
       "locked": true
     },
     {
-      "id": 558816,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Willem II Tilburg vs Feyenoord Rotterdam",
-      "home_team": "Willem II Tilburg",
-      "away_team": "Feyenoord Rotterdam",
-      "home_team_id": 672,
-      "away_team_id": 675,
-      "league": "Eredivisie",
-      "comp_code": "DED",
-      "kickoff": "2026-12-05T15:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": "bb-21718250",
       "sport": "Basketball",
       "icon": "\ud83c\udfc0",
@@ -207,21 +222,6 @@
       "away_team_id": 17,
       "league": "NBA",
       "kickoff": "2026-12-12",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 558490,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Como 1907 vs Bologna FC 1909",
-      "home_team": "Como 1907",
-      "away_team": "Bologna FC 1909",
-      "home_team_id": 7397,
-      "away_team_id": 103,
-      "league": "Serie A",
-      "comp_code": "SA",
-      "kickoff": "2026-12-12T19:45:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -241,16 +241,17 @@
       "locked": true
     },
     {
-      "id": "bb-21718236",
-      "sport": "Basketball",
-      "icon": "\ud83c\udfc0",
-      "match": "Boston Celtics vs Charlotte Hornets",
-      "home_team": "Boston Celtics",
-      "away_team": "Charlotte Hornets",
-      "home_team_id": 2,
-      "away_team_id": 4,
-      "league": "NBA",
-      "kickoff": "2026-12-02",
+      "id": 564780,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Real Madrid CF vs CA Osasuna",
+      "home_team": "Real Madrid CF",
+      "away_team": "CA Osasuna",
+      "home_team_id": 86,
+      "away_team_id": 79,
+      "league": "Primera Division",
+      "comp_code": "PD",
+      "kickoff": "2026-12-13T20:00:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -336,10 +337,10 @@
           "meta": "UEFA Champions League"
         },
         {
-          "id": 565879,
+          "id": 564778,
           "icon": "\u26bd",
-          "match": "RB Leipzig vs 1. FSV Mainz 05",
-          "meta": "Bundesliga"
+          "match": "RCD Espanyol de Barcelona vs RC Celta de Vigo",
+          "meta": "Primera Division"
         }
       ]
     }
