@@ -432,6 +432,26 @@
       "final_score": "0-2"
     },
     {
+      "date": "2026-11-15",
+      "id": "bb-21718217",
+      "sport": "Basketball",
+      "match": "Golden State Warriors vs LA Clippers",
+      "league": "NBA",
+      "pick": "Golden State Warriors Win",
+      "result": "win",
+      "final_score": "105-103"
+    },
+    {
+      "date": "2026-11-15",
+      "id": "bb-21718218",
+      "sport": "Basketball",
+      "match": "Sacramento Kings vs Minnesota Timberwolves",
+      "league": "NBA",
+      "pick": "Minnesota Timberwolves Win",
+      "result": "win",
+      "final_score": "98-116"
+    },
+    {
       "date": "2026-11-14",
       "id": 561968,
       "sport": "Football",
@@ -4980,26 +5000,6 @@
       "pick": "FC Bayern M\u00fcnchen Win",
       "result": "win",
       "final_score": "1-2"
-    },
-    {
-      "date": "2026-10-24",
-      "id": 565853,
-      "sport": "Football",
-      "match": "SC Paderborn 07 vs Eintracht Frankfurt",
-      "league": "Bundesliga",
-      "pick": "Under 2.5 Goals",
-      "result": "loss",
-      "final_score": "2-2"
-    },
-    {
-      "date": "2026-10-24",
-      "id": 560640,
-      "sport": "Football",
-      "match": "Arsenal FC vs Hull City AFC",
-      "league": "Premier League",
-      "pick": "Arsenal FC Win",
-      "result": "win",
-      "final_score": "1-0"
     }
   ]
 }
