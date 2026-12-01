@@ -1,6 +1,126 @@
 {
-  "total_analyzed_since_start": 1463,
+  "total_analyzed_since_start": 1465,
   "history": [
+    {
+      "date": "2026-11-16",
+      "id": "bb-21718219",
+      "sport": "Basketball",
+      "match": "Charlotte Hornets vs Washington Wizards",
+      "league": "NBA",
+      "pick": "Over 220.0 Points",
+      "result": "loss",
+      "final_score": "115-103"
+    },
+    {
+      "date": "2026-11-16",
+      "id": "bb-21718220",
+      "sport": "Basketball",
+      "match": "Detroit Pistons vs Denver Nuggets",
+      "league": "NBA",
+      "pick": "Detroit Pistons Win",
+      "result": "win",
+      "final_score": "112-99"
+    },
+    {
+      "date": "2026-11-16",
+      "id": "bb-21718221",
+      "sport": "Basketball",
+      "match": "Brooklyn Nets vs Oklahoma City Thunder",
+      "league": "NBA",
+      "pick": "Oklahoma City Thunder Win",
+      "result": "win",
+      "final_score": "101-109"
+    },
+    {
+      "date": "2026-11-16",
+      "id": "bb-21718222",
+      "sport": "Basketball",
+      "match": "Houston Rockets vs Los Angeles Lakers",
+      "league": "NBA",
+      "pick": "Houston Rockets Win",
+      "result": "win",
+      "final_score": "110-105"
+    },
+    {
+      "date": "2026-11-16",
+      "id": "bb-21718223",
+      "sport": "Basketball",
+      "match": "Dallas Mavericks vs Boston Celtics",
+      "league": "NBA",
+      "pick": "Boston Celtics Win",
+      "result": "win",
+      "final_score": "101-125"
+    },
+    {
+      "date": "2026-11-16",
+      "id": "bb-21718224",
+      "sport": "Basketball",
+      "match": "Milwaukee Bucks vs San Antonio Spurs",
+      "league": "NBA",
+      "pick": "San Antonio Spurs Win",
+      "result": "loss",
+      "final_score": "132-125"
+    },
+    {
+      "date": "2026-11-16",
+      "id": "bb-21718225",
+      "sport": "Basketball",
+      "match": "Sacramento Kings vs New Orleans Pelicans",
+      "league": "NBA",
+      "pick": "Over 236.2 Points",
+      "result": "loss",
+      "final_score": "105-113"
+    },
+    {
+      "date": "2026-11-16",
+      "id": 558516,
+      "sport": "Football",
+      "match": "US Lecce vs Atalanta BC",
+      "league": "Serie A",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "1-2"
+    },
+    {
+      "date": "2026-11-16",
+      "id": 558510,
+      "sport": "Football",
+      "match": "Cagliari Calcio vs AC Milan",
+      "league": "Serie A",
+      "pick": "BTTS - No",
+      "result": "win",
+      "final_score": "0-1"
+    },
+    {
+      "date": "2026-11-16",
+      "id": 564763,
+      "sport": "Football",
+      "match": "RCD Espanyol de Barcelona vs Getafe CF",
+      "league": "Primera Division",
+      "pick": "BTTS - No",
+      "result": "win",
+      "final_score": "0-0"
+    },
+    {
+      "date": "2026-11-16",
+      "id": 567359,
+      "sport": "Football",
+      "match": "Casa Pia AC vs Sporting Clube de Braga",
+      "league": "Primeira Liga",
+      "pick": "BTTS - No",
+      "result": "loss",
+      "final_score": "1-1"
+    },
+    {
+      "date": "2026-11-16",
+      "id": 567360,
+      "sport": "Football",
+      "match": "Sport Lisboa e Benfica vs FC Famalic\u00e3o",
+      "league": "Primeira Liga",
+      "pick": "BTTS - Yes",
+      "result": "loss",
+      "final_score": "4-0"
+    },
     {
       "date": "2026-11-15",
       "id": 555101,
@@ -4880,126 +5000,6 @@
       "pick": "Over 212.4 Points",
       "result": "win",
       "final_score": "97-128"
-    },
-    {
-      "date": "2026-10-24",
-      "id": "bb-21718048",
-      "sport": "Basketball",
-      "match": "Milwaukee Bucks vs Toronto Raptors",
-      "league": "NBA",
-      "pick": "Toronto Raptors Win",
-      "result": "win",
-      "final_score": "107-121"
-    },
-    {
-      "date": "2026-10-24",
-      "id": "bb-21718049",
-      "sport": "Basketball",
-      "match": "New Orleans Pelicans vs Minnesota Timberwolves",
-      "league": "NBA",
-      "pick": "Minnesota Timberwolves Win",
-      "result": "win",
-      "final_score": "109-115"
-    },
-    {
-      "date": "2026-10-24",
-      "id": "bb-21718050",
-      "sport": "Basketball",
-      "match": "Los Angeles Lakers vs Portland Trail Blazers",
-      "league": "NBA",
-      "pick": "Portland Trail Blazers Win",
-      "result": "loss",
-      "final_score": "124-118"
-    },
-    {
-      "date": "2026-10-24",
-      "id": "bb-21718051",
-      "sport": "Basketball",
-      "match": "Sacramento Kings vs San Antonio Spurs",
-      "league": "NBA",
-      "pick": "San Antonio Spurs Win",
-      "result": "win",
-      "final_score": "109-124"
-    },
-    {
-      "date": "2026-10-24",
-      "id": 560632,
-      "sport": "Football",
-      "match": "Leeds United FC vs Tottenham Hotspur FC",
-      "league": "Premier League",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "1-0"
-    },
-    {
-      "date": "2026-10-24",
-      "id": 561933,
-      "sport": "Football",
-      "match": "Wrexham AFC vs Wolverhampton Wanderers FC",
-      "league": "Championship",
-      "pick": "BTTS - Yes",
-      "result": "win",
-      "final_score": "1-1"
-    },
-    {
-      "date": "2026-10-24",
-      "id": 561938,
-      "sport": "Football",
-      "match": "Portsmouth FC vs Stoke City FC",
-      "league": "Championship",
-      "pick": "BTTS - Yes",
-      "result": "win",
-      "final_score": "1-2"
-    },
-    {
-      "date": "2026-10-24",
-      "id": 561939,
-      "sport": "Football",
-      "match": "Bristol City FC vs Norwich City FC",
-      "league": "Championship",
-      "pick": "Under 2.5 Goals",
-      "result": "loss",
-      "final_score": "0-5"
-    },
-    {
-      "date": "2026-10-24",
-      "id": 564744,
-      "sport": "Football",
-      "match": "M\u00e1laga CF vs Real Racing Club de Santander",
-      "league": "Primera Division",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "1-2"
-    },
-    {
-      "date": "2026-10-24",
-      "id": 565848,
-      "sport": "Football",
-      "match": "RB Leipzig vs FC Augsburg",
-      "league": "Bundesliga",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "5-2"
-    },
-    {
-      "date": "2026-10-24",
-      "id": 565850,
-      "sport": "Football",
-      "match": "Borussia Dortmund vs SV 07 Elversberg",
-      "league": "Bundesliga",
-      "pick": "BTTS - No",
-      "result": "loss",
-      "final_score": "2-1"
-    },
-    {
-      "date": "2026-10-24",
-      "id": 565851,
-      "sport": "Football",
-      "match": "1. FSV Mainz 05 vs FC Bayern M\u00fcnchen",
-      "league": "Bundesliga",
-      "pick": "FC Bayern M\u00fcnchen Win",
-      "result": "win",
-      "final_score": "1-2"
     }
   ]
 }
