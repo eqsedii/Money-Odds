@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:33:57.963638Z",
+  "generated_at": "2026-12-02T00:56:56.877347Z",
   "predictions": [
     {
       "id": 575423,
@@ -227,6 +227,20 @@
       "locked": true
     },
     {
+      "id": "bb-21718289",
+      "sport": "Basketball",
+      "icon": "\ud83c\udfc0",
+      "match": "Houston Rockets vs Milwaukee Bucks",
+      "home_team": "Houston Rockets",
+      "away_team": "Milwaukee Bucks",
+      "home_team_id": 11,
+      "away_team_id": 17,
+      "league": "NBA",
+      "kickoff": "2026-12-16",
+      "has_pick": true,
+      "locked": true
+    },
+    {
       "id": 564773,
       "sport": "Football",
       "icon": "\u26bd",
@@ -282,21 +296,6 @@
       "league": "Championship",
       "comp_code": "ELC",
       "kickoff": "2026-12-13T14:00:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 564780,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Real Madrid CF vs CA Osasuna",
-      "home_team": "Real Madrid CF",
-      "away_team": "CA Osasuna",
-      "home_team_id": 86,
-      "away_team_id": 79,
-      "league": "Primera Division",
-      "comp_code": "PD",
-      "kickoff": "2026-12-13T20:00:00Z",
       "has_pick": true,
       "locked": true
     }

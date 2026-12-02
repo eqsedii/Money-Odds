@@ -1,6 +1,16 @@
 {
-  "total_analyzed_since_start": 1465,
+  "total_analyzed_since_start": 1478,
   "history": [
+    {
+      "date": "2026-11-17",
+      "id": 560668,
+      "sport": "Football",
+      "match": "Coventry City FC vs Ipswich Town FC",
+      "league": "Premier League",
+      "pick": "Over 2.5 Goals",
+      "result": "loss",
+      "final_score": "2-0"
+    },
     {
       "date": "2026-11-16",
       "id": "bb-21718219",
@@ -4990,16 +5000,6 @@
       "pick": "Dallas Mavericks Win",
       "result": "win",
       "final_score": "112-100"
-    },
-    {
-      "date": "2026-10-24",
-      "id": "bb-21718047",
-      "sport": "Basketball",
-      "match": "Memphis Grizzlies vs Oklahoma City Thunder",
-      "league": "NBA",
-      "pick": "Over 212.4 Points",
-      "result": "win",
-      "final_score": "97-128"
     }
   ]
 }
