@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:56:56.877347Z",
+  "generated_at": "2026-12-03T01:32:43.942904Z",
   "predictions": [
     {
       "id": 575423,
@@ -32,21 +32,6 @@
       "locked": true
     },
     {
-      "id": 565876,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "FC Schalke 04 vs Borussia Dortmund",
-      "home_team": "FC Schalke 04",
-      "away_team": "Borussia Dortmund",
-      "home_team_id": 6,
-      "away_team_id": 4,
-      "league": "Bundesliga",
-      "comp_code": "BL1",
-      "kickoff": "2026-12-06T14:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 564778,
       "sport": "Football",
       "icon": "\u26bd",
@@ -58,6 +43,21 @@
       "league": "Primera Division",
       "comp_code": "PD",
       "kickoff": "2026-12-14T20:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 565876,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "FC Schalke 04 vs Borussia Dortmund",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Dortmund",
+      "home_team_id": 6,
+      "away_team_id": 4,
+      "league": "Bundesliga",
+      "comp_code": "BL1",
+      "kickoff": "2026-12-06T14:30:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -227,6 +227,21 @@
       "locked": true
     },
     {
+      "id": 564780,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Real Madrid CF vs CA Osasuna",
+      "home_team": "Real Madrid CF",
+      "away_team": "CA Osasuna",
+      "home_team_id": 86,
+      "away_team_id": 79,
+      "league": "Primera Division",
+      "comp_code": "PD",
+      "kickoff": "2026-12-13T20:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
       "id": "bb-21718289",
       "sport": "Basketball",
       "icon": "\ud83c\udfc0",
@@ -271,20 +286,6 @@
       "locked": true
     },
     {
-      "id": "bb-21718250",
-      "sport": "Basketball",
-      "icon": "\ud83c\udfc0",
-      "match": "Memphis Grizzlies vs Milwaukee Bucks",
-      "home_team": "Memphis Grizzlies",
-      "away_team": "Milwaukee Bucks",
-      "home_team_id": 15,
-      "away_team_id": 17,
-      "league": "NBA",
-      "kickoff": "2026-12-12",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 562007,
       "sport": "Football",
       "icon": "\u26bd",
@@ -324,16 +325,16 @@
       "locked": true,
       "legs": [
         {
-          "id": 565876,
-          "icon": "\u26bd",
-          "match": "FC Schalke 04 vs Borussia Dortmund",
-          "meta": "Bundesliga"
-        },
-        {
           "id": 564778,
           "icon": "\u26bd",
           "match": "RCD Espanyol de Barcelona vs RC Celta de Vigo",
           "meta": "Primera Division"
+        },
+        {
+          "id": 565876,
+          "icon": "\u26bd",
+          "match": "FC Schalke 04 vs Borussia Dortmund",
+          "meta": "Bundesliga"
         },
         {
           "id": 575420,
