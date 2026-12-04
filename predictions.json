@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:32:43.942904Z",
+  "generated_at": "2026-12-04T03:58:14.632349Z",
   "predictions": [
     {
       "id": 575423,
@@ -242,20 +242,6 @@
       "locked": true
     },
     {
-      "id": "bb-21718289",
-      "sport": "Basketball",
-      "icon": "\ud83c\udfc0",
-      "match": "Houston Rockets vs Milwaukee Bucks",
-      "home_team": "Houston Rockets",
-      "away_team": "Milwaukee Bucks",
-      "home_team_id": 11,
-      "away_team_id": 17,
-      "league": "NBA",
-      "kickoff": "2026-12-16",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 564773,
       "sport": "Football",
       "icon": "\u26bd",
@@ -297,6 +283,20 @@
       "league": "Championship",
       "comp_code": "ELC",
       "kickoff": "2026-12-13T14:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": "bb-21718289",
+      "sport": "Basketball",
+      "icon": "\ud83c\udfc0",
+      "match": "Houston Rockets vs Milwaukee Bucks",
+      "home_team": "Houston Rockets",
+      "away_team": "Milwaukee Bucks",
+      "home_team_id": 11,
+      "away_team_id": 17,
+      "league": "NBA",
+      "kickoff": "2026-12-16",
       "has_pick": true,
       "locked": true
     }
