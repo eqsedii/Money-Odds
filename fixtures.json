@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:23:44.226051Z",
+  "generated_at": "2026-12-04T22:30:14.003996Z",
   "fixtures": [
     {
       "id": "bb-24974479",
@@ -45,36 +45,6 @@
       "locked": true
     },
     {
-      "id": 565882,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "FC Bayern M\u00fcnchen vs SC Paderborn 07",
-      "home_team": "FC Bayern M\u00fcnchen",
-      "away_team": "SC Paderborn 07",
-      "home_team_id": 5,
-      "away_team_id": 29,
-      "league": "Bundesliga",
-      "comp_code": "BL1",
-      "kickoff": "2026-12-04T19:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 558502,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Bologna FC 1909 vs AS Roma",
-      "home_team": "Bologna FC 1909",
-      "away_team": "AS Roma",
-      "home_team_id": 103,
-      "away_team_id": 100,
-      "league": "Serie A",
-      "comp_code": "SA",
-      "kickoff": "2026-12-04T19:45:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 559609,
       "sport": "Football",
       "icon": "\u26bd",
@@ -90,21 +60,6 @@
       "locked": true
     },
     {
-      "id": 564770,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Deportivo Alav\u00e9s vs RCD Espanyol de Barcelona",
-      "home_team": "Deportivo Alav\u00e9s",
-      "away_team": "RCD Espanyol de Barcelona",
-      "home_team_id": 263,
-      "away_team_id": 80,
-      "league": "Primera Division",
-      "comp_code": "PD",
-      "kickoff": "2026-12-04T20:00:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 561979,
       "sport": "Football",
       "icon": "\u26bd",
@@ -116,21 +71,6 @@
       "league": "Championship",
       "comp_code": "ELC",
       "kickoff": "2026-12-04T20:00:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 567365,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Sporting Clube de Portugal vs CS Mar\u00edtimo",
-      "home_team": "Sporting Clube de Portugal",
-      "away_team": "CS Mar\u00edtimo",
-      "home_team_id": 498,
-      "away_team_id": 5575,
-      "league": "Primeira Liga",
-      "comp_code": "PPL",
-      "kickoff": "2026-12-04T20:15:00Z",
       "has_pick": true,
       "locked": true
     },
