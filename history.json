@@ -1,5 +1,5 @@
 {
-  "total_analyzed_since_start": 1498,
+  "total_analyzed_since_start": 1535,
   "history": [
     {
       "date": "2026-11-28",
@@ -20,6 +20,26 @@
       "pick": "San Antonio Spurs Win",
       "result": "win",
       "final_score": "120-109"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24974479",
+      "sport": "Basketball",
+      "match": "Atlanta Hawks vs Philadelphia 76ers",
+      "league": "NBA",
+      "pick": "Atlanta Hawks Win",
+      "result": "win",
+      "final_score": "107-98"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24974480",
+      "sport": "Basketball",
+      "match": "Dallas Mavericks vs San Antonio Spurs",
+      "league": "NBA",
+      "pick": "San Antonio Spurs Win",
+      "result": "win",
+      "final_score": "122-129"
     },
     {
       "date": "2026-11-20",
@@ -80,6 +100,16 @@
       "pick": "BTTS - Yes",
       "result": "win",
       "final_score": "1-1"
+    },
+    {
+      "date": "2026-11-20",
+      "id": 567365,
+      "sport": "Football",
+      "match": "Sporting Clube de Portugal vs CS Mar\u00edtimo",
+      "league": "Primeira Liga",
+      "pick": "Sporting Clube de Portugal Win",
+      "result": "win",
+      "final_score": "3-2"
     },
     {
       "date": "2026-11-19",
@@ -4970,36 +5000,6 @@
       "pick": "Atlanta Hawks Win",
       "result": "loss",
       "final_score": "117-129"
-    },
-    {
-      "date": "2026-10-24",
-      "id": "bb-21717977",
-      "sport": "Basketball",
-      "match": "Detroit Pistons vs Charlotte Hornets",
-      "league": "NBA",
-      "pick": "Detroit Pistons Win",
-      "result": "win",
-      "final_score": "97-89"
-    },
-    {
-      "date": "2026-10-24",
-      "id": "bb-21717978",
-      "sport": "Basketball",
-      "match": "Indiana Pacers vs Philadelphia 76ers",
-      "league": "NBA",
-      "pick": "Philadelphia 76ers Win",
-      "result": "win",
-      "final_score": "109-114"
-    },
-    {
-      "date": "2026-10-24",
-      "id": "bb-21717979",
-      "sport": "Basketball",
-      "match": "Toronto Raptors vs Orlando Magic",
-      "league": "NBA",
-      "pick": "Toronto Raptors Win",
-      "result": "win",
-      "final_score": "129-99"
     }
   ]
 }
