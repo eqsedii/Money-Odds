@@ -1,5 +1,5 @@
 {
-  "total_analyzed_since_start": 1535,
+  "total_analyzed_since_start": 1572,
   "history": [
     {
       "date": "2026-11-28",
@@ -40,6 +40,16 @@
       "pick": "San Antonio Spurs Win",
       "result": "win",
       "final_score": "122-129"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24974481",
+      "sport": "Basketball",
+      "match": "Detroit Pistons vs Boston Celtics",
+      "league": "NBA",
+      "pick": "Over 217.4 Points",
+      "result": "win",
+      "final_score": "103-117"
     },
     {
       "date": "2026-11-21",
@@ -390,6 +400,76 @@
       "pick": "Under 2.5 Goals",
       "result": "win",
       "final_score": "0-0"
+    },
+    {
+      "date": "2026-11-21",
+      "id": 560673,
+      "sport": "Football",
+      "match": "Manchester United FC vs Coventry City FC",
+      "league": "Premier League",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "3-1"
+    },
+    {
+      "date": "2026-11-21",
+      "id": 560674,
+      "sport": "Football",
+      "match": "Leeds United FC vs Ipswich Town FC",
+      "league": "Premier League",
+      "pick": "Leeds United FC Win",
+      "result": "win",
+      "final_score": "2-1"
+    },
+    {
+      "date": "2026-11-21",
+      "id": 560678,
+      "sport": "Football",
+      "match": "AFC Bournemouth vs Hull City AFC",
+      "league": "Premier League",
+      "pick": "BTTS - No",
+      "result": "win",
+      "final_score": "0-2"
+    },
+    {
+      "date": "2026-11-21",
+      "id": 560679,
+      "sport": "Football",
+      "match": "Aston Villa FC vs Crystal Palace FC",
+      "league": "Premier League",
+      "pick": "Aston Villa FC Win",
+      "result": "loss",
+      "final_score": "3-3"
+    },
+    {
+      "date": "2026-11-21",
+      "id": 560680,
+      "sport": "Football",
+      "match": "Nottingham Forest FC vs Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "pick": "BTTS - No",
+      "result": "win",
+      "final_score": "0-0"
+    },
+    {
+      "date": "2026-11-21",
+      "id": 560677,
+      "sport": "Football",
+      "match": "Brentford FC vs Manchester City FC",
+      "league": "Premier League",
+      "pick": "BTTS - Yes",
+      "result": "win",
+      "final_score": "1-1"
+    },
+    {
+      "date": "2026-11-21",
+      "id": 567372,
+      "sport": "Football",
+      "match": "Sporting Clube de Braga vs FC Arouca",
+      "league": "Primeira Liga",
+      "pick": "Under 2.5 Goals",
+      "result": "loss",
+      "final_score": "3-2"
     },
     {
       "date": "2026-11-20",
@@ -4920,86 +5000,6 @@
       "pick": "Over 2.5 Goals",
       "result": "loss",
       "final_score": "2-0"
-    },
-    {
-      "date": "2026-10-25",
-      "id": "bb-21718059",
-      "sport": "Basketball",
-      "match": "Chicago Bulls vs Philadelphia 76ers",
-      "league": "NBA",
-      "pick": "Philadelphia 76ers Win",
-      "result": "win",
-      "final_score": "121-127"
-    },
-    {
-      "date": "2026-10-25",
-      "id": 558840,
-      "sport": "Football",
-      "match": "SC Heerenveen vs Feyenoord Rotterdam",
-      "league": "Eredivisie",
-      "pick": "Feyenoord Rotterdam Win",
-      "result": "loss",
-      "final_score": "5-3"
-    },
-    {
-      "date": "2026-10-25",
-      "id": 564738,
-      "sport": "Football",
-      "match": "Elche CF vs Real Betis Balompi\u00e9",
-      "league": "Primera Division",
-      "pick": "Over 2.5 Goals",
-      "result": "loss",
-      "final_score": "0-2"
-    },
-    {
-      "date": "2026-10-25",
-      "id": 558839,
-      "sport": "Football",
-      "match": "FC Twente '65 vs AFC Ajax",
-      "league": "Eredivisie",
-      "pick": "AFC Ajax Win",
-      "result": "loss",
-      "final_score": "2-2"
-    },
-    {
-      "date": "2026-10-25",
-      "id": 564743,
-      "sport": "Football",
-      "match": "Real Sociedad de F\u00fatbol vs Rayo Vallecano de Madrid",
-      "league": "Primera Division",
-      "pick": "Over 2.5 Goals",
-      "result": "loss",
-      "final_score": "1-0"
-    },
-    {
-      "date": "2026-10-25",
-      "id": 558837,
-      "sport": "Football",
-      "match": "AZ vs FC Groningen",
-      "league": "Eredivisie",
-      "pick": "BTTS - Yes",
-      "result": "win",
-      "final_score": "4-3"
-    },
-    {
-      "date": "2026-10-25",
-      "id": 558842,
-      "sport": "Football",
-      "match": "SC Cambuur-Leeuwarden vs PSV",
-      "league": "Eredivisie",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "2-5"
-    },
-    {
-      "date": "2026-10-25",
-      "id": 564742,
-      "sport": "Football",
-      "match": "RC Celta de Vigo vs Levante UD",
-      "league": "Primera Division",
-      "pick": "BTTS - No",
-      "result": "win",
-      "final_score": "0-0"
     }
   ]
 }

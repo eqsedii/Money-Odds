@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:20:30.578988Z",
+  "generated_at": "2026-12-06T05:04:19.902046Z",
   "predictions": [
     {
       "id": 575423,
@@ -62,36 +62,6 @@
       "locked": true
     },
     {
-      "id": 564778,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "RCD Espanyol de Barcelona vs RC Celta de Vigo",
-      "home_team": "RCD Espanyol de Barcelona",
-      "away_team": "RC Celta de Vigo",
-      "home_team_id": 80,
-      "away_team_id": 558,
-      "league": "Primera Division",
-      "comp_code": "PD",
-      "kickoff": "2026-12-14T20:00:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 565879,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "RB Leipzig vs 1. FSV Mainz 05",
-      "home_team": "RB Leipzig",
-      "away_team": "1. FSV Mainz 05",
-      "home_team_id": 721,
-      "away_team_id": 15,
-      "league": "Bundesliga",
-      "comp_code": "BL1",
-      "kickoff": "2026-12-05T14:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 575420,
       "sport": "Football",
       "icon": "\u26bd",
@@ -107,32 +77,17 @@
       "locked": true
     },
     {
-      "id": 567391,
+      "id": 558792,
       "sport": "Football",
       "icon": "\u26bd",
-      "match": "FC Arouca vs Casa Pia AC",
-      "home_team": "FC Arouca",
-      "away_team": "Casa Pia AC",
-      "home_team_id": 712,
-      "away_team_id": 6618,
-      "league": "Primeira Liga",
-      "comp_code": "PPL",
-      "kickoff": "2026-12-19T20:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 575418,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "SSC Napoli vs Club Brugge KV",
-      "home_team": "SSC Napoli",
-      "away_team": "Club Brugge KV",
-      "home_team_id": 113,
-      "away_team_id": 851,
-      "league": "UEFA Champions League",
-      "comp_code": "CL",
-      "kickoff": "2026-12-08T20:00:00Z",
+      "match": "SC Cambuur-Leeuwarden vs FC Groningen",
+      "home_team": "SC Cambuur-Leeuwarden",
+      "away_team": "FC Groningen",
+      "home_team_id": 1909,
+      "away_team_id": 677,
+      "league": "Eredivisie",
+      "comp_code": "DED",
+      "kickoff": "2026-12-20T13:30:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -152,17 +107,32 @@
       "locked": true
     },
     {
-      "id": 558799,
+      "id": 575418,
       "sport": "Football",
       "icon": "\u26bd",
-      "match": "FC Utrecht vs SC Heerenveen",
-      "home_team": "FC Utrecht",
-      "away_team": "SC Heerenveen",
-      "home_team_id": 676,
-      "away_team_id": 673,
-      "league": "Eredivisie",
-      "comp_code": "DED",
-      "kickoff": "2026-12-19T20:00:00Z",
+      "match": "SSC Napoli vs Club Brugge KV",
+      "home_team": "SSC Napoli",
+      "away_team": "Club Brugge KV",
+      "home_team_id": 113,
+      "away_team_id": 851,
+      "league": "UEFA Champions League",
+      "comp_code": "CL",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 565893,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "FC Schalke 04 vs Borussia M\u00f6nchengladbach",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia M\u00f6nchengladbach",
+      "home_team_id": 6,
+      "away_team_id": 18,
+      "league": "Bundesliga",
+      "comp_code": "BL1",
+      "kickoff": "2026-12-20T18:30:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -197,6 +167,36 @@
       "locked": true
     },
     {
+      "id": 558799,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "FC Utrecht vs SC Heerenveen",
+      "home_team": "FC Utrecht",
+      "away_team": "SC Heerenveen",
+      "home_team_id": 676,
+      "away_team_id": 673,
+      "league": "Eredivisie",
+      "comp_code": "DED",
+      "kickoff": "2026-12-19T20:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 558803,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "FC Groningen vs Feyenoord Rotterdam",
+      "home_team": "FC Groningen",
+      "away_team": "Feyenoord Rotterdam",
+      "home_team_id": 677,
+      "away_team_id": 675,
+      "league": "Eredivisie",
+      "comp_code": "DED",
+      "kickoff": "2026-12-13T13:30:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
       "id": 564780,
       "sport": "Football",
       "icon": "\u26bd",
@@ -227,6 +227,36 @@
       "locked": true
     },
     {
+      "id": 564778,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "RCD Espanyol de Barcelona vs RC Celta de Vigo",
+      "home_team": "RCD Espanyol de Barcelona",
+      "away_team": "RC Celta de Vigo",
+      "home_team_id": 80,
+      "away_team_id": 558,
+      "league": "Primera Division",
+      "comp_code": "PD",
+      "kickoff": "2026-12-14T20:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 567391,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "FC Arouca vs Casa Pia AC",
+      "home_team": "FC Arouca",
+      "away_team": "Casa Pia AC",
+      "home_team_id": 712,
+      "away_team_id": 6618,
+      "league": "Primeira Liga",
+      "comp_code": "PPL",
+      "kickoff": "2026-12-19T20:30:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
       "id": 575315,
       "sport": "Football",
       "icon": "\u26bd",
@@ -242,32 +272,17 @@
       "locked": true
     },
     {
-      "id": 567375,
+      "id": 562007,
       "sport": "Football",
       "icon": "\u26bd",
-      "match": "Acad\u00e9mico de Viseu FC vs FC Arouca",
-      "home_team": "Acad\u00e9mico de Viseu FC",
-      "away_team": "FC Arouca",
-      "home_team_id": 5527,
-      "away_team_id": 712,
-      "league": "Primeira Liga",
-      "comp_code": "PPL",
-      "kickoff": "2026-12-11T20:15:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 558805,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "PSV vs Telstar 1963",
-      "home_team": "PSV",
-      "away_team": "Telstar 1963",
-      "home_team_id": 674,
-      "away_team_id": 1912,
-      "league": "Eredivisie",
-      "comp_code": "DED",
-      "kickoff": "2026-12-13T11:15:00Z",
+      "match": "Lincoln City FC vs Norwich City FC",
+      "home_team": "Lincoln City FC",
+      "away_team": "Norwich City FC",
+      "home_team_id": 1126,
+      "away_team_id": 68,
+      "league": "Championship",
+      "comp_code": "ELC",
+      "kickoff": "2026-12-13T14:00:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -282,21 +297,6 @@
       "away_team_id": 17,
       "league": "NBA",
       "kickoff": "2026-12-16",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 575414,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Viking FK vs Feyenoord Rotterdam",
-      "home_team": "Viking FK",
-      "away_team": "Feyenoord Rotterdam",
-      "home_team_id": 5720,
-      "away_team_id": 675,
-      "league": "UEFA Champions League",
-      "comp_code": "CL",
-      "kickoff": "2026-12-08T17:45:00Z",
       "has_pick": true,
       "locked": true
     }
@@ -337,10 +337,10 @@
           "meta": "Bundesliga"
         },
         {
-          "id": 564778,
+          "id": 575420,
           "icon": "\u26bd",
-          "match": "RCD Espanyol de Barcelona vs RC Celta de Vigo",
-          "meta": "Primera Division"
+          "match": "Manchester United FC vs RB Leipzig",
+          "meta": "UEFA Champions League"
         }
       ]
     }
