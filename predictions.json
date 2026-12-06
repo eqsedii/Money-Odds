@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:04:19.902046Z",
+  "generated_at": "2026-12-06T15:07:38.197941Z",
   "predictions": [
     {
       "id": 575423,
@@ -77,21 +77,6 @@
       "locked": true
     },
     {
-      "id": 558792,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "SC Cambuur-Leeuwarden vs FC Groningen",
-      "home_team": "SC Cambuur-Leeuwarden",
-      "away_team": "FC Groningen",
-      "home_team_id": 1909,
-      "away_team_id": 677,
-      "league": "Eredivisie",
-      "comp_code": "DED",
-      "kickoff": "2026-12-20T13:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 558490,
       "sport": "Football",
       "icon": "\u26bd",
@@ -103,6 +88,21 @@
       "league": "Serie A",
       "comp_code": "SA",
       "kickoff": "2026-12-12T19:45:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 558792,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "SC Cambuur-Leeuwarden vs FC Groningen",
+      "home_team": "SC Cambuur-Leeuwarden",
+      "away_team": "FC Groningen",
+      "home_team_id": 1909,
+      "away_team_id": 677,
+      "league": "Eredivisie",
+      "comp_code": "DED",
+      "kickoff": "2026-12-20T13:30:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -182,21 +182,6 @@
       "locked": true
     },
     {
-      "id": 558803,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "FC Groningen vs Feyenoord Rotterdam",
-      "home_team": "FC Groningen",
-      "away_team": "Feyenoord Rotterdam",
-      "home_team_id": 677,
-      "away_team_id": 675,
-      "league": "Eredivisie",
-      "comp_code": "DED",
-      "kickoff": "2026-12-13T13:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 564780,
       "sport": "Football",
       "icon": "\u26bd",
@@ -272,17 +257,17 @@
       "locked": true
     },
     {
-      "id": 562007,
+      "id": 558805,
       "sport": "Football",
       "icon": "\u26bd",
-      "match": "Lincoln City FC vs Norwich City FC",
-      "home_team": "Lincoln City FC",
-      "away_team": "Norwich City FC",
-      "home_team_id": 1126,
-      "away_team_id": 68,
-      "league": "Championship",
-      "comp_code": "ELC",
-      "kickoff": "2026-12-13T14:00:00Z",
+      "match": "PSV vs Telstar 1963",
+      "home_team": "PSV",
+      "away_team": "Telstar 1963",
+      "home_team_id": 674,
+      "away_team_id": 1912,
+      "league": "Eredivisie",
+      "comp_code": "DED",
+      "kickoff": "2026-12-13T11:15:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -297,6 +282,21 @@
       "away_team_id": 17,
       "league": "NBA",
       "kickoff": "2026-12-16",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 575414,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Viking FK vs Feyenoord Rotterdam",
+      "home_team": "Viking FK",
+      "away_team": "Feyenoord Rotterdam",
+      "home_team_id": 5720,
+      "away_team_id": 675,
+      "league": "UEFA Champions League",
+      "comp_code": "CL",
+      "kickoff": "2026-12-08T17:45:00Z",
       "has_pick": true,
       "locked": true
     }

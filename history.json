@@ -1,5 +1,5 @@
 {
-  "total_analyzed_since_start": 1572,
+  "total_analyzed_since_start": 1574,
   "history": [
     {
       "date": "2026-11-28",
@@ -50,6 +50,56 @@
       "pick": "Over 217.4 Points",
       "result": "win",
       "final_score": "103-117"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24974482",
+      "sport": "Basketball",
+      "match": "Portland Trail Blazers vs Memphis Grizzlies",
+      "league": "NBA",
+      "pick": "Over 229.6 Points",
+      "result": "loss",
+      "final_score": "88-102"
+    },
+    {
+      "date": "2026-11-22",
+      "id": 558815,
+      "sport": "Football",
+      "match": "SC Heerenveen vs SC Cambuur-Leeuwarden",
+      "league": "Eredivisie",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "2-1"
+    },
+    {
+      "date": "2026-11-22",
+      "id": 558499,
+      "sport": "Football",
+      "match": "Genoa CFC vs Torino FC",
+      "league": "Serie A",
+      "pick": "Under 2.5 Goals",
+      "result": "loss",
+      "final_score": "2-2"
+    },
+    {
+      "date": "2026-11-22",
+      "id": 561987,
+      "sport": "Football",
+      "match": "Burnley FC vs Preston North End FC",
+      "league": "Championship",
+      "pick": "Under 2.5 Goals",
+      "result": "win",
+      "final_score": "1-1"
+    },
+    {
+      "date": "2026-11-22",
+      "id": 564768,
+      "sport": "Football",
+      "match": "CA Osasuna vs Elche CF",
+      "league": "Primera Division",
+      "pick": "Under 2.5 Goals",
+      "result": "win",
+      "final_score": "2-0"
     },
     {
       "date": "2026-11-21",
@@ -4949,56 +4999,6 @@
       "league": "Ligue 1",
       "pick": "Under 2.5 Goals",
       "result": "win",
-      "final_score": "2-0"
-    },
-    {
-      "date": "2026-10-25",
-      "id": 559633,
-      "sport": "Football",
-      "match": "Le Havre AC vs FC Lorient",
-      "league": "Ligue 1",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "0-2"
-    },
-    {
-      "date": "2026-10-25",
-      "id": 559634,
-      "sport": "Football",
-      "match": "Angers SCO vs OGC Nice",
-      "league": "Ligue 1",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "0-2"
-    },
-    {
-      "date": "2026-10-25",
-      "id": 560639,
-      "sport": "Football",
-      "match": "Manchester United FC vs Aston Villa FC",
-      "league": "Premier League",
-      "pick": "BTTS - Yes",
-      "result": "win",
-      "final_score": "4-4"
-    },
-    {
-      "date": "2026-10-25",
-      "id": 565854,
-      "sport": "Football",
-      "match": "SC Freiburg vs 1. FC Union Berlin",
-      "league": "Bundesliga",
-      "pick": "Over 2.5 Goals",
-      "result": "loss",
-      "final_score": "2-0"
-    },
-    {
-      "date": "2026-10-25",
-      "id": 558530,
-      "sport": "Football",
-      "match": "FC Internazionale Milano vs Como 1907",
-      "league": "Serie A",
-      "pick": "Over 2.5 Goals",
-      "result": "loss",
       "final_score": "2-0"
     }
   ]
