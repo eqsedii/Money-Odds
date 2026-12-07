@@ -1,102 +1,4 @@
 {
-  "558506": {
-    "home_recent": [
-      {
-        "date": "2026-11-27",
-        "opponent": "Bologna FC 1909",
-        "venue": "H",
-        "score": "0-0",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Juventus FC",
-        "venue": "A",
-        "score": "0-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-06",
-        "opponent": "Udinese Calcio",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-01",
-        "opponent": "Como 1907",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-28",
-        "opponent": "FC Internazionale Milano",
-        "venue": "H",
-        "score": "0-2",
-        "result": "L"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-11-29",
-        "opponent": "SSC Napoli",
-        "venue": "H",
-        "score": "0-0",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Genoa CFC",
-        "venue": "H",
-        "score": "0-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "AS Roma",
-        "venue": "A",
-        "score": "0-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-02",
-        "opponent": "ACF Fiorentina",
-        "venue": "H",
-        "score": "2-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-27",
-        "opponent": "SS Lazio",
-        "venue": "H",
-        "score": "2-6",
-        "result": "L"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 2,
-      "home_wins": 0,
-      "draws": 0,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2022-03-06",
-          "home": "Venezia FC",
-          "away": "US Sassuolo Calcio",
-          "score": "1-4",
-          "competition": "Serie A"
-        },
-        {
-          "date": "2021-10-23",
-          "home": "US Sassuolo Calcio",
-          "away": "Venezia FC",
-          "score": "3-1",
-          "competition": "Serie A"
-        }
-      ]
-    }
-  },
   "558503": {
     "home_recent": [
       {
@@ -3912,7 +3814,13 @@
         "result": "W"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 1,
+      "away_wins": 0,
+      "matches": []
+    }
   },
   "562003": {
     "home_recent": [

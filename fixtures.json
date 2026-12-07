@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:23:18.873289Z",
+  "generated_at": "2026-12-07T18:07:10.657967Z",
   "fixtures": [
     {
       "id": "bb-24975413",
@@ -54,21 +54,6 @@
       "away_team_id": 10,
       "league": "NBA",
       "kickoff": "2026-12-07",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 558506,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Venezia FC vs US Sassuolo Calcio",
-      "home_team": "Venezia FC",
-      "away_team": "US Sassuolo Calcio",
-      "home_team_id": 454,
-      "away_team_id": 471,
-      "league": "Serie A",
-      "comp_code": "SA",
-      "kickoff": "2026-12-07T17:30:00Z",
       "has_pick": true,
       "locked": true
     },
