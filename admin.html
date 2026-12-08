@@ -171,22 +171,68 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan);}
 <div id="slList" style="margin-top:14px;" class="note">Loading…</div>
 </div>
 
-<div class="card">
-<h2>Popup ads</h2>
+<div class="card" id="adManager">
+<h2>Ad Manager</h2>
+<style>
+#adManager .adgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+#adManager .adgrid label{font-size:12px;}
+#adManager .ad-sum{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0 14px;}
+#adManager .ad-sum div{background:var(--bg-raised);border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center;font-size:11px;color:var(--text-dim);}
+#adManager .ad-sum b{display:block;font-size:18px;color:var(--text);}
+#adManager .ad-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 6px;}
+#adManager .ad-tabs button{width:auto;margin:0;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--text-dim);font-size:12px;cursor:pointer;}
+#adManager .ad-tabs button.on{background:var(--gold-soft);border-color:var(--gold);color:var(--gold);}
+#adManager .ad-row{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;}
+#adManager .ad-row:last-child{border-bottom:none;}
+#adManager .ad-thumb{width:54px;height:54px;flex:none;object-fit:cover;border-radius:8px;background:#222;display:flex;align-items:center;justify-content:center;}
+#adManager .ad-badge{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:600;margin-right:4px;}
+#adManager .st-live{background:#1f8a4c33;color:#3ddc84;}
+#adManager .st-scheduled{background:#2a7fff26;color:#6aa8ff;}
+#adManager .st-paused{background:#ffffff14;color:var(--text-dim);}
+#adManager .st-expired{background:#ff4d4f22;color:#ff7a7a;}
+#adManager .ad-acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;}
+#adManager .btn-plain{background:var(--bg-raised);color:var(--text);border:1px solid var(--line);}
+#adManager .ad-acts button{width:auto;margin-top:0;padding:4px 10px;font-size:12px;}
+@media (max-width:520px){#adManager .adgrid{grid-template-columns:1fr;}#adManager .ad-sum{grid-template-columns:repeat(2,1fr);}}
+</style>
+
+<div class="ad-sum" id="adSummary"><div><b>–</b>Live</div><div><b>–</b>Scheduled</div><div><b>–</b>Impressions</div><div><b>–</b>Clicks</div></div>
+
+<div class="status-msg" id="adEditNote" style="background:var(--gold-soft);color:var(--gold);"></div>
+<input type="text" id="adTitle" placeholder="Campaign name (only you see this)">
 <label>Flyer image</label>
 <input type="file" id="adFile" accept="image/*">
 <label>Or a short video (mp4, max 9 MB, about 15 seconds)</label>
 <input type="file" id="adVideo" accept="video/mp4,video/webm,video/quicktime">
-<input type="text" id="adCaption" placeholder="Caption">
+<input type="text" id="adCaption" placeholder="Caption shown to visitors">
 <input type="url" id="adLink" placeholder="Link (optional)">
-<div class="grid2">
+<div class="adgrid">
+<div><label>Priority</label><select id="adPriority">
+<option value="10">10 – Top</option><option value="8">8 – High</option><option value="5" selected>5 – Normal</option><option value="3">3 – Low</option><option value="1">1 – Filler</option>
+</select></div>
+<div><label>Stop after impressions (blank = no cap)</label><input type="number" id="adMaxImp" min="1" placeholder="e.g. 5000"></div>
+<div><label>Start (blank = now)</label><input type="datetime-local" id="adStart"></div>
+<div><label>End (blank = never)</label><input type="datetime-local" id="adEnd"></div>
 <div><label>Show after (seconds)</label><input type="number" id="adDelay" value="5" min="1"></div>
 <div><label>Stay for (seconds)</label><input type="number" id="adDuration" value="10" min="3"></div>
 </div>
-<label style="display:flex;gap:8px;align-items:center;margin-top:12px;"><input type="checkbox" id="adSound" checked style="width:auto;margin:0;"> Gentle sound when the ad appears</label>
-<div class="btn-row"><button class="btn btn-gold" onclick="addAd()">Publish ad</button></div>
+<label style="display:flex;gap:8px;align-items:center;"><input type="checkbox" id="adSound" checked style="width:auto;margin:0;"> Gentle sound when the ad appears</label>
+<label style="display:flex;gap:8px;align-items:center;margin-top:8px;"><input type="checkbox" id="adActive" checked style="width:auto;margin:0;"> Active (untick to save as paused)</label>
+<div class="btn-row">
+<button class="btn btn-gold" id="adSaveBtn" onclick="saveAd()">Publish ad</button>
+<button class="btn btn-plain" id="adCancelBtn" style="display:none;" onclick="resetAdForm()">Cancel edit</button>
+</div>
 <div class="status-msg" id="adStatus"></div>
-<div id="adList" style="margin-top:14px;" class="note">Loading…</div>
+<p class="note" style="margin-top:8px;">Higher priority ads are shown more often. Ads stop automatically at their end time or impression cap.</p>
+
+<div class="ad-tabs" id="adTabs">
+<button class="on" data-f="all" onclick="setAdFilter('all')">All</button>
+<button data-f="live" onclick="setAdFilter('live')">Live</button>
+<button data-f="scheduled" onclick="setAdFilter('scheduled')">Scheduled</button>
+<button data-f="paused" onclick="setAdFilter('paused')">Paused</button>
+<button data-f="expired" onclick="setAdFilter('expired')">Expired</button>
+</div>
+<div id="adList" class="note">Loading…</div>
 </div>
 
 <div class="card">
@@ -1141,50 +1187,139 @@ function fileToAdImage(file){
   });
 }
 
+let adCache = [], adFilter = "all", adEditing = null;
+
+function toLocalInput(ms){
+  if(!ms) return "";
+  const d = new Date(ms), p = n => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`;
+}
+function fromLocalInput(v){ return v ? new Date(v).getTime() : null; }
+function fmtWhen(ms){ return ms ? new Date(ms).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : ""; }
+
+function setAdFilter(f){
+  adFilter = f;
+  document.querySelectorAll("#adTabs button").forEach(b => b.classList.toggle("on", b.dataset.f === f));
+  renderAds();
+}
+
 async function loadAds(){
   const el = document.getElementById("adList");
   try {
     const res = await fetch(`${WORKER_BASE}/admin/ads-list`, { headers: adminHeaders() });
     const data = await res.json();
-    const list = data.ads || [];
-    el.innerHTML = list.length ? list.map(a => `
-      <div class="leg-grade-row"><span style="display:flex;gap:10px;align-items:center;">${a.image ? `<img src="${a.image}" style="width:46px;height:46px;object-fit:cover;border-radius:8px;">` : `<span style="width:46px;height:46px;border-radius:8px;background:#222;display:flex;align-items:center;justify-content:center;">🎬</span>`}<span>${esc(a.caption) || "(no caption)"}<br><span class="note">${a.active ? "Live" : "Paused"} · ${a.show_after}s delay · ${a.duration}s</span></span></span>
-      <span style="display:flex;gap:6px;">
-        <button class="btn btn-cyan" style="width:auto;margin-top:0;padding:4px 10px;font-size:12px;" onclick="toggleAd('${a.id}', ${!a.active})">${a.active ? "Pause" : "Resume"}</button>
-        <button class="btn btn-danger" style="width:auto;margin-top:0;padding:4px 10px;font-size:12px;" onclick="removeAd('${a.id}')">Delete</button>
-      </span></div>`).join("") : "No ads yet.";
+    adCache = data.ads || [];
+    const sum = k => adCache.reduce((t, a) => t + ((a.stats && a.stats[k]) || 0), 0);
+    const count = s => adCache.filter(a => a.status === s).length;
+    document.getElementById("adSummary").innerHTML =
+      `<div><b>${count("live")}</b>Live</div><div><b>${count("scheduled")}</b>Scheduled</div><div><b>${sum("impressions").toLocaleString()}</b>Impressions</div><div><b>${sum("clicks").toLocaleString()}</b>Clicks</div>`;
+    renderAds();
   } catch(e){ el.innerHTML = "Failed to load: " + e.message; }
 }
 
-async function addAd(){
+function renderAds(){
+  const el = document.getElementById("adList");
+  const list = adCache.filter(a => adFilter === "all" || a.status === adFilter)
+    .sort((a, b) => (b.status === "live") - (a.status === "live") || (b.priority || 5) - (a.priority || 5) || b.added_at - a.added_at);
+  if(!list.length){ el.innerHTML = adCache.length ? "No ads in this view." : "No ads yet."; return; }
+  el.innerHTML = list.map(a => {
+    const s = a.stats || {}, imp = s.impressions || 0, clk = s.clicks || 0;
+    const ctr = imp ? (clk / imp * 100).toFixed(1) + "%" : "–";
+    const cap = a.max_impressions ? ` / ${a.max_impressions.toLocaleString()}` : "";
+    const sched = [a.starts_at ? "From " + fmtWhen(a.starts_at) : "", a.ends_at ? "Until " + fmtWhen(a.ends_at) : ""].filter(Boolean).join(" · ") || "No end date";
+    const thumb = a.image ? `<img class="ad-thumb" src="${a.image}" alt="">` : `<span class="ad-thumb">🎬</span>`;
+    const canToggle = a.status !== "expired";
+    return `<div class="ad-row">${thumb}<div style="flex:1;min-width:0;">
+      <div><span class="ad-badge st-${a.status}">${a.status}</span><b>${esc(a.title || a.caption) || "(untitled)"}</b></div>
+      <div class="note">Priority ${a.priority || 5} · ${a.show_after}s delay · ${a.duration}s on screen</div>
+      <div class="note">${esc(sched)}</div>
+      <div class="note">👁 ${imp.toLocaleString()}${cap} views · 👆 ${clk.toLocaleString()} clicks · CTR ${ctr}${s.last_shown ? " · last seen " + fmtWhen(s.last_shown) : ""}</div>
+      <div class="ad-acts">
+        ${canToggle ? `<button class="btn btn-cyan" onclick="toggleAd('${a.id}', ${!a.active})">${a.active ? "Pause" : "Activate"}</button>` : ""}
+        <button class="btn btn-gold" onclick="editAd('${a.id}')">${a.status === "expired" ? "Edit / renew" : "Edit"}</button>
+        <button class="btn btn-plain" onclick="resetAdStats('${a.id}')">Reset stats</button>
+        <button class="btn btn-danger" onclick="removeAd('${a.id}')">Delete</button>
+      </div></div></div>`;
+  }).join("");
+}
+
+function adFormBody(){
+  const v = id => document.getElementById(id).value;
+  return {
+    title: v("adTitle"), caption: v("adCaption"), link: v("adLink"),
+    priority: v("adPriority"), max_impressions: v("adMaxImp") || null,
+    starts_at: fromLocalInput(v("adStart")), ends_at: fromLocalInput(v("adEnd")),
+    show_after: v("adDelay"), duration: v("adDuration"),
+    sound: document.getElementById("adSound").checked,
+    active: document.getElementById("adActive").checked,
+  };
+}
+
+function resetAdForm(){
+  adEditing = null;
+  ["adTitle","adCaption","adLink","adMaxImp","adStart","adEnd","adFile","adVideo"].forEach(id => document.getElementById(id).value = "");
+  document.getElementById("adPriority").value = "5";
+  document.getElementById("adDelay").value = "5";
+  document.getElementById("adDuration").value = "10";
+  document.getElementById("adSound").checked = true;
+  document.getElementById("adActive").checked = true;
+  document.getElementById("adSaveBtn").textContent = "Publish ad";
+  document.getElementById("adCancelBtn").style.display = "none";
+  document.getElementById("adEditNote").style.display = "none";
+}
+
+function editAd(id){
+  const a = adCache.find(x => x.id === id); if(!a) return;
+  adEditing = id;
+  const set = (k, val) => document.getElementById(k).value = val == null ? "" : val;
+  set("adTitle", a.title); set("adCaption", a.caption); set("adLink", a.link);
+  set("adPriority", String(a.priority || 5)); set("adMaxImp", a.max_impressions);
+  set("adStart", toLocalInput(a.starts_at)); set("adEnd", toLocalInput(a.ends_at));
+  set("adDelay", a.show_after); set("adDuration", a.duration);
+  document.getElementById("adFile").value = ""; document.getElementById("adVideo").value = "";
+  document.getElementById("adSound").checked = a.sound !== false;
+  document.getElementById("adActive").checked = a.status === "expired" ? true : !!a.active;
+  document.getElementById("adSaveBtn").textContent = "Save changes";
+  document.getElementById("adCancelBtn").style.display = "";
+  const note = document.getElementById("adEditNote");
+  note.textContent = `Editing “${a.title || a.caption || "untitled"}”. Leave the files empty to keep the current media.` + (a.status === "expired" ? " To renew, move the end date forward or raise the impression cap." : "");
+  note.style.display = "block";
+  document.getElementById("adManager").scrollIntoView({ behavior: "smooth" });
+}
+
+async function saveAd(){
   const file = document.getElementById("adFile").files[0];
   const vfile = document.getElementById("adVideo").files[0];
-  if(!file && !vfile){ setStatus("adStatus", false, "Choose a flyer image or a video."); return; }
+  if(!adEditing && !file && !vfile){ setStatus("adStatus", false, "Choose a flyer image or a video."); return; }
   if(vfile && vfile.size > 9 * 1024 * 1024){ setStatus("adStatus", false, "Video is too big. Keep it under 9 MB."); return; }
+  const body = adFormBody();
+  if(body.starts_at && body.ends_at && body.ends_at <= body.starts_at){ setStatus("adStatus", false, "End time must be after the start time."); return; }
   try {
-    setStatus("adStatus", true, "Uploading…");
-    const image = file ? await fileToAdImage(file) : "";
-    const video = vfile ? await fileToDataUrl(vfile) : "";
-    const body = { image, video, sound: document.getElementById("adSound").checked, caption: document.getElementById("adCaption").value, link: document.getElementById("adLink").value, show_after: document.getElementById("adDelay").value, duration: document.getElementById("adDuration").value };
-    const res = await fetch(`${WORKER_BASE}/admin/ads-add`, { method: "POST", headers: adminHeaders(), body: JSON.stringify(body) });
+    setStatus("adStatus", true, file || vfile ? "Uploading…" : "Saving…");
+    if(file) body.image = await fileToAdImage(file);
+    if(vfile) body.video = await fileToDataUrl(vfile);
+    let url = `${WORKER_BASE}/admin/ads-add`;
+    if(adEditing){ body.id = adEditing; url = `${WORKER_BASE}/admin/ads-update`; }
+    const res = await fetch(url, { method: "POST", headers: adminHeaders(), body: JSON.stringify(body) });
     const data = await res.json();
     if(data.ok){
-      setStatus("adStatus", true, "✓ Ad is live. Visitors see it once per session.");
-      document.getElementById("adFile").value = ""; document.getElementById("adVideo").value = ""; document.getElementById("adCaption").value = ""; document.getElementById("adLink").value = "";
+      const live = body.active && !(body.starts_at && body.starts_at > Date.now());
+      setStatus("adStatus", true, adEditing ? "✓ Changes saved." : (live ? "✓ Ad is live. Visitors see one ad per session." : body.active ? "✓ Ad scheduled." : "✓ Ad saved as paused."));
+      resetAdForm();
       loadAds();
-    } else setStatus("adStatus", false, "Error: " + JSON.stringify(data));
+    } else setStatus("adStatus", false, "Error: " + (data.note || data.error || JSON.stringify(data)));
   } catch(e){ setStatus("adStatus", false, e.message); }
 }
 
-async function toggleAd(id, active){
-  await fetch(`${WORKER_BASE}/admin/ads-update`, { method: "POST", headers: adminHeaders(), body: JSON.stringify({ id, active }) });
+async function adUpdate(payload){
+  const res = await fetch(`${WORKER_BASE}/admin/ads-update`, { method: "POST", headers: adminHeaders(), body: JSON.stringify(payload) });
+  const data = await res.json().catch(() => ({}));
+  if(!data.ok) setStatus("adStatus", false, "Error: " + (data.error || res.status));
   loadAds();
 }
-
-async function removeAd(id){
-  await fetch(`${WORKER_BASE}/admin/ads-update`, { method: "POST", headers: adminHeaders(), body: JSON.stringify({ id, remove: true }) });
-  loadAds();
-}
+function toggleAd(id, active){ adUpdate({ id, active }); }
+function resetAdStats(id){ if(confirm("Reset views and clicks for this ad to zero?")) adUpdate({ id, reset_stats: true }); }
+function removeAd(id){ if(confirm("Delete this ad permanently?")) { if(adEditing === id) resetAdForm(); adUpdate({ id, remove: true }); } }
 
 loadCurrentSlip();
 loadHistory();

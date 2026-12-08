@@ -331,19 +331,121 @@ async function handleAdminSpecialLinkRemove(request, env) {
 }
 
 // ------------------------------------------------------------------ ads
-// KV "ads" — [{ id, image (data URL), caption, link, show_after, duration,
-// active, added_at }]. The site shows the newest active ad once per session.
+// Ad Management System.
+// KV "ads" — [{ id, title, image (data URL), has_video, caption, link,
+//   show_after, duration, sound, active, priority (1-10), starts_at, ends_at,
+//   max_impressions, added_at, updated_at, expired_at }]
+// KV "ad-stats:<id>" — { impressions, clicks, last_shown }  (kept apart so the
+//   big "ads" blob is not rewritten on every view)
+// KV "ad-media:<id>" — uploaded video bytes.
+// Status is derived: paused | scheduled | live | expired.
+const AD_LIMIT = 20;
+
 async function getAds(env) {
   const raw = await env.UNLOCKS.get("ads");
   return raw ? JSON.parse(raw) : [];
 }
 
+async function getAdStats(env, id) {
+  const raw = await env.UNLOCKS.get(`ad-stats:${id}`);
+  return raw ? JSON.parse(raw) : { impressions: 0, clicks: 0, last_shown: null };
+}
+
+function adStatus(ad, stats, now = Date.now()) {
+  if (ad.ends_at && now >= ad.ends_at) return "expired";
+  if (ad.max_impressions && stats && stats.impressions >= ad.max_impressions) return "expired";
+  if (ad.expired_at) return "expired";
+  if (!ad.active) return "paused";
+  if (ad.starts_at && now < ad.starts_at) return "scheduled";
+  return "live";
+}
+
+function parseTime(v) {
+  if (v === null || v === "" || v === undefined) return null;
+  const n = typeof v === "number" ? v : Date.parse(v);
+  return Number.isFinite(n) && n > 0 ? n : null;
+}
+
+// Pull the editable fields out of a request body, clamped to safe values.
+function adFields(body, base = {}) {
+  const out = { ...base };
+  if ("title" in body) out.title = String(body.title || "").trim().slice(0, 80);
+  if ("caption" in body) out.caption = String(body.caption || "").trim().slice(0, 200);
+  if ("link" in body) out.link = String(body.link || "").trim() || null;
+  if ("show_after" in body) out.show_after = Math.min(Math.max(parseInt(body.show_after, 10) || 5, 1), 120);
+  if ("duration" in body) out.duration = Math.min(Math.max(parseInt(body.duration, 10) || 10, 3), 120);
+  if ("sound" in body) out.sound = body.sound !== false;
+  if ("priority" in body) out.priority = Math.min(Math.max(parseInt(body.priority, 10) || 5, 1), 10);
+  if ("starts_at" in body) out.starts_at = parseTime(body.starts_at);
+  if ("ends_at" in body) out.ends_at = parseTime(body.ends_at);
+  if ("max_impressions" in body) { const m = parseInt(body.max_impressions, 10); out.max_impressions = m > 0 ? m : null; }
+  if ("active" in body) out.active = !!body.active;
+  return out;
+}
+
+function validateAd(ad) {
+  if (ad.link && !/^https?:\/\//i.test(ad.link)) return "invalid_link";
+  if (ad.starts_at && ad.ends_at && ad.ends_at <= ad.starts_at) return "end_before_start";
+  return null;
+}
+
+// Validates and stores uploaded media; returns { image, video_type } or { error }.
+async function storeAdMedia(env, id, body) {
+  const image = body.image || "";
+  const video = body.video || "";
+  const hasImage = /^data:image\/(jpeg|png|webp);base64,/.test(image);
+  const vm = /^data:(video\/(?:mp4|webm|quicktime));base64,/.exec(video);
+  if (!hasImage && !vm) return { none: true };
+  if (hasImage && image.length > 900000) return { error: "image_too_large" };
+  if (vm) {
+    const bin = atob(video.slice(video.indexOf(",") + 1));
+    if (bin.length > 9 * 1024 * 1024) return { error: "video_too_large" };
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    await env.UNLOCKS.put(`ad-media:${id}`, bytes.buffer, { metadata: { type: vm[1] } });
+  }
+  return { image: hasImage ? image : "", has_video: !!vm };
+}
+
+// Picks one live ad. Higher priority = shown more often (weight = priority²,
+// so a priority-10 ad shows ~100x as often as a priority-1 ad).
 async function handleAdsCurrent(request, env) {
-  const ad = (await getAds(env)).filter((a) => a.active).sort((a, b) => b.added_at - a.added_at)[0];
-  if (!ad) return json({ ok: true, ad: null });
-  const out = { ...ad };
+  const now = Date.now();
+  const ads = await getAds(env);
+  const candidates = [];
+  for (const ad of ads) {
+    if (!ad.active || ad.expired_at) continue;
+    if (ad.starts_at && now < ad.starts_at) continue;
+    if (ad.ends_at && now >= ad.ends_at) continue;
+    if (ad.max_impressions) {
+      const s = await getAdStats(env, ad.id);
+      if (s.impressions >= ad.max_impressions) continue;
+    }
+    candidates.push(ad);
+  }
+  if (!candidates.length) return json({ ok: true, ad: null });
+  const weights = candidates.map((a) => Math.pow(a.priority || 5, 2));
+  let r = Math.random() * weights.reduce((x, y) => x + y, 0);
+  let ad = candidates[0];
+  for (let i = 0; i < candidates.length; i++) { r -= weights[i]; if (r <= 0) { ad = candidates[i]; break; } }
+  const out = { id: ad.id, image: ad.image, caption: ad.caption, link: ad.link, show_after: ad.show_after, duration: ad.duration, sound: ad.sound };
   if (ad.has_video) out.video_url = `${new URL(request.url).origin}/ad-media?id=${ad.id}`;
   return json({ ok: true, ad: out });
+}
+
+// Public: the site reports a view or a click. Accepts JSON or sendBeacon text.
+async function handleAdEvent(request, env, kind) {
+  let body = {};
+  try { body = JSON.parse(await request.text()); } catch (e) {}
+  const id = String(body.id || "");
+  if (!/^[A-Za-z0-9]{4,20}$/.test(id)) return json({ error: "bad_id" }, 400);
+  const ads = await getAds(env);
+  if (!ads.some((a) => a.id === id)) return json({ error: "not_found" }, 404);
+  const s = await getAdStats(env, id);
+  if (kind === "click") s.clicks = (s.clicks || 0) + 1;
+  else { s.impressions = (s.impressions || 0) + 1; s.last_shown = Date.now(); }
+  await env.UNLOCKS.put(`ad-stats:${id}`, JSON.stringify(s));
+  return json({ ok: true });
 }
 
 // Serves an uploaded ad video. Supports Range requests (needed by iPhone/Safari).
@@ -368,62 +470,98 @@ async function handleAdMedia(request, env) {
 
 async function handleAdminAdsList(request, env) {
   if (!isAdmin(request, env)) return json({ error: "unauthorized" }, 401);
-  return json({ ok: true, ads: await getAds(env) });
+  const now = Date.now();
+  const ads = await getAds(env);
+  const out = [];
+  for (const ad of ads) {
+    const stats = await getAdStats(env, ad.id);
+    out.push({ ...ad, priority: ad.priority || 5, stats, status: adStatus(ad, stats, now) });
+  }
+  return json({ ok: true, ads: out, limit: AD_LIMIT, now });
 }
 
 async function handleAdminAdsAdd(request, env) {
   if (!isAdmin(request, env)) return json({ error: "unauthorized" }, 401);
   const body = await request.json().catch(() => ({}));
-  const image = body.image || "";
-  const video = body.video || "";
-  const hasImage = /^data:image\/(jpeg|png|webp);base64,/.test(image);
-  const vm = /^data:(video\/(?:mp4|webm|quicktime));base64,/.exec(video);
-  if (!hasImage && !vm) return json({ error: "invalid_media", note: "Add a flyer image or a video." }, 400);
-  if (hasImage && image.length > 900000) return json({ error: "image_too_large" }, 400);
-  const link = (body.link || "").trim();
-  if (link && !/^https?:\/\//i.test(link)) return json({ error: "invalid_link" }, 400);
+  const ads = await getAds(env);
+  if (ads.length >= AD_LIMIT) return json({ error: "limit_reached", note: `You can keep up to ${AD_LIMIT} ads. Delete an old one first.` }, 400);
 
   const id = randomId(6);
-  if (vm) {
-    const b64 = video.slice(video.indexOf(",") + 1);
-    const bin = atob(b64);
-    if (bin.length > 9 * 1024 * 1024) return json({ error: "video_too_large", note: "Keep the video under 9 MB (about 15 seconds)." }, 400);
-    const bytes = new Uint8Array(bin.length);
-    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-    await env.UNLOCKS.put(`ad-media:${id}`, bytes.buffer, { metadata: { type: vm[1] } });
-  }
+  const ad = adFields(
+    { title: "", caption: "", link: "", show_after: 5, duration: 10, sound: true, priority: 5, starts_at: null, ends_at: null, max_impressions: null, active: true, ...body },
+    { id, added_at: Date.now() }
+  );
+  const bad = validateAd(ad);
+  if (bad) return json({ error: bad }, 400);
+  const media = await storeAdMedia(env, id, body);
+  if (media.error) return json({ error: media.error, note: "Keep images under ~800 KB and videos under 9 MB." }, 400);
+  if (media.none) return json({ error: "invalid_media", note: "Add a flyer image or a video." }, 400);
+  ad.image = media.image; ad.has_video = media.has_video; ad.updated_at = ad.added_at;
 
-  const ads = await getAds(env);
-  ads.unshift({
-    id,
-    image: hasImage ? image : "",
-    has_video: !!vm,
-    caption: (body.caption || "").trim().slice(0, 200),
-    link: link || null,
-    show_after: Math.min(Math.max(parseInt(body.show_after, 10) || 5, 1), 120),
-    duration: Math.min(Math.max(parseInt(body.duration, 10) || 10, 3), 120),
-    sound: body.sound !== false,
-    active: true,
-    added_at: Date.now(),
-  });
-  const kept = ads.slice(0, 10);
-  for (const dropped of ads.slice(10)) if (dropped.has_video) await env.UNLOCKS.delete(`ad-media:${dropped.id}`);
-  await env.UNLOCKS.put("ads", JSON.stringify(kept));
-  return json({ ok: true });
+  ads.unshift(ad);
+  await env.UNLOCKS.put("ads", JSON.stringify(ads));
+  return json({ ok: true, id });
 }
 
+// Edit fields, replace media, pause/activate, reset stats, or delete.
 async function handleAdminAdsUpdate(request, env) {
   if (!isAdmin(request, env)) return json({ error: "unauthorized" }, 401);
   const body = await request.json().catch(() => ({}));
   let ads = await getAds(env);
+  const idx = ads.findIndex((a) => a.id === body.id);
+  if (idx === -1) return json({ error: "not_found" }, 404);
+
   if (body.remove) {
-    const gone = ads.find((a) => a.id === body.id);
-    if (gone && gone.has_video) await env.UNLOCKS.delete(`ad-media:${gone.id}`);
-    ads = ads.filter((a) => a.id !== body.id);
+    const gone = ads[idx];
+    if (gone.has_video) await env.UNLOCKS.delete(`ad-media:${gone.id}`);
+    await env.UNLOCKS.delete(`ad-stats:${gone.id}`);
+    ads.splice(idx, 1);
+    await env.UNLOCKS.put("ads", JSON.stringify(ads));
+    return json({ ok: true });
   }
-  else ads = ads.map((a) => (a.id === body.id ? { ...a, active: !!body.active } : a));
+  if (body.reset_stats) {
+    await env.UNLOCKS.delete(`ad-stats:${body.id}`);
+  }
+
+  const { id, image, video, remove, reset_stats, ...fields } = body;
+  const updated = adFields(fields, ads[idx]);
+  const bad = validateAd(updated);
+  if (bad) return json({ error: bad }, 400);
+
+  // Changing the end date, the cap or turning it back on revives an expired ad.
+  if ("ends_at" in fields || "max_impressions" in fields || "active" in fields || reset_stats) {
+    delete updated.expired_at;
+  }
+
+  if (image || video) {
+    const media = await storeAdMedia(env, id, { image, video });
+    if (media.error) return json({ error: media.error }, 400);
+    if (!media.none) {
+      if (ads[idx].has_video && !media.has_video) await env.UNLOCKS.delete(`ad-media:${id}`);
+      updated.image = media.image; updated.has_video = media.has_video;
+    }
+  }
+  updated.updated_at = Date.now();
+  ads[idx] = updated;
   await env.UNLOCKS.put("ads", JSON.stringify(ads));
   return json({ ok: true });
+}
+
+// Cron: stamp ads whose campaign ended (date or impression cap) as expired and
+// switch them off. Only writes to KV when something actually changed.
+async function expireAds(env) {
+  try {
+    const now = Date.now();
+    const ads = await getAds(env);
+    let changed = false;
+    for (const ad of ads) {
+      if (ad.expired_at) continue;
+      let ended = ad.ends_at && now >= ad.ends_at;
+      if (!ended && ad.max_impressions) ended = (await getAdStats(env, ad.id)).impressions >= ad.max_impressions;
+      if (ended) { ad.expired_at = now; ad.active = false; changed = true; }
+    }
+    if (changed) await env.UNLOCKS.put("ads", JSON.stringify(ads));
+  } catch (e) { console.log("ad expiry error", String(e)); }
 }
 
 async function handleAdminExclusiveHistoryEdit(request, env) {
@@ -1692,6 +1830,8 @@ export default {
     try {
       if (url.pathname === "/ads-current") return await handleAdsCurrent(request, env);
       if (url.pathname === "/ad-media") return await handleAdMedia(request, env);
+      if (url.pathname === "/ads-impression" && request.method === "POST") return await handleAdEvent(request, env, "impression");
+      if (url.pathname === "/ads-click" && request.method === "POST") return await handleAdEvent(request, env, "click");
       if (url.pathname === "/agent-forgot" && request.method === "POST") return await handleAgentForgot(request, env);
       if (url.pathname === "/agent-reset-password" && request.method === "POST") return await handleAgentResetPassword(request, env);
       if (url.pathname === "/admin/agent-reset-password" && request.method === "POST") return await handleAdminAgentResetPassword(request, env);
@@ -1758,5 +1898,6 @@ export default {
   async scheduled(event, env, ctx) {
     if (event.cron === "0 1 * * *") ctx.waitUntil(expireInactiveAgents(env));
     ctx.waitUntil(maybePublishScheduled(env));
+    ctx.waitUntil(expireAds(env));
   },
 };

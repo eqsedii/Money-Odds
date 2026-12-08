@@ -272,6 +272,12 @@
   fetch(API + '/ads-current').then(function(r){ return r.json(); }).then(function(d){
     var ad = d && d.ad;
     if (!ad || (!ad.image && !ad.video_url)) return;
+    // Report views/clicks to the admin Ad Manager (fire-and-forget).
+    function track(path){
+      var payload = JSON.stringify({ id: ad.id });
+      try { if (navigator.sendBeacon && navigator.sendBeacon(API + path, payload)) return; } catch(e){}
+      try { fetch(API + path, { method: 'POST', body: payload, keepalive: true }).catch(function(){}); } catch(e){}
+    }
     // Phones only allow sound after a tap, so prepare audio on the visitor's
     // first touch anywhere on the page. The ad chime then plays when it shows.
     if (ad.sound !== false) {
@@ -329,6 +335,7 @@
       if (ad.caption) { var c = document.createElement('div'); c.className = 'moad-cap'; c.textContent = ad.caption; inner.appendChild(c); }
       if (ad.link) {
         var a = document.createElement('a'); a.className = 'moad-go'; a.href = ad.link; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'Open';
+        a.addEventListener('click', function(){ track('/ads-click'); });
         inner.appendChild(a);
       }
       var bar = document.createElement('div'); bar.className = 'moad-bar'; bar.style.animationDuration = secs + 's';
@@ -357,6 +364,7 @@
         var c = ac(); if (c && c.resume) c.resume().then(function(){ startSound(); }).catch(function(){});
       }
       document.body.appendChild(o);
+      track('/ads-impression');
       if (ad.sound !== false) {
         if (!startSound()) {
           hint = document.createElement('div');
