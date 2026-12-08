@@ -184,7 +184,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan);}
 #adManager .ad-tabs button.on{background:var(--gold-soft);border-color:var(--gold);color:var(--gold);}
 #adManager .ad-row{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;}
 #adManager .ad-row:last-child{border-bottom:none;}
-#adManager .ad-thumb{width:54px;height:54px;flex:none;object-fit:cover;border-radius:8px;background:#222;display:flex;align-items:center;justify-content:center;}
+#adManager .ad-thumb{width:64px;height:64px;cursor:pointer;flex:none;object-fit:cover;border-radius:8px;background:#222;display:flex;align-items:center;justify-content:center;}
 #adManager .ad-badge{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:600;margin-right:4px;}
 #adManager .st-live{background:#1f8a4c33;color:#3ddc84;}
 #adManager .st-scheduled{background:#2a7fff26;color:#6aa8ff;}
@@ -204,6 +204,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan);}
 <input type="file" id="adFile" accept="image/*">
 <label>Or a short video (mp4, max 9 MB, about 15 seconds)</label>
 <input type="file" id="adVideo" accept="video/mp4,video/webm,video/quicktime">
+<div id="adMediaPrev" style="display:none;margin:-4px 0 12px;border-radius:10px;overflow:hidden;background:#000;text-align:center;"></div>
 <input type="text" id="adCaption" placeholder="Caption shown to visitors">
 <input type="url" id="adLink" placeholder="Link (optional)">
 <div class="adgrid">
@@ -212,18 +213,31 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan);}
 </select></div>
 <div><label>Stop after impressions (blank = no cap)</label><input type="number" id="adMaxImp" min="1" placeholder="e.g. 5000"></div>
 <div><label>Start (blank = now)</label><input type="datetime-local" id="adStart"></div>
-<div><label>End (blank = never)</label><input type="datetime-local" id="adEnd"></div>
+<div><label>Run for (days, blank = no end)</label><input type="number" id="adDays" min="1" placeholder="e.g. 7"></div>
 <div><label>Show after (seconds)</label><input type="number" id="adDelay" value="5" min="1"></div>
 <div><label>Stay for (seconds)</label><input type="number" id="adDuration" value="10" min="3"></div>
+<div><label>Can close after (seconds, 0 = anytime)</label><input type="number" id="adSkip" value="0" min="0" max="60"></div>
 </div>
+<p class="note" id="adEndsNote" style="margin:-4px 0 10px;"></p>
 <label style="display:flex;gap:8px;align-items:center;"><input type="checkbox" id="adSound" checked style="width:auto;margin:0;"> Gentle sound when the ad appears</label>
 <label style="display:flex;gap:8px;align-items:center;margin-top:8px;"><input type="checkbox" id="adActive" checked style="width:auto;margin:0;"> Active (untick to save as paused)</label>
 <div class="btn-row">
+<button class="btn btn-cyan" onclick="previewAd()">👁 Preview</button>
 <button class="btn btn-gold" id="adSaveBtn" onclick="saveAd()">Publish ad</button>
 <button class="btn btn-plain" id="adCancelBtn" style="display:none;" onclick="resetAdForm()">Cancel edit</button>
 </div>
 <div class="status-msg" id="adStatus"></div>
-<p class="note" style="margin-top:8px;">Higher priority ads are shown more often. Ads stop automatically at their end time or impression cap.</p>
+<p class="note" style="margin-top:8px;">Higher priority ads play earlier and more often. Ads stop automatically when their days run out or they hit the impression cap. Videos longer than “Stay for” play to the end.</p>
+
+<div style="border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:14px;">
+<label style="font-weight:600;">Ad queue (applies to every visitor)</label>
+<div class="adgrid">
+<div><label>Ads per visit</label><input type="number" id="adPerVisit" min="1" max="10" value="3"></div>
+<div><label>Pause between ads (seconds)</label><input type="number" id="adGap" min="1" max="60" value="3"></div>
+</div>
+<div class="btn-row"><button class="btn btn-plain" onclick="saveAdSettings()">Save queue settings</button></div>
+<div class="status-msg" id="adSetStatus"></div>
+</div>
 
 <div class="ad-tabs" id="adTabs">
 <button class="on" data-f="all" onclick="setAdFilter('all')">All</button>
@@ -1195,6 +1209,62 @@ function toLocalInput(ms){
   return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`;
 }
 function fromLocalInput(v){ return v ? new Date(v).getTime() : null; }
+const DAY = 86400000;
+function adEndFrom(startMs, days){ return days > 0 ? Math.max(startMs || 0, Date.now()) + days * DAY : null; }
+function updateEndsNote(){
+  const days = parseInt(document.getElementById("adDays").value, 10);
+  const start = fromLocalInput(document.getElementById("adStart").value);
+  const el = document.getElementById("adEndsNote");
+  el.textContent = days > 0 ? `Ends ${fmtWhen(adEndFrom(start, days))} (${days} day${days > 1 ? "s" : ""} from ${start && start > Date.now() ? "the start" : "now"}).` : "Runs until you pause or delete it.";
+}
+
+// Show the picked image/video right under the file inputs.
+let adPrevUrl = null;
+function showPickedMedia(src, isVideo){
+  const box = document.getElementById("adMediaPrev");
+  if(!src){ box.style.display = "none"; box.innerHTML = ""; return; }
+  box.style.display = "block";
+  box.innerHTML = isVideo
+    ? `<video src="${src}" controls playsinline muted style="width:100%;max-height:300px;display:block;"></video>`
+    : `<img src="${src}" style="width:100%;max-height:300px;object-fit:contain;display:block;">`;
+}
+function onAdFilePicked(){
+  const f = document.getElementById("adFile").files[0], v = document.getElementById("adVideo").files[0];
+  if(adPrevUrl){ URL.revokeObjectURL(adPrevUrl); adPrevUrl = null; }
+  const pick = v || f;
+  if(pick){ adPrevUrl = URL.createObjectURL(pick); showPickedMedia(adPrevUrl, !!v); }
+  else if(adEditing){ const a = adCache.find(x => x.id === adEditing); a && showPickedMedia(a.has_video ? adVideoUrl(a.id) : a.image, a.has_video); }
+  else showPickedMedia(null);
+}
+function adVideoUrl(id){ return `${WORKER_BASE}/ad-media?id=${id}`; }
+
+// Opens the real popup (same look as the website) using what's in the form.
+function previewAd(id){
+  if(!window.MoAd){ setStatus("adStatus", false, "Preview is still loading, try again in a second."); return; }
+  let ad;
+  if(id){
+    const a = adCache.find(x => x.id === id); if(!a) return;
+    ad = { ...a, video_url: a.has_video ? adVideoUrl(a.id) : null };
+  } else {
+    const f = document.getElementById("adFile").files[0], v = document.getElementById("adVideo").files[0];
+    const editing = adEditing && adCache.find(x => x.id === adEditing);
+    const b = adFormBody();
+    ad = { caption: b.caption, link: b.link, duration: parseInt(b.duration, 10) || 10, skip_after: parseInt(b.skip_after, 10) || 0, sound: b.sound, image: "", video_url: null };
+    if(v) ad.video_url = URL.createObjectURL(v);
+    if(f) ad.image = URL.createObjectURL(f);
+    if(!v && !f && editing){ ad.image = editing.image; if(editing.has_video) ad.video_url = adVideoUrl(editing.id); }
+    if(!ad.image && !ad.video_url){ setStatus("adStatus", false, "Pick an image or video first."); return; }
+  }
+  window.MoAd.preview(ad);
+}
+
+async function saveAdSettings(){
+  const body = { per_visit: document.getElementById("adPerVisit").value, gap: document.getElementById("adGap").value };
+  const res = await fetch(`${WORKER_BASE}/admin/ads-settings`, { method: "POST", headers: adminHeaders(), body: JSON.stringify(body) });
+  const data = await res.json().catch(() => ({}));
+  setStatus("adSetStatus", !!data.ok, data.ok ? `✓ Visitors now get up to ${data.settings.per_visit} ad(s), ${data.settings.gap}s apart.` : "Error: " + (data.error || res.status));
+}
+
 function fmtWhen(ms){ return ms ? new Date(ms).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : ""; }
 
 function setAdFilter(f){
@@ -1209,6 +1279,7 @@ async function loadAds(){
     const res = await fetch(`${WORKER_BASE}/admin/ads-list`, { headers: adminHeaders() });
     const data = await res.json();
     adCache = data.ads || [];
+    if(data.settings){ document.getElementById("adPerVisit").value = data.settings.per_visit; document.getElementById("adGap").value = data.settings.gap; }
     const sum = k => adCache.reduce((t, a) => t + ((a.stats && a.stats[k]) || 0), 0);
     const count = s => adCache.filter(a => a.status === s).length;
     document.getElementById("adSummary").innerHTML =
@@ -1227,15 +1298,18 @@ function renderAds(){
     const ctr = imp ? (clk / imp * 100).toFixed(1) + "%" : "–";
     const cap = a.max_impressions ? ` / ${a.max_impressions.toLocaleString()}` : "";
     const sched = [a.starts_at ? "From " + fmtWhen(a.starts_at) : "", a.ends_at ? "Until " + fmtWhen(a.ends_at) : ""].filter(Boolean).join(" · ") || "No end date";
-    const thumb = a.image ? `<img class="ad-thumb" src="${a.image}" alt="">` : `<span class="ad-thumb">🎬</span>`;
+    const thumb = a.has_video
+      ? `<video class="ad-thumb" src="${adVideoUrl(a.id)}#t=0.5" muted playsinline preload="metadata" ${a.image ? `poster="${a.image}"` : ""} onclick="previewAd('${a.id}')" title="Tap to preview"></video>`
+      : `<img class="ad-thumb" src="${a.image}" alt="" onclick="previewAd('${a.id}')" title="Tap to preview">`;
     const canToggle = a.status !== "expired";
     return `<div class="ad-row">${thumb}<div style="flex:1;min-width:0;">
       <div><span class="ad-badge st-${a.status}">${a.status}</span><b>${esc(a.title || a.caption) || "(untitled)"}</b></div>
-      <div class="note">Priority ${a.priority || 5} · ${a.show_after}s delay · ${a.duration}s on screen</div>
+      <div class="note">Priority ${a.priority || 5} · ${a.show_after}s delay · ${a.duration}s on screen · ${a.skip_after ? "closable after " + a.skip_after + "s" : "closable anytime"}</div>
       <div class="note">${esc(sched)}</div>
       <div class="note">👁 ${imp.toLocaleString()}${cap} views · 👆 ${clk.toLocaleString()} clicks · CTR ${ctr}${s.last_shown ? " · last seen " + fmtWhen(s.last_shown) : ""}</div>
       <div class="ad-acts">
         ${canToggle ? `<button class="btn btn-cyan" onclick="toggleAd('${a.id}', ${!a.active})">${a.active ? "Pause" : "Activate"}</button>` : ""}
+        <button class="btn btn-plain" onclick="previewAd('${a.id}')">Preview</button>
         <button class="btn btn-gold" onclick="editAd('${a.id}')">${a.status === "expired" ? "Edit / renew" : "Edit"}</button>
         <button class="btn btn-plain" onclick="resetAdStats('${a.id}')">Reset stats</button>
         <button class="btn btn-danger" onclick="removeAd('${a.id}')">Delete</button>
@@ -1248,7 +1322,8 @@ function adFormBody(){
   return {
     title: v("adTitle"), caption: v("adCaption"), link: v("adLink"),
     priority: v("adPriority"), max_impressions: v("adMaxImp") || null,
-    starts_at: fromLocalInput(v("adStart")), ends_at: fromLocalInput(v("adEnd")),
+    starts_at: fromLocalInput(v("adStart")), ends_at: adEndFrom(fromLocalInput(v("adStart")), parseInt(v("adDays"), 10)),
+    skip_after: v("adSkip") || 0,
     show_after: v("adDelay"), duration: v("adDuration"),
     sound: document.getElementById("adSound").checked,
     active: document.getElementById("adActive").checked,
@@ -1257,10 +1332,12 @@ function adFormBody(){
 
 function resetAdForm(){
   adEditing = null;
-  ["adTitle","adCaption","adLink","adMaxImp","adStart","adEnd","adFile","adVideo"].forEach(id => document.getElementById(id).value = "");
+  ["adTitle","adCaption","adLink","adMaxImp","adStart","adDays","adFile","adVideo"].forEach(id => document.getElementById(id).value = "");
   document.getElementById("adPriority").value = "5";
   document.getElementById("adDelay").value = "5";
   document.getElementById("adDuration").value = "10";
+  document.getElementById("adSkip").value = "0";
+  showPickedMedia(null); updateEndsNote();
   document.getElementById("adSound").checked = true;
   document.getElementById("adActive").checked = true;
   document.getElementById("adSaveBtn").textContent = "Publish ad";
@@ -1274,15 +1351,18 @@ function editAd(id){
   const set = (k, val) => document.getElementById(k).value = val == null ? "" : val;
   set("adTitle", a.title); set("adCaption", a.caption); set("adLink", a.link);
   set("adPriority", String(a.priority || 5)); set("adMaxImp", a.max_impressions);
-  set("adStart", toLocalInput(a.starts_at)); set("adEnd", toLocalInput(a.ends_at));
+  set("adStart", toLocalInput(a.starts_at));
+  set("adDays", a.ends_at && a.ends_at > Date.now() ? Math.ceil((a.ends_at - Math.max(a.starts_at || 0, Date.now())) / DAY) : "");
+  set("adSkip", a.skip_after || 0);
   set("adDelay", a.show_after); set("adDuration", a.duration);
   document.getElementById("adFile").value = ""; document.getElementById("adVideo").value = "";
   document.getElementById("adSound").checked = a.sound !== false;
   document.getElementById("adActive").checked = a.status === "expired" ? true : !!a.active;
+  showPickedMedia(a.has_video ? adVideoUrl(a.id) : a.image, a.has_video); updateEndsNote();
   document.getElementById("adSaveBtn").textContent = "Save changes";
   document.getElementById("adCancelBtn").style.display = "";
   const note = document.getElementById("adEditNote");
-  note.textContent = `Editing “${a.title || a.caption || "untitled"}”. Leave the files empty to keep the current media.` + (a.status === "expired" ? " To renew, move the end date forward or raise the impression cap." : "");
+  note.textContent = `Editing “${a.title || a.caption || "untitled"}”. Leave the files empty to keep the current media.` + (a.status === "expired" ? " To renew, enter how many more days it should run (or raise the impression cap)." : "");
   note.style.display = "block";
   document.getElementById("adManager").scrollIntoView({ behavior: "smooth" });
 }
@@ -1293,7 +1373,7 @@ async function saveAd(){
   if(!adEditing && !file && !vfile){ setStatus("adStatus", false, "Choose a flyer image or a video."); return; }
   if(vfile && vfile.size > 9 * 1024 * 1024){ setStatus("adStatus", false, "Video is too big. Keep it under 9 MB."); return; }
   const body = adFormBody();
-  if(body.starts_at && body.ends_at && body.ends_at <= body.starts_at){ setStatus("adStatus", false, "End time must be after the start time."); return; }
+  if(parseInt(body.skip_after, 10) > parseInt(body.duration, 10)){ setStatus("adStatus", false, "“Can close after” can't be longer than “Stay for”."); return; }
   try {
     setStatus("adStatus", true, file || vfile ? "Uploading…" : "Saving…");
     if(file) body.image = await fileToAdImage(file);
@@ -1317,6 +1397,10 @@ async function adUpdate(payload){
   if(!data.ok) setStatus("adStatus", false, "Error: " + (data.error || res.status));
   loadAds();
 }
+["adFile","adVideo"].forEach(id => document.getElementById(id).addEventListener("change", onAdFilePicked));
+["adDays","adStart"].forEach(id => document.getElementById(id).addEventListener("input", updateEndsNote));
+updateEndsNote();
+
 function toggleAd(id, active){ adUpdate({ id, active }); }
 function resetAdStats(id){ if(confirm("Reset views and clicks for this ad to zero?")) adUpdate({ id, reset_stats: true }); }
 function removeAd(id){ if(confirm("Delete this ad permanently?")) { if(adEditing === id) resetAdForm(); adUpdate({ id, remove: true }); } }

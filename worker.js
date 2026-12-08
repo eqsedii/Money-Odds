@@ -375,6 +375,7 @@ function adFields(body, base = {}) {
   if ("show_after" in body) out.show_after = Math.min(Math.max(parseInt(body.show_after, 10) || 5, 1), 120);
   if ("duration" in body) out.duration = Math.min(Math.max(parseInt(body.duration, 10) || 10, 3), 120);
   if ("sound" in body) out.sound = body.sound !== false;
+  if ("skip_after" in body) out.skip_after = Math.min(Math.max(parseInt(body.skip_after, 10) || 0, 0), 60);
   if ("priority" in body) out.priority = Math.min(Math.max(parseInt(body.priority, 10) || 5, 1), 10);
   if ("starts_at" in body) out.starts_at = parseTime(body.starts_at);
   if ("ends_at" in body) out.ends_at = parseTime(body.ends_at);
@@ -386,6 +387,7 @@ function adFields(body, base = {}) {
 function validateAd(ad) {
   if (ad.link && !/^https?:\/\//i.test(ad.link)) return "invalid_link";
   if (ad.starts_at && ad.ends_at && ad.ends_at <= ad.starts_at) return "end_before_start";
+  if (ad.skip_after && ad.skip_after > (ad.duration || 10)) ad.skip_after = ad.duration || 10;
   return null;
 }
 
@@ -407,11 +409,20 @@ async function storeAdMedia(env, id, body) {
   return { image: hasImage ? image : "", has_video: !!vm };
 }
 
-// Picks one live ad. Higher priority = shown more often (weight = priority²,
-// so a priority-10 ad shows ~100x as often as a priority-1 ad).
+// Site-wide queue settings: how many ads one visitor sees per session and the
+// pause between them.
+async function getAdSettings(env) {
+  const raw = await env.UNLOCKS.get("ads-settings");
+  const v = raw ? JSON.parse(raw) : {};
+  return { per_visit: v.per_visit || 3, gap: v.gap || 3 };
+}
+
+// Returns the queue of live ads for one visit, ordered by a weighted shuffle:
+// higher priority = more likely to be near the front (weight = priority²).
+// When one ad finishes the site plays the next one in this list.
 async function handleAdsCurrent(request, env) {
   const now = Date.now();
-  const ads = await getAds(env);
+  const [ads, settings] = await Promise.all([getAds(env), getAdSettings(env)]);
   const candidates = [];
   for (const ad of ads) {
     if (!ad.active || ad.expired_at) continue;
@@ -423,14 +434,34 @@ async function handleAdsCurrent(request, env) {
     }
     candidates.push(ad);
   }
-  if (!candidates.length) return json({ ok: true, ad: null });
-  const weights = candidates.map((a) => Math.pow(a.priority || 5, 2));
-  let r = Math.random() * weights.reduce((x, y) => x + y, 0);
-  let ad = candidates[0];
-  for (let i = 0; i < candidates.length; i++) { r -= weights[i]; if (r <= 0) { ad = candidates[i]; break; } }
-  const out = { id: ad.id, image: ad.image, caption: ad.caption, link: ad.link, show_after: ad.show_after, duration: ad.duration, sound: ad.sound };
-  if (ad.has_video) out.video_url = `${new URL(request.url).origin}/ad-media?id=${ad.id}`;
-  return json({ ok: true, ad: out });
+  const origin = new URL(request.url).origin;
+  const queue = [];
+  const pool = candidates.slice();
+  while (pool.length && queue.length < settings.per_visit) {
+    const weights = pool.map((a) => Math.pow(a.priority || 5, 2));
+    let r = Math.random() * weights.reduce((x, y) => x + y, 0);
+    let pick = 0;
+    for (let i = 0; i < pool.length; i++) { r -= weights[i]; if (r <= 0) { pick = i; break; } }
+    const ad = pool.splice(pick, 1)[0];
+    const out = { id: ad.id, image: ad.image, caption: ad.caption, link: ad.link, show_after: ad.show_after, duration: ad.duration, sound: ad.sound, skip_after: ad.skip_after || 0 };
+    if (ad.has_video) out.video_url = `${origin}/ad-media?id=${ad.id}`;
+    queue.push(out);
+  }
+  return json({ ok: true, ads: queue, ad: queue[0] || null, per_visit: settings.per_visit, gap: settings.gap });
+}
+
+async function handleAdminAdsSettings(request, env) {
+  if (!isAdmin(request, env)) return json({ error: "unauthorized" }, 401);
+  if (request.method === "POST") {
+    const body = await request.json().catch(() => ({}));
+    const v = {
+      per_visit: Math.min(Math.max(parseInt(body.per_visit, 10) || 3, 1), 10),
+      gap: Math.min(Math.max(parseInt(body.gap, 10) || 3, 1), 60),
+    };
+    await env.UNLOCKS.put("ads-settings", JSON.stringify(v));
+    return json({ ok: true, settings: v });
+  }
+  return json({ ok: true, settings: await getAdSettings(env) });
 }
 
 // Public: the site reports a view or a click. Accepts JSON or sendBeacon text.
@@ -477,7 +508,7 @@ async function handleAdminAdsList(request, env) {
     const stats = await getAdStats(env, ad.id);
     out.push({ ...ad, priority: ad.priority || 5, stats, status: adStatus(ad, stats, now) });
   }
-  return json({ ok: true, ads: out, limit: AD_LIMIT, now });
+  return json({ ok: true, ads: out, limit: AD_LIMIT, now, settings: await getAdSettings(env) });
 }
 
 async function handleAdminAdsAdd(request, env) {
@@ -488,7 +519,7 @@ async function handleAdminAdsAdd(request, env) {
 
   const id = randomId(6);
   const ad = adFields(
-    { title: "", caption: "", link: "", show_after: 5, duration: 10, sound: true, priority: 5, starts_at: null, ends_at: null, max_impressions: null, active: true, ...body },
+    { title: "", caption: "", link: "", show_after: 5, duration: 10, sound: true, skip_after: 0, priority: 5, starts_at: null, ends_at: null, max_impressions: null, active: true, ...body },
     { id, added_at: Date.now() }
   );
   const bad = validateAd(ad);
@@ -1843,6 +1874,7 @@ export default {
       if (url.pathname === "/admin/special-links-add" && request.method === "POST") return await handleAdminSpecialLinkAdd(request, env);
       if (url.pathname === "/admin/special-links-remove" && request.method === "POST") return await handleAdminSpecialLinkRemove(request, env);
       if (url.pathname === "/admin/ads-list") return await handleAdminAdsList(request, env);
+      if (url.pathname === "/admin/ads-settings") return await handleAdminAdsSettings(request, env);
       if (url.pathname === "/admin/ads-add" && request.method === "POST") return await handleAdminAdsAdd(request, env);
       if (url.pathname === "/admin/ads-update" && request.method === "POST") return await handleAdminAdsUpdate(request, env);
       if (url.pathname === "/payhero-initiate" && request.method === "POST") return await handlePayheroInitiate(request, env);

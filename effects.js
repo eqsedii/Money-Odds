@@ -192,12 +192,12 @@
   };
 })();
 
-/* ---- Promo ad: small, non-blocking card managed from the admin panel.
-   Shows once per browser session, after a short delay, then closes itself. ---- */
+/* ---- Promo ads: non-blocking cards managed from the admin Ad Manager.
+   Several live ads play one after another (a queue), once per browser
+   session. The admin panel uses window.MoAd.preview() to show the real look. ---- */
 (function(){
-  if (/^\/(admin|agents)(\.html)?\/?$/.test(location.pathname)) return;
-  try { if (sessionStorage.getItem('moAdSeen')) return; } catch(e){}
   var API = 'https://money-odds-api.arphaxad98.workers.dev';
+  var onAdminPage = /^\/(admin|agents)(\.html)?\/?$/.test(location.pathname);
 
   var css = document.createElement('style');
   css.textContent =
@@ -207,19 +207,25 @@
     '@keyframes moAdShine{0%{transform:translateX(-120%) skewX(-18deg)}60%,100%{transform:translateX(220%) skewX(-18deg)}}' +
     '@keyframes moAdBar{from{transform:scaleX(1)}to{transform:scaleX(0)}}' +
     '@keyframes moAdPulse{0%,100%{box-shadow:0 0 0 0 rgba(45,225,232,.45)}50%{box-shadow:0 0 0 8px rgba(45,225,232,0)}}' +
-    '.moad{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:100000;width:min(280px,86vw);border-radius:16px;padding:2px;overflow:hidden;animation:moAdIn .55s cubic-bezier(.2,.9,.3,1.2) both;box-shadow:0 14px 40px rgba(0,0,0,.55),0 0 24px rgba(45,225,232,.18);}' +
+    '.moad{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:100000;width:min(420px,94vw);max-height:calc(100vh - 28px);border-radius:18px;padding:2px;overflow:hidden;animation:moAdIn .55s cubic-bezier(.2,.9,.3,1.2) both;box-shadow:0 18px 50px rgba(0,0,0,.6),0 0 28px rgba(45,225,232,.2);}' +
     '.moad.out{animation:moAdOut .35s ease-in both}' +
     '.moad::before{content:"";position:absolute;left:-50%;top:-50%;width:200%;height:200%;background:conic-gradient(from 0deg,#2DE1E8,#7C5CFF,#F5B93A,#2DE1E8);animation:moAdSpin 4s linear infinite;}' +
-    '.moad-in{position:relative;background:#101722;border-radius:14px;overflow:hidden;}' +
-    '.moad-media{position:relative;overflow:hidden;line-height:0;}' +
-    '.moad-media img,.moad-media video{display:block;width:100%;max-height:34vh;object-fit:cover;}' +
-    '.moad-media::after{content:"";position:absolute;top:0;left:0;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);animation:moAdShine 3.2s ease-in-out .6s infinite;pointer-events:none;}' +
-    '.moad-cap{color:#fff;font:700 13.5px/1.35 system-ui,sans-serif;padding:9px 12px 4px;text-align:center;}' +
-    '.moad-go{display:block;margin:6px 12px 10px;padding:8px 0;border-radius:999px;background:#2DE1E8;color:#03181a;font:700 13px system-ui,sans-serif;text-align:center;text-decoration:none;animation:moAdPulse 2s ease-in-out infinite;}' +
+    '.moad-in{position:relative;background:#101722;border-radius:16px;overflow:hidden;}' +
+    '.moad-media{position:relative;overflow:hidden;line-height:0;background:#000;display:flex;justify-content:center;}' +
+    '.moad-media img,.moad-media video{display:block;width:100%;height:auto;max-height:60vh;object-fit:contain;}' +
+    '.moad-media::after{content:"";position:absolute;top:0;left:0;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent);animation:moAdShine 3.2s ease-in-out .6s infinite;pointer-events:none;}' +
+    '.moad-cap{color:#fff;font:700 15px/1.35 system-ui,sans-serif;padding:10px 14px 4px;text-align:center;}' +
+    '.moad-go{display:block;margin:8px 14px 12px;padding:10px 0;border-radius:999px;background:#2DE1E8;color:#03181a;font:700 14px system-ui,sans-serif;text-align:center;text-decoration:none;animation:moAdPulse 2s ease-in-out infinite;}' +
     '.moad-bar{height:3px;background:linear-gradient(90deg,#2DE1E8,#7C5CFF);transform-origin:left;animation:moAdBar linear forwards;}' +
-    '.moad-x,.moad-snd{position:absolute;top:6px;width:26px;height:26px;border-radius:50%;border:none;background:rgba(0,0,0,.55);color:#fff;font-size:15px;line-height:26px;padding:0;cursor:pointer;z-index:3;}' +
-    '.moad-x{right:6px;font-size:18px}.moad-snd{left:6px}' +
-    '@media (prefers-reduced-motion:reduce){.moad,.moad::before,.moad-media::after,.moad-go{animation:none!important}.moad{opacity:1;transform:translate(-50%,0)}}';
+    '.moad-x,.moad-snd{position:absolute;top:8px;min-width:30px;height:30px;border-radius:999px;border:none;background:rgba(0,0,0,.6);color:#fff;font:600 18px/30px system-ui,sans-serif;padding:0 8px;cursor:pointer;z-index:3;}' +
+    '.moad-x{right:8px}.moad-snd{left:8px;font-size:15px}' +
+    '.moad-x.lock{font-size:11px;cursor:default;opacity:.85}' +
+    '.moad-count{position:absolute;bottom:8px;left:8px;z-index:3;background:rgba(0,0,0,.6);color:#fff;font:700 11px/1 system-ui,sans-serif;padding:5px 9px;border-radius:999px;display:flex;gap:6px;align-items:center;}' +
+    '.moad-dots{display:flex;gap:3px}.moad-dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.35)}.moad-dots i.on{background:#2DE1E8}' +
+    '.moad-tag{position:absolute;bottom:8px;right:8px;z-index:3;background:rgba(0,0,0,.6);color:#cfd8e3;font:600 10px/1 system-ui,sans-serif;padding:5px 8px;border-radius:999px;letter-spacing:.04em}' +
+    '.moad-toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:100000;background:#101722;color:#fff;border:1px solid #2DE1E855;box-shadow:0 10px 30px rgba(0,0,0,.5);border-radius:999px;padding:9px 16px;font:600 13px system-ui,sans-serif;display:flex;gap:8px;align-items:center;animation:moAdIn .4s ease both;white-space:nowrap}' +
+    '.moad-toast b{color:#2DE1E8}' +
+    '@media (prefers-reduced-motion:reduce){.moad,.moad::before,.moad-media::after,.moad-go,.moad-toast{animation:none!important}.moad{opacity:1;transform:translate(-50%,0)}}';
   document.head.appendChild(css);
 
   // Sound effects made with the Web Audio API (no audio files needed):
@@ -269,116 +275,217 @@
     tone(440, 0.24, 0.7, 0.2, 'sine');
   }
 
-  fetch(API + '/ads-current').then(function(r){ return r.json(); }).then(function(d){
-    var ad = d && d.ad;
-    if (!ad || (!ad.image && !ad.video_url)) return;
-    // Report views/clicks to the admin Ad Manager (fire-and-forget).
-    function track(path){
-      var payload = JSON.stringify({ id: ad.id });
-      try { if (navigator.sendBeacon && navigator.sendBeacon(API + path, payload)) return; } catch(e){}
-      try { fetch(API + path, { method: 'POST', body: payload, keepalive: true }).catch(function(){}); } catch(e){}
+  var userMuted = false, audioArmed = false;
+  // Phones only allow sound after a tap, so prepare audio on the visitor's
+  // first touch anywhere on the page. The ad chime then plays when it shows.
+  function armAudio(){
+    if (audioArmed) return; audioArmed = true;
+    var evs = ['pointerdown', 'touchstart', 'click', 'keydown'];
+    var unlock = function(){
+      try {
+        ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+        var done = function(){ if (ctx.state === 'running') evs.forEach(function(e){ window.removeEventListener(e, unlock, true); }); };
+        if (ctx.state !== 'running') { var p = ctx.resume(); if (p && p.then) p.then(done); } else done();
+      } catch(e){}
+    };
+    evs.forEach(function(e){ window.addEventListener(e, unlock, true); });
+  }
+
+  // Report views/clicks to the admin Ad Manager (fire-and-forget).
+  function track(id, path){
+    var payload = JSON.stringify({ id: id });
+    try { if (navigator.sendBeacon && navigator.sendBeacon(API + path, payload)) return; } catch(e){}
+    try { fetch(API + path, { method: 'POST', body: payload, keepalive: true }).catch(function(){}); } catch(e){}
+  }
+
+  // Small pill used to tell the visitor what's coming ("3 ads coming up").
+  function toast(html, secs, done){
+    var t = document.createElement('div'); t.className = 'moad-toast';
+    document.body.appendChild(t);
+    var left = secs;
+    function draw(){ t.innerHTML = html.replace('{s}', '<b>' + left + 's</b>'); }
+    draw();
+    var iv = setInterval(function(){
+      left--;
+      if (left <= 0) { clearInterval(iv); t.remove(); done && done(); } else draw();
+    }, 1000);
+  }
+
+  // Shows one ad card. pos = { index, total, preview }. Calls done() when closed.
+  function showAd(ad, pos, done){
+    var secs = Math.max(ad.duration || 10, 3);
+    var lockSecs = Math.min(Math.max(parseInt(ad.skip_after, 10) || 0, 0), secs);
+    var soundOn = ad.sound !== false;
+    var o = document.createElement('div'); o.className = 'moad';
+    var inner = document.createElement('div'); inner.className = 'moad-in';
+    var media = document.createElement('div'); media.className = 'moad-media';
+    var vid = null;
+    if (ad.video_url) {
+      vid = document.createElement('video');
+      vid.src = ad.video_url; vid.muted = !soundOn || userMuted; vid.autoplay = true; vid.loop = true; vid.playsInline = true;
+      vid.setAttribute('playsinline', '');
+      if (ad.image) vid.poster = ad.image;
+      media.appendChild(vid);
+    } else {
+      var img = document.createElement('img'); img.src = ad.image; img.alt = 'Ad'; media.appendChild(img);
     }
-    // Phones only allow sound after a tap, so prepare audio on the visitor's
-    // first touch anywhere on the page. The ad chime then plays when it shows.
-    if (ad.sound !== false) {
-      var evs = ['pointerdown', 'touchstart', 'click', 'keydown'];
-      var unlock = function(){
-        try {
-          ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
-          var done = function(){ if (ctx.state === 'running') evs.forEach(function(e){ window.removeEventListener(e, unlock, true); }); };
-          if (ctx.state !== 'running') { var p = ctx.resume(); if (p && p.then) p.then(done); } else done();
-        } catch(e){}
+    inner.appendChild(media);
+
+    // "Ad 2 of 3" with progress dots, so visitors know how many are coming.
+    var cnt = document.createElement('div'); cnt.className = 'moad-count';
+    if (pos.total > 1) {
+      var dots = '<span class="moad-dots">';
+      for (var i = 0; i < pos.total; i++) dots += '<i class="' + (i <= pos.index ? 'on' : '') + '"></i>';
+      cnt.innerHTML = 'Ad ' + (pos.index + 1) + ' of ' + pos.total + ' ' + dots + '</span>';
+    } else cnt.textContent = pos.preview ? 'Preview' : 'Ad';
+    media.appendChild(cnt);
+    if (pos.total > 1 && pos.index < pos.total - 1) {
+      var tag = document.createElement('div'); tag.className = 'moad-tag';
+      tag.textContent = (pos.total - pos.index - 1) + ' more after this';
+      media.appendChild(tag);
+    }
+
+    // Close button: locked with a countdown for the first `skip_after` seconds.
+    var x = document.createElement('button'); x.className = 'moad-x'; x.setAttribute('aria-label', 'Close');
+    media.appendChild(x);
+    var unlocked = lockSecs <= 0;
+    function drawX(left){
+      if (left > 0) { x.className = 'moad-x lock'; x.textContent = 'Close in ' + left; x.disabled = true; }
+      else { x.className = 'moad-x'; x.textContent = '×'; x.disabled = false; unlocked = true; }
+    }
+    drawX(lockSecs);
+    if (!unlocked) {
+      var lockLeft = lockSecs;
+      var lockIv = setInterval(function(){ lockLeft--; drawX(lockLeft); if (lockLeft <= 0) clearInterval(lockIv); }, 1000);
+    }
+
+    var started = false, closed = false, hint = null;
+    function startSound(){
+      if (started || closed || userMuted || !running()) return false;
+      started = true;
+      popSound();
+      if (!vid) loopStart();
+      if (hint) { hint.remove(); hint = null; }
+      return true;
+    }
+    if (soundOn) {
+      var sb = document.createElement('button'); sb.className = 'moad-snd'; sb.textContent = userMuted ? '🔕' : '🔔'; sb.setAttribute('aria-label', 'Sound');
+      sb.onclick = function(){
+        userMuted = !userMuted; sb.textContent = userMuted ? '🔕' : '🔔';
+        if (vid) vid.muted = userMuted;
+        if (userMuted) { loopStop(); return; }
+        var c = ac(); if (c && c.resume) c.resume().then(function(){ if (!started) startSound(); else if (!vid) loopStart(); });
       };
-      evs.forEach(function(e){ window.addEventListener(e, unlock, true); });
+      media.appendChild(sb);
     }
-    setTimeout(function(){
-      try { if (sessionStorage.getItem('moAdSeen')) return; sessionStorage.setItem('moAdSeen', '1'); } catch(e){}
-      var secs = ad.duration || 10;
-      var o = document.createElement('div'); o.className = 'moad';
-      var inner = document.createElement('div'); inner.className = 'moad-in';
-      var media = document.createElement('div'); media.className = 'moad-media';
-      var vid = null;
-      if (ad.video_url) {
-        vid = document.createElement('video');
-        vid.src = ad.video_url; vid.muted = ad.sound === false; vid.autoplay = true; vid.loop = true; vid.playsInline = true;
-        vid.setAttribute('playsinline', '');
-        if (ad.image) vid.poster = ad.image;
-        media.appendChild(vid);
-      } else {
-        var img = document.createElement('img'); img.src = ad.image; img.alt = 'Ad'; media.appendChild(img);
-      }
-      inner.appendChild(media);
+    if (ad.caption) { var c = document.createElement('div'); c.className = 'moad-cap'; c.textContent = ad.caption; inner.appendChild(c); }
+    if (ad.link) {
+      var a = document.createElement('a'); a.className = 'moad-go'; a.href = ad.link; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'Open';
+      a.addEventListener('click', function(){ if (!pos.preview) track(ad.id, '/ads-click'); });
+      inner.appendChild(a);
+    }
+    var bar = document.createElement('div'); bar.className = 'moad-bar'; bar.style.animationDuration = secs + 's';
+    inner.appendChild(bar);
+    o.appendChild(inner);
 
-      var x = document.createElement('button'); x.className = 'moad-x'; x.textContent = '×'; x.setAttribute('aria-label', 'Close');
-      media.appendChild(x);
+    var tapEvs = ['pointerdown', 'touchstart', 'click'];
+    function offTap(){ tapEvs.forEach(function(e){ window.removeEventListener(e, onFirstTap, true); }); }
+    var autoTimer = null;
+    function close(){
+      if (closed) return; closed = true;
+      clearTimeout(autoTimer); loopStop(); offTap();
+      if (vid) { try { vid.pause(); } catch(e){} }
+      o.classList.add('out'); setTimeout(function(){ o.remove(); done && done(); }, 380);
+      if (soundOn && !userMuted) {
+        var c = ac();
+        if (c) { if (c.state === 'running') exitSound(); else if (c.resume) c.resume().then(function(){ if (c.state === 'running') exitSound(); }).catch(function(){}); }
+      }
+    }
+    x.onclick = function(){ if (unlocked) close(); };
 
-      var muted = false, started = false, closed = false;
-      var hint = null;
-      function startSound(){
-        if (started || closed || muted || !running()) return false;
-        started = true;
-        popSound();
-        if (!vid) loopStart();
-        if (hint) { hint.remove(); hint = null; }
-        return true;
-      }
-      if (ad.sound !== false) {
-        var sb = document.createElement('button'); sb.className = 'moad-snd'; sb.textContent = '🔔'; sb.setAttribute('aria-label', 'Sound');
-        sb.onclick = function(){
-          muted = !muted; sb.textContent = muted ? '🔕' : '🔔';
-          if (vid) vid.muted = muted;
-          if (muted) { loopStop(); return; }
-          var c = ac(); if (c && c.resume) c.resume().then(function(){ if (!started) startSound(); else if (!vid) loopStart(); });
-        };
-        media.appendChild(sb);
-      }
-      if (ad.caption) { var c = document.createElement('div'); c.className = 'moad-cap'; c.textContent = ad.caption; inner.appendChild(c); }
-      if (ad.link) {
-        var a = document.createElement('a'); a.className = 'moad-go'; a.href = ad.link; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'Open';
-        a.addEventListener('click', function(){ track('/ads-click'); });
-        inner.appendChild(a);
-      }
-      var bar = document.createElement('div'); bar.className = 'moad-bar'; bar.style.animationDuration = secs + 's';
-      inner.appendChild(bar);
-      o.appendChild(inner);
+    function onFirstTap(e){
+      if (e && e.target && e.target.closest && e.target.closest('.moad-snd,.moad-x')) return;
+      offTap();
+      if (vid && !userMuted && soundOn) { vid.muted = false; vid.play && vid.play().catch(function(){}); }
+      var c = ac(); if (c && c.resume) c.resume().then(function(){ startSound(); }).catch(function(){});
+    }
+    document.body.appendChild(o);
+    if (!pos.preview) track(ad.id, '/ads-impression');
 
-      var tapEvs = ['pointerdown', 'touchstart', 'click'];
-      function offTap(){ tapEvs.forEach(function(e){ window.removeEventListener(e, onFirstTap, true); }); }
-      function close(){
-        if (closed) return; closed = true;
-        loopStop(); offTap();
-        o.classList.add('out'); setTimeout(function(){ o.remove(); }, 380);
-        if (ad.sound !== false && !muted) {
-          var c = ac();
-          if (c) { if (c.state === 'running') exitSound(); else if (c.resume) c.resume().then(function(){ if (c.state === 'running') exitSound(); }).catch(function(){}); }
+    autoTimer = setTimeout(close, secs * 1000);
+    // A video longer than "stay for" plays to the end once instead of being cut off.
+    if (vid) {
+      vid.addEventListener('loadedmetadata', function(){
+        var len = vid.duration;
+        if (isFinite(len) && len > secs) {
+          vid.loop = false; secs = Math.ceil(len);
+          clearTimeout(autoTimer); autoTimer = setTimeout(close, secs * 1000 + 300);
+          bar.style.animation = 'none'; void bar.offsetWidth;
+          bar.style.animation = ''; bar.style.animationDuration = secs + 's';
         }
-      }
-      x.onclick = close;
+      });
+      vid.addEventListener('ended', function(){ if (!vid.loop) close(); });
+    }
 
-      // Browsers only allow sound after a tap: if the page hasn't been touched
-      // yet, the sound starts on the visitor's first tap while the ad is open.
-      function onFirstTap(e){
-        if (e && e.target && e.target.closest && e.target.closest('.moad-snd,.moad-x')) return;
-        offTap();
-        if (vid && !muted) { vid.muted = false; vid.play && vid.play().catch(function(){}); }
-        var c = ac(); if (c && c.resume) c.resume().then(function(){ startSound(); }).catch(function(){});
+    if (soundOn) {
+      if (!startSound()) {
+        hint = document.createElement('div');
+        hint.textContent = '🔔 Tap anywhere for sound';
+        hint.style.cssText = 'text-align:center;color:#8fa3b8;font:600 11px system-ui,sans-serif;padding:0 8px 8px;';
+        inner.insertBefore(hint, bar);
+        tapEvs.forEach(function(e){ window.addEventListener(e, onFirstTap, true); });
       }
-      document.body.appendChild(o);
-      track('/ads-impression');
-      if (ad.sound !== false) {
-        if (!startSound()) {
-          hint = document.createElement('div');
-          hint.textContent = '🔔 Tap anywhere for sound';
-          hint.style.cssText = 'text-align:center;color:#8fa3b8;font:600 11px system-ui,sans-serif;padding:0 8px 8px;';
-          inner.insertBefore(hint, bar);
-          tapEvs.forEach(function(e){ window.addEventListener(e, onFirstTap, true); });
-        }
-        if (vid) {
-          var p = vid.play();
-          if (p && p.catch) p.catch(function(){ vid.muted = true; vid.play().catch(function(){}); });
-        }
+      if (vid) {
+        var p = vid.play();
+        if (p && p.catch) p.catch(function(){ vid.muted = true; vid.play().catch(function(){}); });
       }
-      setTimeout(close, secs * 1000);
-    }, (ad.show_after || 5) * 1000);
+    }
+    return close;
+  }
+
+  // Used by the admin Ad Manager to preview an ad before publishing.
+  var previewClose = null;
+  window.MoAd = {
+    preview: function(ad){
+      if (previewClose) previewClose();
+      if (ad.sound !== false) armAudio();
+      previewClose = showAd(ad, { index: 0, total: 1, preview: true }, function(){ previewClose = null; });
+    }
+  };
+
+  if (onAdminPage) return;
+  try { if (sessionStorage.getItem('moAdSeen')) return; } catch(e){}
+
+  function seenIds(){ try { return JSON.parse(sessionStorage.getItem('moAdSeenIds') || '[]'); } catch(e){ return []; } }
+  function markSeen(id){ try { var s = seenIds(); s.push(id); sessionStorage.setItem('moAdSeenIds', JSON.stringify(s)); } catch(e){} }
+  function markDone(){ try { sessionStorage.setItem('moAdSeen', '1'); } catch(e){} }
+
+  fetch(API + '/ads-current').then(function(r){ return r.json(); }).then(function(d){
+    var list = (d && d.ads) || (d && d.ad ? [d.ad] : []);
+    var seen = seenIds();
+    var perVisit = (d && d.per_visit) || 3, gap = (d && d.gap) || 3;
+    // If the visitor moved page mid-queue, carry on where they left off.
+    list = list.filter(function(a){ return (a.image || a.video_url) && seen.indexOf(a.id) === -1; })
+               .slice(0, Math.max(perVisit - seen.length, 0));
+    if (!list.length) { if (seen.length) markDone(); return; }
+    if (list.some(function(a){ return a.sound !== false; })) armAudio();
+    var total = list.length + seen.length, base = seen.length;
+
+    function play(i){
+      if (i >= list.length) { markDone(); return; }
+      markSeen(list[i].id);
+      showAd(list[i], { index: base + i, total: total }, function(){
+        if (i + 1 < list.length) {
+          var left = list.length - i - 1;
+          toast('⏭ Next ad in {s} · ' + left + ' left', gap, function(){ play(i + 1); });
+        } else markDone();
+      });
+    }
+
+    var delay = list[0].show_after || 5;
+    // Heads-up before the first ad when more than one is coming.
+    if (total > 1 && base === 0 && delay > 3) {
+      setTimeout(function(){ toast('📣 ' + total + ' ads coming up in {s}', 3, function(){ play(0); }); }, (delay - 3) * 1000);
+    } else setTimeout(function(){ play(0); }, delay * 1000);
   }).catch(function(){});
 })();
