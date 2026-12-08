@@ -1,5 +1,5 @@
 {
-  "total_analyzed_since_start": 1588,
+  "total_analyzed_since_start": 1593,
   "history": [
     {
       "date": "2026-11-28",
@@ -130,6 +130,86 @@
       "pick": "Denver Nuggets Win",
       "result": "win",
       "final_score": "115-102"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24975413",
+      "sport": "Basketball",
+      "match": "Indiana Pacers vs Miami Heat",
+      "league": "NBA",
+      "pick": "Over 233.2 Points",
+      "result": "win",
+      "final_score": "138-110"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24975414",
+      "sport": "Basketball",
+      "match": "Toronto Raptors vs Charlotte Hornets",
+      "league": "NBA",
+      "pick": "Toronto Raptors Win",
+      "result": "win",
+      "final_score": "117-111"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24975415",
+      "sport": "Basketball",
+      "match": "Chicago Bulls vs Brooklyn Nets",
+      "league": "NBA",
+      "pick": "Chicago Bulls Win",
+      "result": "loss",
+      "final_score": "91-118"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24975416",
+      "sport": "Basketball",
+      "match": "New Orleans Pelicans vs Golden State Warriors",
+      "league": "NBA",
+      "pick": "Over 230.8 Points",
+      "result": "win",
+      "final_score": "119-120"
+    },
+    {
+      "date": "2026-11-23",
+      "id": 558506,
+      "sport": "Football",
+      "match": "Venezia FC vs US Sassuolo Calcio",
+      "league": "Serie A",
+      "pick": "Under 2.5 Goals",
+      "result": "loss",
+      "final_score": "2-1"
+    },
+    {
+      "date": "2026-11-23",
+      "id": 558503,
+      "sport": "Football",
+      "match": "ACF Fiorentina vs Cagliari Calcio",
+      "league": "Serie A",
+      "pick": "BTTS - Yes",
+      "result": "win",
+      "final_score": "3-1"
+    },
+    {
+      "date": "2026-11-23",
+      "id": 564769,
+      "sport": "Football",
+      "match": "Sevilla FC vs M\u00e1laga CF",
+      "league": "Primera Division",
+      "pick": "Under 2.5 Goals",
+      "result": "loss",
+      "final_score": "6-1"
+    },
+    {
+      "date": "2026-11-23",
+      "id": 567367,
+      "sport": "Football",
+      "match": "FC Alverca vs Moreirense FC",
+      "league": "Primeira Liga",
+      "pick": "Under 2.5 Goals",
+      "result": "loss",
+      "final_score": "4-2"
     },
     {
       "date": "2026-11-22",
@@ -4920,86 +5000,6 @@
       "pick": "Oklahoma City Thunder Win",
       "result": "win",
       "final_score": "125-114"
-    },
-    {
-      "date": "2026-10-25",
-      "id": "bb-21717970",
-      "sport": "Basketball",
-      "match": "Denver Nuggets vs Golden State Warriors",
-      "league": "NBA",
-      "pick": "Denver Nuggets Win",
-      "result": "loss",
-      "final_score": "114-134"
-    },
-    {
-      "date": "2026-10-25",
-      "id": "bb-21717971",
-      "sport": "Basketball",
-      "match": "Boston Celtics vs Brooklyn Nets",
-      "league": "NBA",
-      "pick": "Boston Celtics Win",
-      "result": "win",
-      "final_score": "125-124"
-    },
-    {
-      "date": "2026-10-25",
-      "id": "bb-21717976",
-      "sport": "Basketball",
-      "match": "Cleveland Cavaliers vs Washington Wizards",
-      "league": "NBA",
-      "pick": "Over 234.8 Points",
-      "result": "loss",
-      "final_score": "121-111"
-    },
-    {
-      "date": "2026-10-25",
-      "id": "bb-21717983",
-      "sport": "Basketball",
-      "match": "New Orleans Pelicans vs Denver Nuggets",
-      "league": "NBA",
-      "pick": "New Orleans Pelicans Win",
-      "result": "loss",
-      "final_score": "91-104"
-    },
-    {
-      "date": "2026-10-25",
-      "id": "bb-21717987",
-      "sport": "Basketball",
-      "match": "Atlanta Hawks vs Cleveland Cavaliers",
-      "league": "NBA",
-      "pick": "Atlanta Hawks Win",
-      "result": "win",
-      "final_score": "114-111"
-    },
-    {
-      "date": "2026-10-25",
-      "id": "bb-21717993",
-      "sport": "Basketball",
-      "match": "Brooklyn Nets vs Detroit Pistons",
-      "league": "NBA",
-      "pick": "Detroit Pistons Win",
-      "result": "win",
-      "final_score": "94-110"
-    },
-    {
-      "date": "2026-10-25",
-      "id": "bb-21718000",
-      "sport": "Basketball",
-      "match": "Phoenix Suns vs Denver Nuggets",
-      "league": "NBA",
-      "pick": "Denver Nuggets Win",
-      "result": "win",
-      "final_score": "120-127"
-    },
-    {
-      "date": "2026-10-25",
-      "id": "bb-21718005",
-      "sport": "Basketball",
-      "match": "Milwaukee Bucks vs Cleveland Cavaliers",
-      "league": "NBA",
-      "pick": "Over 241.9 Points",
-      "result": "win",
-      "final_score": "111-136"
     }
   ]
 }
