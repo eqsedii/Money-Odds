@@ -1,51 +1,6 @@
 {
-  "generated_at": "2026-12-09T03:16:59.721206Z",
+  "generated_at": "2026-12-09T19:54:58.587141Z",
   "fixtures": [
-    {
-      "id": 575422,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Real Betis Balompi\u00e9 vs Como 1907",
-      "home_team": "Real Betis Balompi\u00e9",
-      "away_team": "Como 1907",
-      "home_team_id": 90,
-      "away_team_id": 7397,
-      "league": "UEFA Champions League",
-      "comp_code": "CL",
-      "kickoff": "2026-12-09T17:45:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 575423,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "\u0160K Slovan Bratislava vs FK Shakhtar Donetsk",
-      "home_team": "\u0160K Slovan Bratislava",
-      "away_team": "FK Shakhtar Donetsk",
-      "home_team_id": 7509,
-      "away_team_id": 1887,
-      "league": "UEFA Champions League",
-      "comp_code": "CL",
-      "kickoff": "2026-12-09T17:45:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 564698,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Rayo Vallecano de Madrid vs Athletic Club",
-      "home_team": "Rayo Vallecano de Madrid",
-      "away_team": "Athletic Club",
-      "home_team_id": 87,
-      "away_team_id": 77,
-      "league": "Primera Division",
-      "comp_code": "PD",
-      "kickoff": "2026-12-09T19:00:00Z",
-      "has_pick": true,
-      "locked": true
-    },
     {
       "id": 561998,
       "sport": "Football",
@@ -390,6 +345,20 @@
       "away_team_id": 25,
       "league": "NBA",
       "kickoff": "2026-12-10",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": "bb-25248214",
+      "sport": "Basketball",
+      "icon": "\ud83c\udfc0",
+      "match": "Boston Celtics vs San Antonio Spurs",
+      "home_team": "Boston Celtics",
+      "away_team": "San Antonio Spurs",
+      "home_team_id": 2,
+      "away_team_id": 27,
+      "league": "NBA",
+      "kickoff": "2026-12-11",
       "has_pick": true,
       "locked": true
     },

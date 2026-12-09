@@ -1,5 +1,5 @@
 {
-  "total_analyzed_since_start": 1608,
+  "total_analyzed_since_start": 1609,
   "history": [
     {
       "date": "2026-12-06",
@@ -10,6 +10,16 @@
       "pick": "Over 221.6 Points",
       "result": "loss",
       "final_score": "97-111"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "bb-25175305",
+      "sport": "Basketball",
+      "match": "Memphis Grizzlies vs San Antonio Spurs",
+      "league": "NBA",
+      "pick": "Over 225.9 Points",
+      "result": "loss",
+      "final_score": "91-109"
     },
     {
       "date": "2026-11-28",
@@ -180,6 +190,26 @@
       "pick": "Over 230.8 Points",
       "result": "win",
       "final_score": "119-120"
+    },
+    {
+      "date": "2026-11-25",
+      "id": 575422,
+      "sport": "Football",
+      "match": "Real Betis Balompi\u00e9 vs Como 1907",
+      "league": "UEFA Champions League",
+      "pick": "Over 2.5 Goals",
+      "result": "loss",
+      "final_score": "0-0"
+    },
+    {
+      "date": "2026-11-25",
+      "id": 575423,
+      "sport": "Football",
+      "match": "\u0160K Slovan Bratislava vs FK Shakhtar Donetsk",
+      "league": "UEFA Champions League",
+      "pick": "BTTS - No",
+      "result": "win",
+      "final_score": "0-3"
     },
     {
       "date": "2026-11-24",
@@ -4970,36 +5000,6 @@
       "pick": "Los Angeles Lakers Win",
       "result": "win",
       "final_score": "112-123"
-    },
-    {
-      "date": "2026-10-28",
-      "id": "bb-21718087",
-      "sport": "Basketball",
-      "match": "New Orleans Pelicans vs Brooklyn Nets",
-      "league": "NBA",
-      "pick": "New Orleans Pelicans Win",
-      "result": "loss",
-      "final_score": "111-145"
-    },
-    {
-      "date": "2026-10-28",
-      "id": "bb-21718088",
-      "sport": "Basketball",
-      "match": "Utah Jazz vs Orlando Magic",
-      "league": "NBA",
-      "pick": "Over 231.2 Points",
-      "result": "loss",
-      "final_score": "108-123"
-    },
-    {
-      "date": "2026-10-28",
-      "id": "bb-21718089",
-      "sport": "Basketball",
-      "match": "Houston Rockets vs Golden State Warriors",
-      "league": "NBA",
-      "pick": "Houston Rockets Win",
-      "result": "win",
-      "final_score": "115-108"
     }
   ]
 }
