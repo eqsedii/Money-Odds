@@ -1,6 +1,16 @@
 {
-  "total_analyzed_since_start": 1593,
+  "total_analyzed_since_start": 1608,
   "history": [
+    {
+      "date": "2026-12-06",
+      "id": "bb-25173183",
+      "sport": "Basketball",
+      "match": "Atlanta Hawks vs Boston Celtics",
+      "league": "NBA",
+      "pick": "Over 221.6 Points",
+      "result": "loss",
+      "final_score": "97-111"
+    },
     {
       "date": "2026-11-28",
       "id": "bb-21718244",
@@ -170,6 +180,176 @@
       "pick": "Over 230.8 Points",
       "result": "win",
       "final_score": "119-120"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 575413,
+      "sport": "Football",
+      "match": "Villarreal CF vs Sabah FK",
+      "league": "UEFA Champions League",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "4-2"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 575414,
+      "sport": "Football",
+      "match": "Viking FK vs Feyenoord Rotterdam",
+      "league": "UEFA Champions League",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "3-2"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 561990,
+      "sport": "Football",
+      "match": "Blackburn Rovers FC vs Norwich City FC",
+      "league": "Championship",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "2-2"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 561991,
+      "sport": "Football",
+      "match": "West Bromwich Albion FC vs Cardiff City FC",
+      "league": "Championship",
+      "pick": "West Bromwich Albion FC Win",
+      "result": "loss",
+      "final_score": "1-1"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 561992,
+      "sport": "Football",
+      "match": "Wrexham AFC vs Charlton Athletic FC",
+      "league": "Championship",
+      "pick": "Wrexham AFC Win",
+      "result": "win",
+      "final_score": "2-0"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 561993,
+      "sport": "Football",
+      "match": "Millwall FC vs Sheffield United FC",
+      "league": "Championship",
+      "pick": "BTTS - Yes",
+      "result": "win",
+      "final_score": "2-2"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 561994,
+      "sport": "Football",
+      "match": "Swansea City AFC vs Bolton Wanderers FC",
+      "league": "Championship",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "1-2"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 561995,
+      "sport": "Football",
+      "match": "Queens Park Rangers FC vs Wolverhampton Wanderers FC",
+      "league": "Championship",
+      "pick": "BTTS - Yes",
+      "result": "loss",
+      "final_score": "0-1"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 561989,
+      "sport": "Football",
+      "match": "West Ham United FC vs Middlesbrough FC",
+      "league": "Championship",
+      "pick": "Over 2.5 Goals",
+      "result": "loss",
+      "final_score": "0-2"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 561996,
+      "sport": "Football",
+      "match": "Birmingham City FC vs Watford FC",
+      "league": "Championship",
+      "pick": "Birmingham City FC Win",
+      "result": "loss",
+      "final_score": "3-3"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 575415,
+      "sport": "Football",
+      "match": "FC Barcelona vs Manchester City FC",
+      "league": "UEFA Champions League",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "2-1"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 575416,
+      "sport": "Football",
+      "match": "Aston Villa FC vs Paris Saint-Germain FC",
+      "league": "UEFA Champions League",
+      "pick": "Over 2.5 Goals",
+      "result": "loss",
+      "final_score": "1-1"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 575417,
+      "sport": "Football",
+      "match": "FC Bayern M\u00fcnchen vs SK Slavia Praha",
+      "league": "UEFA Champions League",
+      "pick": "FC Bayern M\u00fcnchen Win",
+      "result": "loss",
+      "final_score": "3-5"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 575418,
+      "sport": "Football",
+      "match": "SSC Napoli vs Club Brugge KV",
+      "league": "UEFA Champions League",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "2-1"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 575419,
+      "sport": "Football",
+      "match": "AS Roma vs Sporting Clube de Portugal",
+      "league": "UEFA Champions League",
+      "pick": "Sporting Clube de Portugal Win",
+      "result": "loss",
+      "final_score": "0-0"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 575420,
+      "sport": "Football",
+      "match": "Manchester United FC vs RB Leipzig",
+      "league": "UEFA Champions League",
+      "pick": "Over 2.5 Goals",
+      "result": "loss",
+      "final_score": "1-1"
+    },
+    {
+      "date": "2026-11-24",
+      "id": 575421,
+      "sport": "Football",
+      "match": "PAE AEK vs Galatasaray SK",
+      "league": "UEFA Champions League",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "3-3"
     },
     {
       "date": "2026-11-23",
@@ -4820,186 +5000,6 @@
       "pick": "Houston Rockets Win",
       "result": "win",
       "final_score": "115-108"
-    },
-    {
-      "date": "2026-10-28",
-      "id": "bb-21718090",
-      "sport": "Basketball",
-      "match": "Portland Trail Blazers vs Oklahoma City Thunder",
-      "league": "NBA",
-      "pick": "Portland Trail Blazers Win",
-      "result": "win",
-      "final_score": "118-108"
-    },
-    {
-      "date": "2026-10-27",
-      "id": "bb-21718074",
-      "sport": "Basketball",
-      "match": "New York Knicks vs Milwaukee Bucks",
-      "league": "NBA",
-      "pick": "Over 225.6 Points",
-      "result": "loss",
-      "final_score": "117-85"
-    },
-    {
-      "date": "2026-10-27",
-      "id": "bb-21718075",
-      "sport": "Basketball",
-      "match": "Philadelphia 76ers vs Boston Celtics",
-      "league": "NBA",
-      "pick": "Over 222.5 Points",
-      "result": "win",
-      "final_score": "101-123"
-    },
-    {
-      "date": "2026-10-27",
-      "id": "bb-21718076",
-      "sport": "Basketball",
-      "match": "Phoenix Suns vs LA Clippers",
-      "league": "NBA",
-      "pick": "LA Clippers Win",
-      "result": "loss",
-      "final_score": "133-110"
-    },
-    {
-      "date": "2026-10-27",
-      "id": "bb-21718078",
-      "sport": "Basketball",
-      "match": "Utah Jazz vs Miami Heat",
-      "league": "NBA",
-      "pick": "Utah Jazz Win",
-      "result": "loss",
-      "final_score": "109-115"
-    },
-    {
-      "date": "2026-10-27",
-      "id": "bb-21718079",
-      "sport": "Basketball",
-      "match": "Sacramento Kings vs Orlando Magic",
-      "league": "NBA",
-      "pick": "Over 230.9 Points",
-      "result": "loss",
-      "final_score": "100-107"
-    },
-    {
-      "date": "2026-10-27",
-      "id": "bb-21718080",
-      "sport": "Basketball",
-      "match": "Portland Trail Blazers vs Oklahoma City Thunder",
-      "league": "NBA",
-      "pick": "Portland Trail Blazers Win",
-      "result": "win",
-      "final_score": "123-103"
-    },
-    {
-      "date": "2026-10-26",
-      "id": "bb-21718066",
-      "sport": "Basketball",
-      "match": "Atlanta Hawks vs Los Angeles Lakers",
-      "league": "NBA",
-      "pick": "Atlanta Hawks Win",
-      "result": "loss",
-      "final_score": "114-124"
-    },
-    {
-      "date": "2026-10-26",
-      "id": "bb-21718067",
-      "sport": "Basketball",
-      "match": "Charlotte Hornets vs Cleveland Cavaliers",
-      "league": "NBA",
-      "pick": "Cleveland Cavaliers Win",
-      "result": "loss",
-      "final_score": "124-112"
-    },
-    {
-      "date": "2026-10-26",
-      "id": "bb-21718068",
-      "sport": "Basketball",
-      "match": "Detroit Pistons vs Washington Wizards",
-      "league": "NBA",
-      "pick": "Detroit Pistons Win",
-      "result": "win",
-      "final_score": "122-111"
-    },
-    {
-      "date": "2026-10-26",
-      "id": "bb-21718069",
-      "sport": "Basketball",
-      "match": "Toronto Raptors vs Memphis Grizzlies",
-      "league": "NBA",
-      "pick": "Over 223.2 Points",
-      "result": "loss",
-      "final_score": "102-118"
-    },
-    {
-      "date": "2026-10-26",
-      "id": "bb-21718070",
-      "sport": "Basketball",
-      "match": "Dallas Mavericks vs Indiana Pacers",
-      "league": "NBA",
-      "pick": "Indiana Pacers Win",
-      "result": "loss",
-      "final_score": "125-122"
-    },
-    {
-      "date": "2026-10-26",
-      "id": "bb-21718071",
-      "sport": "Basketball",
-      "match": "Houston Rockets vs Denver Nuggets",
-      "league": "NBA",
-      "pick": "Houston Rockets Win",
-      "result": "win",
-      "final_score": "110-100"
-    },
-    {
-      "date": "2026-10-26",
-      "id": "bb-21718072",
-      "sport": "Basketball",
-      "match": "Phoenix Suns vs San Antonio Spurs",
-      "league": "NBA",
-      "pick": "San Antonio Spurs Win",
-      "result": "win",
-      "final_score": "96-122"
-    },
-    {
-      "date": "2026-10-26",
-      "id": "bb-21718073",
-      "sport": "Basketball",
-      "match": "Golden State Warriors vs New Orleans Pelicans",
-      "league": "NBA",
-      "pick": "Over 245.1 Points",
-      "result": "loss",
-      "final_score": "138-87"
-    },
-    {
-      "date": "2026-10-25",
-      "id": "bb-21717956",
-      "sport": "Basketball",
-      "match": "Brooklyn Nets vs Indiana Pacers",
-      "league": "NBA",
-      "pick": "Brooklyn Nets Win",
-      "result": "loss",
-      "final_score": "109-136"
-    },
-    {
-      "date": "2026-10-25",
-      "id": "bb-21717963",
-      "sport": "Basketball",
-      "match": "Cleveland Cavaliers vs Minnesota Timberwolves",
-      "league": "NBA",
-      "pick": "Minnesota Timberwolves Win",
-      "result": "loss",
-      "final_score": "127-125"
-    },
-    {
-      "date": "2026-10-25",
-      "id": "bb-21717967",
-      "sport": "Basketball",
-      "match": "Oklahoma City Thunder vs Phoenix Suns",
-      "league": "NBA",
-      "pick": "Oklahoma City Thunder Win",
-      "result": "win",
-      "final_score": "125-114"
     }
   ]
 }
