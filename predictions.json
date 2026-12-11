@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:13:54.616444Z",
+  "generated_at": "2026-12-11T22:54:37.979765Z",
   "predictions": [
     {
       "id": 564779,
@@ -165,21 +165,6 @@
       "locked": true
     },
     {
-      "id": 565893,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "FC Schalke 04 vs Borussia M\u00f6nchengladbach",
-      "home_team": "FC Schalke 04",
-      "away_team": "Borussia M\u00f6nchengladbach",
-      "home_team_id": 6,
-      "away_team_id": 18,
-      "league": "Bundesliga",
-      "comp_code": "BL1",
-      "kickoff": "2026-12-20T18:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 567385,
       "sport": "Football",
       "icon": "\u26bd",
@@ -221,6 +206,20 @@
       "league": "Primeira Liga",
       "comp_code": "PPL",
       "kickoff": "2026-12-13T20:30:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": "bb-21718262",
+      "sport": "Basketball",
+      "icon": "\ud83c\udfc0",
+      "match": "San Antonio Spurs vs LA Clippers",
+      "home_team": "San Antonio Spurs",
+      "away_team": "LA Clippers",
+      "home_team_id": 27,
+      "away_team_id": 13,
+      "league": "NBA",
+      "kickoff": "2026-12-13",
       "has_pick": true,
       "locked": true
     },
