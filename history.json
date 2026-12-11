@@ -1,5 +1,5 @@
 {
-  "total_analyzed_since_start": 1609,
+  "total_analyzed_since_start": 1614,
   "history": [
     {
       "date": "2026-12-06",
@@ -20,6 +20,26 @@
       "pick": "Over 225.9 Points",
       "result": "loss",
       "final_score": "91-109"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "bb-25173195",
+      "sport": "Basketball",
+      "match": "Philadelphia 76ers vs Detroit Pistons",
+      "league": "NBA",
+      "pick": "Over 221.9 Points",
+      "result": "loss",
+      "final_score": "93-110"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "bb-25175318",
+      "sport": "Basketball",
+      "match": "Dallas Mavericks vs Portland Trail Blazers",
+      "league": "NBA",
+      "pick": "Over 225.6 Points",
+      "result": "loss",
+      "final_score": "129-95"
     },
     {
       "date": "2026-11-28",
@@ -190,6 +210,76 @@
       "pick": "Over 230.8 Points",
       "result": "win",
       "final_score": "119-120"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24975417",
+      "sport": "Basketball",
+      "match": "Charlotte Hornets vs New York Knicks",
+      "league": "NBA",
+      "pick": "New York Knicks Win",
+      "result": "win",
+      "final_score": "103-114"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24975418",
+      "sport": "Basketball",
+      "match": "Orlando Magic vs Chicago Bulls",
+      "league": "NBA",
+      "pick": "Orlando Magic Win",
+      "result": "loss",
+      "final_score": "101-106"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24975419",
+      "sport": "Basketball",
+      "match": "Washington Wizards vs Indiana Pacers",
+      "league": "NBA",
+      "pick": "Over 227.9 Points",
+      "result": "loss",
+      "final_score": "106-105"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24975420",
+      "sport": "Basketball",
+      "match": "Brooklyn Nets vs New Orleans Pelicans",
+      "league": "NBA",
+      "pick": "Over 233.8 Points",
+      "result": "win",
+      "final_score": "121-116"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24975421",
+      "sport": "Basketball",
+      "match": "Miami Heat vs Cleveland Cavaliers",
+      "league": "NBA",
+      "pick": "Miami Heat Win",
+      "result": "win",
+      "final_score": "139-89"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24975422",
+      "sport": "Basketball",
+      "match": "Milwaukee Bucks vs Toronto Raptors",
+      "league": "NBA",
+      "pick": "Toronto Raptors Win",
+      "result": "win",
+      "final_score": "119-130"
+    },
+    {
+      "date": "2026-11-28",
+      "id": "bb-24975423",
+      "sport": "Basketball",
+      "match": "Phoenix Suns vs Oklahoma City Thunder",
+      "league": "NBA",
+      "pick": "Over 227.2 Points",
+      "result": "loss",
+      "final_score": "104-123"
     },
     {
       "date": "2026-11-26",
@@ -4910,96 +5000,6 @@
       "pick": "Minnesota Timberwolves Win",
       "result": "loss",
       "final_score": "106-117"
-    },
-    {
-      "date": "2026-10-31",
-      "id": 555085,
-      "sport": "Football",
-      "match": "Mirassol FC vs CA Mineiro",
-      "league": "Campeonato Brasileiro S\u00e9rie A",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "0-0"
-    },
-    {
-      "date": "2026-10-30",
-      "id": "bb-21718095",
-      "sport": "Basketball",
-      "match": "Indiana Pacers vs New York Knicks",
-      "league": "NBA",
-      "pick": "Indiana Pacers Win",
-      "result": "win",
-      "final_score": "106-104"
-    },
-    {
-      "date": "2026-10-30",
-      "id": "bb-21718096",
-      "sport": "Basketball",
-      "match": "Orlando Magic vs Milwaukee Bucks",
-      "league": "NBA",
-      "pick": "Over 233.4 Points",
-      "result": "loss",
-      "final_score": "107-99"
-    },
-    {
-      "date": "2026-10-30",
-      "id": "bb-21718097",
-      "sport": "Basketball",
-      "match": "Miami Heat vs Cleveland Cavaliers",
-      "league": "NBA",
-      "pick": "Cleveland Cavaliers Win",
-      "result": "loss",
-      "final_score": "133-121"
-    },
-    {
-      "date": "2026-10-30",
-      "id": "bb-21718098",
-      "sport": "Basketball",
-      "match": "Chicago Bulls vs Atlanta Hawks",
-      "league": "NBA",
-      "pick": "Atlanta Hawks Win",
-      "result": "loss",
-      "final_score": "125-117"
-    },
-    {
-      "date": "2026-10-30",
-      "id": "bb-21718099",
-      "sport": "Basketball",
-      "match": "New Orleans Pelicans vs Memphis Grizzlies",
-      "league": "NBA",
-      "pick": "Memphis Grizzlies Win",
-      "result": "win",
-      "final_score": "111-142"
-    },
-    {
-      "date": "2026-10-30",
-      "id": "bb-21718100",
-      "sport": "Basketball",
-      "match": "Houston Rockets vs Utah Jazz",
-      "league": "NBA",
-      "pick": "Houston Rockets Win",
-      "result": "win",
-      "final_score": "125-118"
-    },
-    {
-      "date": "2026-10-30",
-      "id": "bb-21718101",
-      "sport": "Basketball",
-      "match": "San Antonio Spurs vs Golden State Warriors",
-      "league": "NBA",
-      "pick": "San Antonio Spurs Win",
-      "result": "win",
-      "final_score": "123-85"
-    },
-    {
-      "date": "2026-10-30",
-      "id": "bb-21718102",
-      "sport": "Basketball",
-      "match": "Sacramento Kings vs Portland Trail Blazers",
-      "league": "NBA",
-      "pick": "Portland Trail Blazers Win",
-      "result": "win",
-      "final_score": "107-120"
     }
   ]
 }
