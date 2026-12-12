@@ -1,6 +1,16 @@
 {
-  "total_analyzed_since_start": 1614,
+  "total_analyzed_since_start": 1641,
   "history": [
+    {
+      "date": "2026-12-09",
+      "id": "bb-25248214",
+      "sport": "Basketball",
+      "match": "Boston Celtics vs San Antonio Spurs",
+      "league": "NBA",
+      "pick": "Over 220.3 Points",
+      "result": "loss",
+      "final_score": "94-84"
+    },
     {
       "date": "2026-12-06",
       "id": "bb-25173183",
@@ -4990,16 +5000,6 @@
       "pick": "LA Clippers Win",
       "result": "win",
       "final_score": "113-105"
-    },
-    {
-      "date": "2026-11-01",
-      "id": "bb-21718112",
-      "sport": "Basketball",
-      "match": "Utah Jazz vs San Antonio Spurs",
-      "league": "NBA",
-      "pick": "San Antonio Spurs Win",
-      "result": "win",
-      "final_score": "102-110"
     }
   ]
 }

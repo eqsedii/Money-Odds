@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:54:37.979765Z",
+  "generated_at": "2026-12-12T13:11:54.191120Z",
   "predictions": [
     {
       "id": 564779,
@@ -165,6 +165,21 @@
       "locked": true
     },
     {
+      "id": 565893,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "FC Schalke 04 vs Borussia M\u00f6nchengladbach",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia M\u00f6nchengladbach",
+      "home_team_id": 6,
+      "away_team_id": 18,
+      "league": "Bundesliga",
+      "comp_code": "BL1",
+      "kickoff": "2026-12-20T18:30:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
       "id": 567385,
       "sport": "Football",
       "icon": "\u26bd",
@@ -279,21 +294,6 @@
       "away_team_id": 5,
       "league": "NBA",
       "kickoff": "2026-12-18",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 558486,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "US Lecce vs FC Internazionale Milano",
-      "home_team": "US Lecce",
-      "away_team": "FC Internazionale Milano",
-      "home_team_id": 5890,
-      "away_team_id": 108,
-      "league": "Serie A",
-      "comp_code": "SA",
-      "kickoff": "2026-12-18T19:45:00Z",
       "has_pick": true,
       "locked": true
     }
