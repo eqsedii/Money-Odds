@@ -1,5 +1,5 @@
 {
-  "total_analyzed_since_start": 1690,
+  "total_analyzed_since_start": 1704,
   "history": [
     {
       "date": "2026-12-09",
@@ -50,6 +50,16 @@
       "pick": "Over 225.6 Points",
       "result": "loss",
       "final_score": "129-95"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "bb-21718275",
+      "sport": "Basketball",
+      "match": "Cleveland Cavaliers vs San Antonio Spurs",
+      "league": "NBA",
+      "pick": "San Antonio Spurs Win",
+      "result": "win",
+      "final_score": "113-117"
     },
     {
       "date": "2026-11-30",
@@ -190,6 +200,26 @@
       "pick": "Under 2.5 Goals",
       "result": "loss",
       "final_score": "3-2"
+    },
+    {
+      "date": "2026-11-30",
+      "id": 560684,
+      "sport": "Football",
+      "match": "Hull City AFC vs Tottenham Hotspur FC",
+      "league": "Premier League",
+      "pick": "Under 2.5 Goals",
+      "result": "win",
+      "final_score": "2-0"
+    },
+    {
+      "date": "2026-11-30",
+      "id": 564778,
+      "sport": "Football",
+      "match": "RCD Espanyol de Barcelona vs RC Celta de Vigo",
+      "league": "Primera Division",
+      "pick": "Under 2.5 Goals",
+      "result": "win",
+      "final_score": "1-1"
     },
     {
       "date": "2026-11-29",
@@ -4970,36 +5000,6 @@
       "pick": "BTTS - No",
       "result": "win",
       "final_score": "4-0"
-    },
-    {
-      "date": "2026-11-07",
-      "id": 565858,
-      "sport": "Football",
-      "match": "1. FC Union Berlin vs RB Leipzig",
-      "league": "Bundesliga",
-      "pick": "BTTS - Yes",
-      "result": "win",
-      "final_score": "1-5"
-    },
-    {
-      "date": "2026-11-07",
-      "id": 565860,
-      "sport": "Football",
-      "match": "SV 07 Elversberg vs SC Freiburg",
-      "league": "Bundesliga",
-      "pick": "Over 2.5 Goals",
-      "result": "loss",
-      "final_score": "0-1"
-    },
-    {
-      "date": "2026-11-07",
-      "id": 565862,
-      "sport": "Football",
-      "match": "Borussia M\u00f6nchengladbach vs Borussia Dortmund",
-      "league": "Bundesliga",
-      "pick": "Borussia Dortmund Win",
-      "result": "win",
-      "final_score": "0-1"
     }
   ]
 }
