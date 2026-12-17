@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:53:49.174034Z",
+  "generated_at": "2026-12-17T04:08:29.425238Z",
   "predictions": [
     {
       "id": 564793,
@@ -102,20 +102,6 @@
       "league": "Premier League",
       "comp_code": "PL",
       "kickoff": "2026-12-27T14:00:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": "bb-21718289",
-      "sport": "Basketball",
-      "icon": "\ud83c\udfc0",
-      "match": "Houston Rockets vs Milwaukee Bucks",
-      "home_team": "Houston Rockets",
-      "away_team": "Milwaukee Bucks",
-      "home_team_id": 11,
-      "away_team_id": 17,
-      "league": "NBA",
-      "kickoff": "2026-12-16",
       "has_pick": true,
       "locked": true
     },
@@ -238,34 +224,6 @@
       "locked": true
     },
     {
-      "id": "bb-21718277",
-      "sport": "Basketball",
-      "icon": "\ud83c\udfc0",
-      "match": "Boston Celtics vs Washington Wizards",
-      "home_team": "Boston Celtics",
-      "away_team": "Washington Wizards",
-      "home_team_id": 2,
-      "away_team_id": 30,
-      "league": "NBA",
-      "kickoff": "2026-12-16",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": "bb-21718288",
-      "sport": "Basketball",
-      "icon": "\ud83c\udfc0",
-      "match": "Oklahoma City Thunder vs Sacramento Kings",
-      "home_team": "Oklahoma City Thunder",
-      "away_team": "Sacramento Kings",
-      "home_team_id": 21,
-      "away_team_id": 26,
-      "league": "NBA",
-      "kickoff": "2026-12-16",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 558486,
       "sport": "Football",
       "icon": "\u26bd",
@@ -292,6 +250,50 @@
       "league": "Premier League",
       "comp_code": "PL",
       "kickoff": "2026-12-19T17:30:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 562048,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Millwall FC vs Portsmouth FC",
+      "home_team": "Millwall FC",
+      "away_team": "Portsmouth FC",
+      "home_team_id": 384,
+      "away_team_id": 325,
+      "league": "Championship",
+      "comp_code": "ELC",
+      "kickoff": "2026-12-29T19:45:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 560713,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Coventry City FC vs Brentford FC",
+      "home_team": "Coventry City FC",
+      "away_team": "Brentford FC",
+      "home_team_id": 1076,
+      "away_team_id": 402,
+      "league": "Premier League",
+      "comp_code": "PL",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": "bb-21718297",
+      "sport": "Basketball",
+      "icon": "\ud83c\udfc0",
+      "match": "Boston Celtics vs Utah Jazz",
+      "home_team": "Boston Celtics",
+      "away_team": "Utah Jazz",
+      "home_team_id": 2,
+      "away_team_id": 29,
+      "league": "NBA",
+      "kickoff": "2026-12-18",
       "has_pick": true,
       "locked": true
     }
