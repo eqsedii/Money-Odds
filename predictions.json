@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:18:51.194609Z",
+  "generated_at": "2026-12-17T19:43:30.934872Z",
   "predictions": [
     {
       "id": 564793,
@@ -209,21 +209,6 @@
       "locked": true
     },
     {
-      "id": 564789,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Getafe CF vs Levante UD",
-      "home_team": "Getafe CF",
-      "away_team": "Levante UD",
-      "home_team_id": 82,
-      "away_team_id": 88,
-      "league": "Primera Division",
-      "comp_code": "PD",
-      "kickoff": "2026-12-20T17:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 558486,
       "sport": "Football",
       "icon": "\u26bd",
@@ -294,6 +279,21 @@
       "away_team_id": 29,
       "league": "NBA",
       "kickoff": "2026-12-18",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 558800,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "SBV Excelsior vs AZ",
+      "home_team": "SBV Excelsior",
+      "away_team": "AZ",
+      "home_team_id": 670,
+      "away_team_id": 682,
+      "league": "Eredivisie",
+      "comp_code": "DED",
+      "kickoff": "2026-12-19T15:30:00Z",
       "has_pick": true,
       "locked": true
     }
