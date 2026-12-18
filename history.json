@@ -52,6 +52,36 @@
       "final_score": "129-95"
     },
     {
+      "date": "2026-12-04",
+      "id": 558482,
+      "sport": "Football",
+      "match": "Frosinone Calcio vs SS Lazio",
+      "league": "Serie A",
+      "pick": "BTTS - Yes",
+      "result": "win",
+      "final_score": "2-6"
+    },
+    {
+      "date": "2026-12-04",
+      "id": 558794,
+      "sport": "Football",
+      "match": "Telstar 1963 vs Willem II Tilburg",
+      "league": "Eredivisie",
+      "pick": "Over 2.5 Goals",
+      "result": "loss",
+      "final_score": "2-0"
+    },
+    {
+      "date": "2026-12-04",
+      "id": 565894,
+      "sport": "Football",
+      "match": "FC Bayern M\u00fcnchen vs SV Werder Bremen",
+      "league": "Bundesliga",
+      "pick": "FC Bayern M\u00fcnchen Win",
+      "result": "win",
+      "final_score": "2-0"
+    },
+    {
       "date": "2026-12-03",
       "id": "bb-21718291",
       "sport": "Basketball",
@@ -4970,36 +5000,6 @@
       "pick": "Over 224.7 Points",
       "result": "loss",
       "final_score": "107-97"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "bb-21718163",
-      "sport": "Basketball",
-      "match": "Miami Heat vs Oklahoma City Thunder",
-      "league": "NBA",
-      "pick": "Oklahoma City Thunder Win",
-      "result": "loss",
-      "final_score": "123-113"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 564752,
-      "sport": "Football",
-      "match": "CA Osasuna vs M\u00e1laga CF",
-      "league": "Primera Division",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "1-0"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 555090,
-      "sport": "Football",
-      "match": "CA Paranaense vs Clube do Remo",
-      "league": "Campeonato Brasileiro S\u00e9rie A",
-      "pick": "CA Paranaense Win",
-      "result": "win",
-      "final_score": "4-2"
     }
   ]
 }
