@@ -1,1231 +1,77 @@
 {
-  "562014": {
+  "558800": {
     "home_recent": [
       {
         "date": "2026-12-12",
-        "opponent": "West Ham United FC",
+        "opponent": "PEC Zwolle",
         "venue": "A",
-        "score": "0-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-09",
-        "opponent": "Derby County FC",
-        "venue": "A",
-        "score": "0-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Swansea City AFC",
-        "venue": "H",
-        "score": "2-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "West Bromwich Albion FC",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Wrexham AFC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Southampton FC",
-        "venue": "H",
-        "score": "4-1",
+        "score": "2-0",
         "result": "W"
       },
       {
-        "date": "2026-12-08",
-        "opponent": "West Bromwich Albion FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
+        "date": "2026-11-28",
+        "opponent": "Telstar 1963",
+        "venue": "H",
+        "score": "1-0",
+        "result": "W"
       },
       {
-        "date": "2026-12-05",
-        "opponent": "Lincoln City FC",
-        "venue": "H",
+        "date": "2026-11-21",
+        "opponent": "Feyenoord Rotterdam",
+        "venue": "A",
         "score": "3-2",
         "result": "W"
       },
       {
-        "date": "2026-11-29",
-        "opponent": "Swansea City AFC",
-        "venue": "A",
-        "score": "0-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Preston North End FC",
-        "venue": "H",
-        "score": "0-4",
-        "result": "L"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 2,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-12-19",
-          "home": "Bristol City FC",
-          "away": "Cardiff City FC",
-          "score": "1-4",
-          "competition": "Championship"
-        },
-        {
-          "date": "2025-02-15",
-          "home": "Cardiff City FC",
-          "away": "Bristol City FC",
-          "score": "1-1",
-          "competition": "Championship"
-        },
-        {
-          "date": "2024-10-06",
-          "home": "Bristol City FC",
-          "away": "Cardiff City FC",
-          "score": "1-1",
-          "competition": "Championship"
-        },
-        {
-          "date": "2024-03-02",
-          "home": "Bristol City FC",
-          "away": "Cardiff City FC",
-          "score": "0-1",
-          "competition": "Championship"
-        },
-        {
-          "date": "2023-10-28",
-          "home": "Cardiff City FC",
-          "away": "Bristol City FC",
-          "score": "2-0",
-          "competition": "Championship"
-        }
-      ]
-    }
-  },
-  "562016": {
-    "home_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Wolverhampton Wanderers FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "Sheffield United FC",
-        "venue": "H",
-        "score": "2-2",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Watford FC",
-        "venue": "A",
-        "score": "2-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Burnley FC",
+        "date": "2026-11-07",
+        "opponent": "Go Ahead Eagles",
         "venue": "H",
         "score": "0-1",
         "result": "L"
       },
       {
-        "date": "2026-11-25",
-        "opponent": "Stoke City FC",
-        "venue": "A",
-        "score": "1-2",
+        "date": "2026-11-01",
+        "opponent": "FC Twente '65",
+        "venue": "H",
+        "score": "0-9",
         "result": "L"
       }
     ],
     "away_recent": [
       {
-        "date": "2026-12-12",
-        "opponent": "Swansea City AFC",
+        "date": "2026-12-13",
+        "opponent": "NEC",
         "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "Wrexham AFC",
-        "venue": "A",
-        "score": "0-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Birmingham City FC",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Blackburn Rovers FC",
-        "venue": "A",
         "score": "0-1",
         "result": "L"
       },
       {
-        "date": "2026-11-24",
-        "opponent": "Lincoln City FC",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 2,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-12-19",
-          "home": "Millwall FC",
-          "away": "Charlton Athletic FC",
-          "score": "1-1",
-          "competition": "Championship"
-        },
-        {
-          "date": "2026-01-24",
-          "home": "Millwall FC",
-          "away": "Charlton Athletic FC",
-          "score": "4-0",
-          "competition": "Championship"
-        },
-        {
-          "date": "2025-09-13",
-          "home": "Charlton Athletic FC",
-          "away": "Millwall FC",
-          "score": "1-1",
-          "competition": "Championship"
-        },
-        {
-          "date": "2020-07-03",
-          "home": "Charlton Athletic FC",
-          "away": "Millwall FC",
-          "score": "0-1",
-          "competition": "Championship"
-        }
-      ]
-    }
-  },
-  "562022": {
-    "home_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Portsmouth FC",
-        "venue": "A",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "Watford FC",
-        "venue": "H",
-        "score": "3-3",
-        "result": "D"
-      },
-      {
         "date": "2026-12-05",
-        "opponent": "Charlton Athletic FC",
-        "venue": "A",
-        "score": "1-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Bolton Wanderers FC",
-        "venue": "H",
-        "score": "2-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Burnley FC",
-        "venue": "A",
-        "score": "2-0",
-        "result": "W"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Bristol City FC",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "Middlesbrough FC",
-        "venue": "H",
-        "score": "0-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-04",
-        "opponent": "Sheffield United FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Stoke City FC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Portsmouth FC",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 0,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-12-19",
-          "home": "Birmingham City FC",
-          "away": "West Ham United FC",
-          "score": "0-2",
-          "competition": "Championship"
-        }
-      ]
-    }
-  },
-  "562023": {
-    "home_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Charlton Athletic FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "Bolton Wanderers FC",
+        "opponent": "PSV",
         "venue": "H",
         "score": "1-2",
         "result": "L"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Bristol City FC",
-        "venue": "A",
-        "score": "4-2",
-        "result": "W"
       },
       {
         "date": "2026-11-29",
-        "opponent": "Cardiff City FC",
-        "venue": "H",
-        "score": "3-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Middlesbrough FC",
-        "venue": "A",
-        "score": "1-2",
-        "result": "L"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Middlesbrough FC",
-        "venue": "H",
-        "score": "1-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-09",
-        "opponent": "Portsmouth FC",
-        "venue": "H",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "Burnley FC",
+        "opponent": "PEC Zwolle",
         "venue": "A",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Norwich City FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Cardiff City FC",
-        "venue": "A",
-        "score": "4-0",
-        "result": "W"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 3,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-12-19",
-          "home": "Swansea City AFC",
-          "away": "Preston North End FC",
-          "score": "1-1",
-          "competition": "Championship"
-        },
-        {
-          "date": "2026-02-24",
-          "home": "Swansea City AFC",
-          "away": "Preston North End FC",
-          "score": "1-1",
-          "competition": "Championship"
-        },
-        {
-          "date": "2025-11-05",
-          "home": "Preston North End FC",
-          "away": "Swansea City AFC",
-          "score": "2-1",
-          "competition": "Championship"
-        },
-        {
-          "date": "2025-03-04",
-          "home": "Preston North End FC",
-          "away": "Swansea City AFC",
-          "score": "0-0",
-          "competition": "Championship"
-        },
-        {
-          "date": "2024-08-17",
-          "home": "Swansea City AFC",
-          "away": "Preston North End FC",
-          "score": "3-0",
-          "competition": "Championship"
-        }
-      ]
-    }
-  },
-  "562024": {
-    "home_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Queens Park Rangers FC",
-        "venue": "A",
-        "score": "2-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "Birmingham City FC",
-        "venue": "A",
-        "score": "3-3",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Millwall FC",
-        "venue": "H",
-        "score": "1-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Derby County FC",
-        "venue": "A",
-        "score": "0-0",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Blackburn Rovers FC",
-        "venue": "H",
-        "score": "0-1",
-        "result": "L"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-11",
-        "opponent": "Wrexham AFC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "Swansea City AFC",
-        "venue": "A",
-        "score": "2-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Blackburn Rovers FC",
-        "venue": "H",
-        "score": "3-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Birmingham City FC",
-        "venue": "A",
-        "score": "4-2",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "West Bromwich Albion FC",
-        "venue": "H",
-        "score": "1-3",
-        "result": "L"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 1,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-12-19",
-          "home": "Watford FC",
-          "away": "Bolton Wanderers FC",
-          "score": "3-2",
-          "competition": "Championship"
-        }
-      ]
-    }
-  },
-  "562013": {
-    "home_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Preston North End FC",
-        "venue": "A",
-        "score": "3-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "West Ham United FC",
-        "venue": "A",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Derby County FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-27",
-        "opponent": "Southampton FC",
-        "venue": "A",
-        "score": "0-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Swansea City AFC",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Birmingham City FC",
-        "venue": "H",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-09",
-        "opponent": "Preston North End FC",
-        "venue": "A",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "West Bromwich Albion FC",
-        "venue": "H",
-        "score": "0-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Wrexham AFC",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "West Ham United FC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 2,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-04-11",
-          "home": "Middlesbrough FC",
-          "away": "Portsmouth FC",
-          "score": "0-1",
-          "competition": "Championship"
-        },
-        {
-          "date": "2025-10-04",
-          "home": "Portsmouth FC",
-          "away": "Middlesbrough FC",
-          "score": "1-0",
-          "competition": "Championship"
-        },
-        {
-          "date": "2025-01-18",
-          "home": "Portsmouth FC",
-          "away": "Middlesbrough FC",
-          "score": "2-1",
-          "competition": "Championship"
-        },
-        {
-          "date": "2024-08-24",
-          "home": "Middlesbrough FC",
-          "away": "Portsmouth FC",
-          "score": "2-2",
-          "competition": "Championship"
-        }
-      ]
-    }
-  },
-  "562015": {
-    "home_recent": [
-      {
-        "date": "2026-12-13",
-        "opponent": "Lincoln City FC",
-        "venue": "A",
-        "score": "2-2",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "Blackburn Rovers FC",
-        "venue": "A",
-        "score": "2-2",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Wrexham AFC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Preston North End FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Queens Park Rangers FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Millwall FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "Queens Park Rangers FC",
-        "venue": "A",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Southampton FC",
-        "venue": "H",
-        "score": "4-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Lincoln City FC",
-        "venue": "A",
-        "score": "0-0",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Derby County FC",
-        "venue": "H",
-        "score": "3-0",
-        "result": "W"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 2,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2022-05-15",
-          "home": "Wolverhampton Wanderers FC",
-          "away": "Norwich City FC",
-          "score": "1-1",
-          "competition": "Premier League"
-        },
-        {
-          "date": "2021-11-27",
-          "home": "Norwich City FC",
-          "away": "Wolverhampton Wanderers FC",
-          "score": "0-0",
-          "competition": "Premier League"
-        },
-        {
-          "date": "2020-02-23",
-          "home": "Wolverhampton Wanderers FC",
-          "away": "Norwich City FC",
-          "score": "3-0",
-          "competition": "Premier League"
-        }
-      ]
-    }
-  },
-  "562017": {
-    "home_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Sheffield United FC",
-        "venue": "A",
-        "score": "0-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-09",
-        "opponent": "Southampton FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "Preston North End FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Millwall FC",
-        "venue": "A",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Birmingham City FC",
-        "venue": "H",
-        "score": "0-2",
-        "result": "L"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "West Bromwich Albion FC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-09",
-        "opponent": "Lincoln City FC",
-        "venue": "A",
-        "score": "0-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Queens Park Rangers FC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "West Ham United FC",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Millwall FC",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 3,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2025-01-01",
-          "home": "Burnley FC",
-          "away": "Stoke City FC",
-          "score": "0-0",
-          "competition": "Championship"
-        },
-        {
-          "date": "2024-11-30",
-          "home": "Stoke City FC",
-          "away": "Burnley FC",
-          "score": "0-2",
-          "competition": "Championship"
-        },
-        {
-          "date": "2022-12-30",
-          "home": "Stoke City FC",
-          "away": "Burnley FC",
-          "score": "0-1",
-          "competition": "Championship"
-        },
-        {
-          "date": "2022-10-05",
-          "home": "Burnley FC",
-          "away": "Stoke City FC",
-          "score": "1-1",
-          "competition": "Championship"
-        }
-      ]
-    }
-  },
-  "562018": {
-    "home_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Blackburn Rovers FC",
-        "venue": "A",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-09",
-        "opponent": "Bristol City FC",
-        "venue": "H",
-        "score": "3-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Middlesbrough FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Watford FC",
-        "venue": "H",
-        "score": "0-0",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Wolverhampton Wanderers FC",
-        "venue": "A",
-        "score": "0-3",
-        "result": "L"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-13",
-        "opponent": "Norwich City FC",
-        "venue": "H",
-        "score": "2-2",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-09",
-        "opponent": "Stoke City FC",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Cardiff City FC",
-        "venue": "A",
-        "score": "2-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Wolverhampton Wanderers FC",
-        "venue": "H",
-        "score": "0-0",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Charlton Athletic FC",
-        "venue": "A",
-        "score": "0-4",
-        "result": "L"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 2,
-      "away_wins": 0,
-      "matches": []
-    }
-  },
-  "562019": {
-    "home_recent": [
-      {
-        "date": "2026-12-11",
-        "opponent": "Bolton Wanderers FC",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "Charlton Athletic FC",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Norwich City FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Portsmouth FC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Bristol City FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Watford FC",
-        "venue": "H",
-        "score": "3-2",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "Wolverhampton Wanderers FC",
-        "venue": "H",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Stoke City FC",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Sheffield United FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Norwich City FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 2,
-      "home_wins": 0,
-      "draws": 0,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-01-24",
-          "home": "Queens Park Rangers FC",
-          "away": "Wrexham AFC",
-          "score": "2-3",
-          "competition": "Championship"
-        },
-        {
-          "date": "2025-09-13",
-          "home": "Wrexham AFC",
-          "away": "Queens Park Rangers FC",
-          "score": "1-3",
-          "competition": "Championship"
-        }
-      ]
-    }
-  },
-  "562020": {
-    "home_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Cardiff City FC",
-        "venue": "A",
-        "score": "1-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-09",
-        "opponent": "Burnley FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Wolverhampton Wanderers FC",
-        "venue": "A",
-        "score": "1-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-27",
-        "opponent": "Middlesbrough FC",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Sheffield United FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Derby County FC",
-        "venue": "H",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-08",
-        "opponent": "Norwich City FC",
-        "venue": "H",
-        "score": "2-2",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Bolton Wanderers FC",
-        "venue": "A",
-        "score": "1-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Charlton Athletic FC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Watford FC",
-        "venue": "A",
-        "score": "1-0",
-        "result": "W"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 1,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-04-14",
-          "home": "Southampton FC",
-          "away": "Blackburn Rovers FC",
-          "score": "3-0",
-          "competition": "Championship"
-        },
-        {
-          "date": "2025-10-25",
-          "home": "Blackburn Rovers FC",
-          "away": "Southampton FC",
-          "score": "2-1",
-          "competition": "Championship"
-        },
-        {
-          "date": "2024-04-06",
-          "home": "Blackburn Rovers FC",
-          "away": "Southampton FC",
-          "score": "0-0",
-          "competition": "Championship"
-        },
-        {
-          "date": "2023-12-16",
-          "home": "Southampton FC",
-          "away": "Blackburn Rovers FC",
-          "score": "4-0",
-          "competition": "Championship"
-        }
-      ]
-    }
-  },
-  "558479": {
-    "home_recent": [
-      {
-        "date": "2026-12-13",
-        "opponent": "SSC Napoli",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "Parma Calcio 1913",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-30",
-        "opponent": "Cagliari Calcio",
-        "venue": "A",
-        "score": "1-0",
-        "result": "W"
       },
       {
         "date": "2026-11-22",
-        "opponent": "Frosinone Calcio",
-        "venue": "H",
+        "opponent": "Sparta Rotterdam",
+        "venue": "A",
         "score": "5-1",
         "result": "W"
       },
       {
         "date": "2026-11-08",
-        "opponent": "Genoa CFC",
-        "venue": "A",
-        "score": "2-1",
-        "result": "W"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Bologna FC 1909",
+        "opponent": "FC Groningen",
         "venue": "H",
-        "score": "2-1",
+        "score": "4-3",
         "result": "W"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "AC Monza",
-        "venue": "A",
-        "score": "0-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "Juventus FC",
-        "venue": "H",
-        "score": "3-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Cagliari Calcio",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-08",
-        "opponent": "FC Internazionale Milano",
-        "venue": "A",
-        "score": "0-2",
-        "result": "L"
       }
     ],
     "h2h": {
@@ -1235,375 +81,32 @@
       "away_wins": 0,
       "matches": [
         {
-          "date": "2026-02-18",
-          "home": "AC Milan",
-          "away": "Como 1907",
-          "score": "1-1",
-          "competition": "Serie A"
-        },
-        {
-          "date": "2026-01-15",
-          "home": "Como 1907",
-          "away": "AC Milan",
+          "date": "2026-12-19",
+          "home": "SBV Excelsior",
+          "away": "AZ",
           "score": "1-3",
-          "competition": "Serie A"
+          "competition": "Eredivisie"
         },
         {
-          "date": "2025-03-15",
-          "home": "AC Milan",
-          "away": "Como 1907",
-          "score": "2-1",
-          "competition": "Serie A"
-        },
-        {
-          "date": "2025-01-14",
-          "home": "Como 1907",
-          "away": "AC Milan",
+          "date": "2026-02-14",
+          "home": "SBV Excelsior",
+          "away": "AZ",
           "score": "1-2",
-          "competition": "Serie A"
-        }
-      ]
-    }
-  },
-  "560700": {
-    "home_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Leeds United FC",
-        "venue": "H",
-        "score": "0-0",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Chelsea FC",
-        "venue": "A",
-        "score": "0-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-02",
-        "opponent": "Sunderland AFC",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "Everton FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Manchester United FC",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-14",
-        "opponent": "Hull City AFC",
-        "venue": "A",
-        "score": "0-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "Arsenal FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-03",
-        "opponent": "Fulham FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "Sunderland AFC",
-        "venue": "A",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Ipswich Town FC",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 1,
-      "away_wins": 0,
-      "matches": [
+          "competition": "Eredivisie"
+        },
         {
-          "date": "2026-03-15",
-          "home": "Liverpool FC",
-          "away": "Tottenham Hotspur FC",
+          "date": "2026-01-21",
+          "home": "AZ",
+          "away": "SBV Excelsior",
           "score": "1-1",
-          "competition": "Premier League"
+          "competition": "Eredivisie"
         },
         {
-          "date": "2025-12-20",
-          "home": "Tottenham Hotspur FC",
-          "away": "Liverpool FC",
-          "score": "1-2",
-          "competition": "Premier League"
-        },
-        {
-          "date": "2025-04-27",
-          "home": "Liverpool FC",
-          "away": "Tottenham Hotspur FC",
-          "score": "5-1",
-          "competition": "Premier League"
-        }
-      ]
-    }
-  },
-  "564792": {
-    "home_recent": [
-      {
-        "date": "2026-12-13",
-        "opponent": "Real Madrid CF",
-        "venue": "A",
-        "score": "0-5",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "Elche CF",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "Valencia CF",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "M\u00e1laga CF",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "Athletic Club",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Rayo Vallecano de Madrid",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Real Sociedad de F\u00fatbol",
-        "venue": "H",
-        "score": "3-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "RC Celta de Vigo",
-        "venue": "A",
-        "score": "2-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "FC Barcelona",
-        "venue": "A",
-        "score": "2-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-08",
-        "opponent": "Getafe CF",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 3,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-01-31",
-          "home": "CA Osasuna",
-          "away": "Villarreal CF",
-          "score": "2-2",
-          "competition": "Primera Division"
-        },
-        {
-          "date": "2025-09-20",
-          "home": "Villarreal CF",
-          "away": "CA Osasuna",
-          "score": "2-1",
-          "competition": "Primera Division"
-        },
-        {
-          "date": "2025-05-03",
-          "home": "Villarreal CF",
-          "away": "CA Osasuna",
-          "score": "4-2",
-          "competition": "Primera Division"
-        },
-        {
-          "date": "2024-11-24",
-          "home": "CA Osasuna",
-          "away": "Villarreal CF",
-          "score": "2-2",
-          "competition": "Primera Division"
-        },
-        {
-          "date": "2024-05-25",
-          "home": "CA Osasuna",
-          "away": "Villarreal CF",
-          "score": "1-1",
-          "competition": "Primera Division"
-        }
-      ]
-    }
-  },
-  "565898": {
-    "home_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "1. FC K\u00f6ln",
-        "venue": "A",
-        "score": "1-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "1. FSV Mainz 05",
-        "venue": "H",
-        "score": "1-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "SC Freiburg",
-        "venue": "A",
-        "score": "2-2",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "1. FC Union Berlin",
-        "venue": "A",
-        "score": "5-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "FC Augsburg",
-        "venue": "H",
-        "score": "5-2",
-        "result": "W"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "FC Augsburg",
-        "venue": "H",
-        "score": "4-2",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "FC Schalke 04",
-        "venue": "A",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "Bayer 04 Leverkusen",
-        "venue": "H",
-        "score": "1-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Borussia M\u00f6nchengladbach",
-        "venue": "A",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "SV 07 Elversberg",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 2,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-02-21",
-          "home": "RB Leipzig",
-          "away": "Borussia Dortmund",
-          "score": "2-2",
-          "competition": "Bundesliga"
-        },
-        {
-          "date": "2025-10-04",
-          "home": "Borussia Dortmund",
-          "away": "RB Leipzig",
-          "score": "1-1",
-          "competition": "Bundesliga"
-        },
-        {
-          "date": "2025-03-15",
-          "home": "RB Leipzig",
-          "away": "Borussia Dortmund",
-          "score": "2-0",
-          "competition": "Bundesliga"
-        },
-        {
-          "date": "2024-11-02",
-          "home": "Borussia Dortmund",
-          "away": "RB Leipzig",
-          "score": "2-1",
-          "competition": "Bundesliga"
-        },
-        {
-          "date": "2024-04-27",
-          "home": "RB Leipzig",
-          "away": "Borussia Dortmund",
-          "score": "4-1",
-          "competition": "Bundesliga"
+          "date": "2024-03-10",
+          "home": "AZ",
+          "away": "SBV Excelsior",
+          "score": "4-0",
+          "competition": "Eredivisie"
         }
       ]
     }
@@ -1686,9 +189,16 @@
     "h2h": {
       "number_of_matches": 5,
       "home_wins": 0,
-      "draws": 3,
+      "draws": 2,
       "away_wins": 0,
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Fortuna Sittard",
+          "away": "Sparta Rotterdam",
+          "score": "1-2",
+          "competition": "Eredivisie"
+        },
         {
           "date": "2026-02-07",
           "home": "Fortuna Sittard",
@@ -1709,349 +219,6 @@
           "away": "Sparta Rotterdam",
           "score": "0-3",
           "competition": "Eredivisie"
-        },
-        {
-          "date": "2024-09-28",
-          "home": "Sparta Rotterdam",
-          "away": "Fortuna Sittard",
-          "score": "1-1",
-          "competition": "Eredivisie"
-        }
-      ]
-    }
-  },
-  "567388": {
-    "home_recent": [
-      {
-        "date": "2026-12-13",
-        "opponent": "Vit\u00f3ria SC",
-        "venue": "A",
-        "score": "1-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-07",
-        "opponent": "Moreirense FC",
-        "venue": "H",
-        "score": "4-2",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Acad\u00e9mico de Viseu FC",
-        "venue": "A",
-        "score": "2-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "Casa Pia AC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-02",
-        "opponent": "Sport Lisboa e Benfica",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Sporting Clube de Portugal",
-        "venue": "H",
-        "score": "0-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "CF Estrela da Amadora",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "GD Estoril Praia",
-        "venue": "H",
-        "score": "4-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-08",
-        "opponent": "CD Santa Clara",
-        "venue": "A",
-        "score": "2-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-02",
-        "opponent": "Vit\u00f3ria SC",
-        "venue": "H",
-        "score": "0-0",
-        "result": "D"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 2,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-03-14",
-          "home": "Gil Vicente FC",
-          "away": "FC Alverca",
-          "score": "2-2",
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2025-10-24",
-          "home": "FC Alverca",
-          "away": "Gil Vicente FC",
-          "score": "0-4",
-          "competition": "Primeira Liga"
-        }
-      ]
-    }
-  },
-  "558481": {
-    "home_recent": [
-      {
-        "date": "2026-12-13",
-        "opponent": "SS Lazio",
-        "venue": "A",
-        "score": "1-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-04",
-        "opponent": "Bologna FC 1909",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "AC Monza",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Parma Calcio 1913",
-        "venue": "A",
-        "score": "5-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "US Sassuolo Calcio",
-        "venue": "H",
-        "score": "3-0",
-        "result": "W"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-14",
-        "opponent": "AC Monza",
-        "venue": "H",
-        "score": "1-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "Udinese Calcio",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "Como 1907",
-        "venue": "A",
-        "score": "0-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Venezia FC",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-08",
-        "opponent": "ACF Fiorentina",
-        "venue": "A",
-        "score": "2-2",
-        "result": "D"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 4,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-03-01",
-          "home": "AS Roma",
-          "away": "Juventus FC",
-          "score": "3-3",
-          "competition": "Serie A"
-        },
-        {
-          "date": "2025-12-20",
-          "home": "Juventus FC",
-          "away": "AS Roma",
-          "score": "2-1",
-          "competition": "Serie A"
-        },
-        {
-          "date": "2025-04-06",
-          "home": "AS Roma",
-          "away": "Juventus FC",
-          "score": "1-1",
-          "competition": "Serie A"
-        },
-        {
-          "date": "2024-09-01",
-          "home": "Juventus FC",
-          "away": "AS Roma",
-          "score": "0-0",
-          "competition": "Serie A"
-        },
-        {
-          "date": "2024-05-05",
-          "home": "AS Roma",
-          "away": "Juventus FC",
-          "score": "1-1",
-          "competition": "Serie A"
-        }
-      ]
-    }
-  },
-  "564793": {
-    "home_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "M\u00e1laga CF",
-        "venue": "A",
-        "score": "6-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "RC Celta de Vigo",
-        "venue": "H",
-        "score": "4-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-02",
-        "opponent": "Club Atl\u00e9tico de Madrid",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "RC Deportivo La Coru\u00f1a",
-        "venue": "A",
-        "score": "5-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Villarreal CF",
-        "venue": "H",
-        "score": "3-2",
-        "result": "W"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-13",
-        "opponent": "Getafe CF",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Villarreal CF",
-        "venue": "A",
-        "score": "1-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-02",
-        "opponent": "Real Madrid CF",
-        "venue": "H",
-        "score": "0-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "Sevilla FC",
-        "venue": "H",
-        "score": "2-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Real Racing Club de Santander",
-        "venue": "A",
-        "score": "2-3",
-        "result": "L"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 0,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-01-18",
-          "home": "Real Sociedad de F\u00fatbol",
-          "away": "FC Barcelona",
-          "score": "2-1",
-          "competition": "Primera Division"
-        },
-        {
-          "date": "2025-09-28",
-          "home": "FC Barcelona",
-          "away": "Real Sociedad de F\u00fatbol",
-          "score": "2-1",
-          "competition": "Primera Division"
-        },
-        {
-          "date": "2025-03-02",
-          "home": "FC Barcelona",
-          "away": "Real Sociedad de F\u00fatbol",
-          "score": "4-0",
-          "competition": "Primera Division"
-        },
-        {
-          "date": "2024-11-10",
-          "home": "Real Sociedad de F\u00fatbol",
-          "away": "FC Barcelona",
-          "score": "1-0",
-          "competition": "Primera Division"
-        },
-        {
-          "date": "2024-05-13",
-          "home": "FC Barcelona",
-          "away": "Real Sociedad de F\u00fatbol",
-          "score": "2-0",
-          "competition": "Primera Division"
         }
       ]
     }
@@ -2171,125 +338,6 @@
           "away": "FC Utrecht",
           "score": "2-3",
           "competition": "Eredivisie"
-        }
-      ]
-    }
-  },
-  "567391": {
-    "home_recent": [
-      {
-        "date": "2026-12-11",
-        "opponent": "Acad\u00e9mico de Viseu FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "Sporting Clube de Braga",
-        "venue": "A",
-        "score": "2-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Rio Ave FC",
-        "venue": "H",
-        "score": "0-0",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-06",
-        "opponent": "FC Famalic\u00e3o",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-01",
-        "opponent": "CD Nacional",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-13",
-        "opponent": "CD Nacional",
-        "venue": "H",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "Rio Ave FC",
-        "venue": "A",
-        "score": "2-2",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-30",
-        "opponent": "Sporting Clube de Braga",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "FC Alverca",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-10-30",
-        "opponent": "Sporting Clube de Portugal",
-        "venue": "H",
-        "score": "0-2",
-        "result": "L"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 1,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-02-14",
-          "home": "Casa Pia AC",
-          "away": "FC Arouca",
-          "score": "3-2",
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2025-09-14",
-          "home": "FC Arouca",
-          "away": "Casa Pia AC",
-          "score": "0-2",
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2025-05-04",
-          "home": "FC Arouca",
-          "away": "Casa Pia AC",
-          "score": "0-0",
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2024-12-20",
-          "home": "Casa Pia AC",
-          "away": "FC Arouca",
-          "score": "3-1",
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2024-02-18",
-          "home": "Casa Pia AC",
-          "away": "FC Arouca",
-          "score": "1-0",
-          "competition": "Primeira Liga"
         }
       ]
     }
@@ -4453,7 +2501,13 @@
         "result": "L"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 3,
+      "away_wins": 0,
+      "matches": []
+    }
   },
   "565893": {
     "home_recent": [
@@ -4530,7 +2584,49 @@
         "result": "L"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 2,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2023-02-04",
+          "home": "Borussia M\u00f6nchengladbach",
+          "away": "FC Schalke 04",
+          "score": "0-0",
+          "competition": "Bundesliga"
+        },
+        {
+          "date": "2022-08-13",
+          "home": "FC Schalke 04",
+          "away": "Borussia M\u00f6nchengladbach",
+          "score": "2-2",
+          "competition": "Bundesliga"
+        },
+        {
+          "date": "2021-03-20",
+          "home": "FC Schalke 04",
+          "away": "Borussia M\u00f6nchengladbach",
+          "score": "0-3",
+          "competition": "Bundesliga"
+        },
+        {
+          "date": "2020-11-28",
+          "home": "Borussia M\u00f6nchengladbach",
+          "away": "FC Schalke 04",
+          "score": "4-1",
+          "competition": "Bundesliga"
+        },
+        {
+          "date": "2020-01-17",
+          "home": "FC Schalke 04",
+          "away": "Borussia M\u00f6nchengladbach",
+          "score": "2-0",
+          "competition": "Bundesliga"
+        }
+      ]
+    }
   },
   "558795": {
     "home_recent": [
@@ -4607,7 +2703,49 @@
         "result": "D"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-04-23",
+          "home": "PSV",
+          "away": "PEC Zwolle",
+          "score": "6-1",
+          "competition": "Eredivisie"
+        },
+        {
+          "date": "2025-10-04",
+          "home": "PEC Zwolle",
+          "away": "PSV",
+          "score": "0-4",
+          "competition": "Eredivisie"
+        },
+        {
+          "date": "2025-01-18",
+          "home": "PEC Zwolle",
+          "away": "PSV",
+          "score": "3-1",
+          "competition": "Eredivisie"
+        },
+        {
+          "date": "2024-10-26",
+          "home": "PSV",
+          "away": "PEC Zwolle",
+          "score": "6-0",
+          "competition": "Eredivisie"
+        },
+        {
+          "date": "2024-02-24",
+          "home": "PEC Zwolle",
+          "away": "PSV",
+          "score": "1-7",
+          "competition": "Eredivisie"
+        }
+      ]
+    }
   },
   "558483": {
     "home_recent": [
@@ -4684,7 +2822,49 @@
         "result": "D"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-02-22",
+          "home": "Atalanta BC",
+          "away": "SSC Napoli",
+          "score": "2-1",
+          "competition": "Serie A"
+        },
+        {
+          "date": "2025-11-22",
+          "home": "SSC Napoli",
+          "away": "Atalanta BC",
+          "score": "3-1",
+          "competition": "Serie A"
+        },
+        {
+          "date": "2025-01-18",
+          "home": "Atalanta BC",
+          "away": "SSC Napoli",
+          "score": "2-3",
+          "competition": "Serie A"
+        },
+        {
+          "date": "2024-11-03",
+          "home": "SSC Napoli",
+          "away": "Atalanta BC",
+          "score": "0-3",
+          "competition": "Serie A"
+        },
+        {
+          "date": "2024-03-30",
+          "home": "SSC Napoli",
+          "away": "Atalanta BC",
+          "score": "0-3",
+          "competition": "Serie A"
+        }
+      ]
+    }
   },
   "564796": {
     "home_recent": [
@@ -4761,7 +2941,13 @@
         "result": "W"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0,
+      "matches": []
+    }
   },
   "567389": {
     "home_recent": [
@@ -4838,7 +3024,49 @@
         "result": "D"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-03-08",
+          "home": "CD Santa Clara",
+          "away": "Vit\u00f3ria SC",
+          "score": "2-0",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2025-10-04",
+          "home": "Vit\u00f3ria SC",
+          "away": "CD Santa Clara",
+          "score": "2-1",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2025-04-05",
+          "home": "Vit\u00f3ria SC",
+          "away": "CD Santa Clara",
+          "score": "2-0",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2024-11-10",
+          "home": "CD Santa Clara",
+          "away": "Vit\u00f3ria SC",
+          "score": "1-0",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2023-03-05",
+          "home": "CD Santa Clara",
+          "away": "Vit\u00f3ria SC",
+          "score": "1-3",
+          "competition": "Primeira Liga"
+        }
+      ]
+    }
   },
   "567383": {
     "home_recent": [
@@ -4915,7 +3143,49 @@
         "result": "W"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 2,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-01-17",
+          "home": "Rio Ave FC",
+          "away": "Sport Lisboa e Benfica",
+          "score": "0-2",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2025-09-23",
+          "home": "Sport Lisboa e Benfica",
+          "away": "Rio Ave FC",
+          "score": "1-1",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2025-03-16",
+          "home": "Rio Ave FC",
+          "away": "Sport Lisboa e Benfica",
+          "score": "2-3",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2024-10-27",
+          "home": "Sport Lisboa e Benfica",
+          "away": "Rio Ave FC",
+          "score": "5-0",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2024-05-17",
+          "home": "Rio Ave FC",
+          "away": "Sport Lisboa e Benfica",
+          "score": "1-1",
+          "competition": "Primeira Liga"
+        }
+      ]
+    }
   },
   "560701": {
     "home_recent": [
@@ -4992,7 +3262,49 @@
         "result": "D"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 1,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-03-04",
+          "home": "Aston Villa FC",
+          "away": "Chelsea FC",
+          "score": "1-4",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2025-12-27",
+          "home": "Chelsea FC",
+          "away": "Aston Villa FC",
+          "score": "1-2",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2025-02-22",
+          "home": "Aston Villa FC",
+          "away": "Chelsea FC",
+          "score": "2-1",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2024-12-01",
+          "home": "Chelsea FC",
+          "away": "Aston Villa FC",
+          "score": "3-0",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2024-04-27",
+          "home": "Aston Villa FC",
+          "away": "Chelsea FC",
+          "score": "2-2",
+          "competition": "Premier League"
+        }
+      ]
+    }
   },
   "564788": {
     "home_recent": [
@@ -5069,7 +3381,49 @@
         "result": "W"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 2,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-03-22",
+          "home": "Athletic Club",
+          "away": "Real Betis Balompi\u00e9",
+          "score": "2-1",
+          "competition": "Primera Division"
+        },
+        {
+          "date": "2025-08-31",
+          "home": "Real Betis Balompi\u00e9",
+          "away": "Athletic Club",
+          "score": "1-2",
+          "competition": "Primera Division"
+        },
+        {
+          "date": "2025-02-02",
+          "home": "Real Betis Balompi\u00e9",
+          "away": "Athletic Club",
+          "score": "2-2",
+          "competition": "Primera Division"
+        },
+        {
+          "date": "2024-11-03",
+          "home": "Athletic Club",
+          "away": "Real Betis Balompi\u00e9",
+          "score": "1-1",
+          "competition": "Primera Division"
+        },
+        {
+          "date": "2024-02-25",
+          "home": "Real Betis Balompi\u00e9",
+          "away": "Athletic Club",
+          "score": "3-1",
+          "competition": "Primera Division"
+        }
+      ]
+    }
   },
   "567387": {
     "home_recent": [
@@ -5146,7 +3500,49 @@
         "result": "W"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 3,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-04-04",
+          "home": "FC Porto",
+          "away": "FC Famalic\u00e3o",
+          "score": "2-2",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2025-11-09",
+          "home": "FC Famalic\u00e3o",
+          "away": "FC Porto",
+          "score": "0-1",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2025-04-18",
+          "home": "FC Porto",
+          "away": "FC Famalic\u00e3o",
+          "score": "2-1",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2024-12-07",
+          "home": "FC Famalic\u00e3o",
+          "away": "FC Porto",
+          "score": "1-1",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2024-04-13",
+          "home": "FC Porto",
+          "away": "FC Famalic\u00e3o",
+          "score": "2-2",
+          "competition": "Primeira Liga"
+        }
+      ]
+    }
   },
   "567384": {
     "home_recent": [
@@ -5223,7 +3619,13 @@
         "result": "W"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0,
+      "matches": []
+    }
   },
   "567385": {
     "home_recent": [
@@ -5300,7 +3702,49 @@
         "result": "L"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-02-27",
+          "home": "Sporting Clube de Portugal",
+          "away": "GD Estoril Praia",
+          "score": "3-0",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2025-09-27",
+          "home": "GD Estoril Praia",
+          "away": "Sporting Clube de Portugal",
+          "score": "0-1",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2025-03-03",
+          "home": "Sporting Clube de Portugal",
+          "away": "GD Estoril Praia",
+          "score": "3-1",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2024-09-27",
+          "home": "GD Estoril Praia",
+          "away": "Sporting Clube de Portugal",
+          "score": "0-3",
+          "competition": "Primeira Liga"
+        },
+        {
+          "date": "2024-05-11",
+          "home": "GD Estoril Praia",
+          "away": "Sporting Clube de Portugal",
+          "score": "0-1",
+          "competition": "Primeira Liga"
+        }
+      ]
+    }
   },
   "560702": {
     "home_recent": [
@@ -5342,6 +3786,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Fulham FC",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Liverpool FC",
         "venue": "A",
@@ -5368,19 +3819,61 @@
         "venue": "H",
         "score": "3-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Chelsea FC",
-        "venue": "A",
-        "score": "4-1",
-        "result": "W"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 2,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-02-21",
+          "home": "Aston Villa FC",
+          "away": "Leeds United FC",
+          "score": "1-1",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2025-11-23",
+          "home": "Leeds United FC",
+          "away": "Aston Villa FC",
+          "score": "1-2",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2023-01-13",
+          "home": "Aston Villa FC",
+          "away": "Leeds United FC",
+          "score": "2-1",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2022-10-02",
+          "home": "Leeds United FC",
+          "away": "Aston Villa FC",
+          "score": "0-0",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2022-03-10",
+          "home": "Leeds United FC",
+          "away": "Aston Villa FC",
+          "score": "0-3",
+          "competition": "Premier League"
+        }
+      ]
+    }
   },
   "562025": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Watford FC",
+        "venue": "A",
+        "score": "2-3",
+        "result": "L"
+      },
       {
         "date": "2026-12-11",
         "opponent": "Wrexham AFC",
@@ -5408,16 +3901,16 @@
         "venue": "A",
         "score": "4-2",
         "result": "W"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "West Bromwich Albion FC",
-        "venue": "H",
-        "score": "1-3",
-        "result": "L"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Stoke City FC",
+        "venue": "H",
+        "score": "3-3",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Sheffield United FC",
@@ -5445,16 +3938,15 @@
         "venue": "A",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Birmingham City FC",
-        "venue": "H",
-        "score": "0-2",
-        "result": "L"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 2,
+      "away_wins": 0,
+      "matches": []
+    }
   },
   "562026": {
     "home_recent": [
@@ -5496,6 +3988,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Portsmouth FC",
+        "venue": "H",
+        "score": "1-0",
+        "result": "W"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Preston North End FC",
         "venue": "A",
@@ -5522,16 +4021,51 @@
         "venue": "A",
         "score": "0-2",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Swansea City AFC",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-02-09",
+          "home": "Sheffield United FC",
+          "away": "Middlesbrough FC",
+          "score": "1-2",
+          "competition": "Championship"
+        },
+        {
+          "date": "2025-08-30",
+          "home": "Middlesbrough FC",
+          "away": "Sheffield United FC",
+          "score": "1-0",
+          "competition": "Championship"
+        },
+        {
+          "date": "2025-02-12",
+          "home": "Sheffield United FC",
+          "away": "Middlesbrough FC",
+          "score": "3-1",
+          "competition": "Championship"
+        },
+        {
+          "date": "2024-10-23",
+          "home": "Middlesbrough FC",
+          "away": "Sheffield United FC",
+          "score": "1-0",
+          "competition": "Championship"
+        },
+        {
+          "date": "2023-02-15",
+          "home": "Sheffield United FC",
+          "away": "Middlesbrough FC",
+          "score": "1-3",
+          "competition": "Championship"
+        }
+      ]
+    }
   },
   "560705": {
     "home_recent": [
@@ -5608,10 +4142,38 @@
         "result": "D"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 1,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-05-17",
+          "home": "Everton FC",
+          "away": "Sunderland AFC",
+          "score": "1-3",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2025-11-03",
+          "home": "Sunderland AFC",
+          "away": "Everton FC",
+          "score": "1-1",
+          "competition": "Premier League"
+        }
+      ]
+    }
   },
   "560708": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Leeds United FC",
+        "venue": "A",
+        "score": "0-3",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Brentford FC",
@@ -5639,13 +4201,6 @@
         "venue": "H",
         "score": "1-2",
         "result": "L"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Manchester City FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "away_recent": [
@@ -5685,10 +4240,59 @@
         "result": "L"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 1,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-01-24",
+          "home": "Fulham FC",
+          "away": "Brighton & Hove Albion FC",
+          "score": "2-1",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2025-08-16",
+          "home": "Brighton & Hove Albion FC",
+          "away": "Fulham FC",
+          "score": "1-1",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2025-03-08",
+          "home": "Brighton & Hove Albion FC",
+          "away": "Fulham FC",
+          "score": "2-1",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2024-12-05",
+          "home": "Fulham FC",
+          "away": "Brighton & Hove Albion FC",
+          "score": "3-1",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2024-03-02",
+          "home": "Fulham FC",
+          "away": "Brighton & Hove Albion FC",
+          "score": "3-0",
+          "competition": "Premier League"
+        }
+      ]
+    }
   },
   "560709": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Liverpool FC",
+        "venue": "A",
+        "score": "1-2",
+        "result": "L"
+      },
       {
         "date": "2026-12-14",
         "opponent": "Hull City AFC",
@@ -5716,16 +4320,16 @@
         "venue": "A",
         "score": "2-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Ipswich Town FC",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Coventry City FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-13",
         "opponent": "Arsenal FC",
@@ -5753,16 +4357,51 @@
         "venue": "A",
         "score": "2-1",
         "result": "W"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Nottingham Forest FC",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 1,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-01-07",
+          "home": "AFC Bournemouth",
+          "away": "Tottenham Hotspur FC",
+          "score": "3-2",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2025-08-30",
+          "home": "Tottenham Hotspur FC",
+          "away": "AFC Bournemouth",
+          "score": "0-1",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2025-03-09",
+          "home": "Tottenham Hotspur FC",
+          "away": "AFC Bournemouth",
+          "score": "2-2",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2024-12-05",
+          "home": "AFC Bournemouth",
+          "away": "Tottenham Hotspur FC",
+          "score": "1-0",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2023-12-31",
+          "home": "Tottenham Hotspur FC",
+          "away": "AFC Bournemouth",
+          "score": "3-1",
+          "competition": "Premier League"
+        }
+      ]
+    }
   },
   "560711": {
     "home_recent": [
@@ -5844,6 +4483,13 @@
   "562027": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Middlesbrough FC",
+        "venue": "A",
+        "score": "0-1",
+        "result": "L"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Birmingham City FC",
         "venue": "H",
@@ -5870,16 +4516,16 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "West Ham United FC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Bolton Wanderers FC",
+        "venue": "H",
+        "score": "3-2",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Queens Park Rangers FC",
@@ -5907,19 +4553,19 @@
         "venue": "A",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Blackburn Rovers FC",
-        "venue": "H",
-        "score": "0-1",
-        "result": "L"
       }
     ],
     "h2h": null
   },
   "562028": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Southampton FC",
+        "venue": "A",
+        "score": "2-3",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Derby County FC",
@@ -5947,16 +4593,16 @@
         "venue": "H",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Watford FC",
-        "venue": "A",
-        "score": "1-0",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "West Ham United FC",
+        "venue": "H",
+        "score": "0-2",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Portsmouth FC",
@@ -5984,19 +4630,19 @@
         "venue": "H",
         "score": "2-4",
         "result": "L"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Burnley FC",
-        "venue": "A",
-        "score": "2-0",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "562029": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Birmingham City FC",
+        "venue": "A",
+        "score": "2-0",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Bristol City FC",
@@ -6024,16 +4670,16 @@
         "venue": "H",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Portsmouth FC",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Wolverhampton Wanderers FC",
+        "venue": "H",
+        "score": "3-1",
+        "result": "W"
+      },
       {
         "date": "2026-12-13",
         "opponent": "Lincoln City FC",
@@ -6061,19 +4707,19 @@
         "venue": "A",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Queens Park Rangers FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "h2h": null
   },
   "562030": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Norwich City FC",
+        "venue": "A",
+        "score": "1-3",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Millwall FC",
@@ -6101,16 +4747,16 @@
         "venue": "A",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Derby County FC",
-        "venue": "H",
-        "score": "3-0",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Preston North End FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Charlton Athletic FC",
@@ -6138,19 +4784,19 @@
         "venue": "H",
         "score": "3-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Middlesbrough FC",
-        "venue": "A",
-        "score": "1-2",
-        "result": "L"
       }
     ],
     "h2h": null
   },
   "562031": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Wrexham AFC",
+        "venue": "A",
+        "score": "1-2",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Watford FC",
@@ -6178,16 +4824,16 @@
         "venue": "H",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Norwich City FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Cardiff City FC",
+        "venue": "H",
+        "score": "1-4",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "West Ham United FC",
@@ -6215,19 +4861,19 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Wrexham AFC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "h2h": null
   },
   "562032": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Burnley FC",
+        "venue": "A",
+        "score": "3-3",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "West Bromwich Albion FC",
@@ -6255,16 +4901,16 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Millwall FC",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Queens Park Rangers FC",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
       {
         "date": "2026-12-11",
         "opponent": "Bolton Wanderers FC",
@@ -6292,19 +4938,19 @@
         "venue": "H",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Bristol City FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "h2h": null
   },
   "562033": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Bristol City FC",
+        "venue": "A",
+        "score": "4-1",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Southampton FC",
@@ -6332,16 +4978,16 @@
         "venue": "A",
         "score": "0-3",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Preston North End FC",
-        "venue": "H",
-        "score": "0-4",
-        "result": "L"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Charlton Athletic FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Wolverhampton Wanderers FC",
@@ -6369,19 +5015,19 @@
         "venue": "H",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Stoke City FC",
-        "venue": "A",
-        "score": "1-2",
-        "result": "L"
       }
     ],
     "h2h": null
   },
   "562034": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Derby County FC",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-13",
         "opponent": "Norwich City FC",
@@ -6409,13 +5055,6 @@
         "venue": "H",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Charlton Athletic FC",
-        "venue": "A",
-        "score": "0-4",
-        "result": "L"
       }
     ],
     "away_recent": [
@@ -6460,6 +5099,13 @@
   "562035": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Swansea City AFC",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Middlesbrough FC",
         "venue": "H",
@@ -6486,16 +5132,16 @@
         "venue": "H",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Cardiff City FC",
-        "venue": "A",
-        "score": "4-0",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Lincoln City FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Blackburn Rovers FC",
@@ -6523,19 +5169,19 @@
         "venue": "H",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Wolverhampton Wanderers FC",
-        "venue": "A",
-        "score": "0-3",
-        "result": "L"
       }
     ],
     "h2h": null
   },
   "562036": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Millwall FC",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Swansea City AFC",
@@ -6563,16 +5209,16 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Lincoln City FC",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Blackburn Rovers FC",
+        "venue": "H",
+        "score": "3-2",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Cardiff City FC",
@@ -6600,19 +5246,19 @@
         "venue": "H",
         "score": "2-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Sheffield United FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "h2h": null
   },
   "560710": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Manchester City FC",
+        "venue": "A",
+        "score": "1-2",
+        "result": "L"
+      },
       {
         "date": "2026-12-14",
         "opponent": "Tottenham Hotspur FC",
@@ -6640,16 +5286,16 @@
         "venue": "A",
         "score": "3-2",
         "result": "W"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Brighton & Hove Albion FC",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Tottenham Hotspur FC",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Leeds United FC",
@@ -6677,13 +5323,6 @@
         "venue": "A",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Manchester United FC",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
       }
     ],
     "h2h": null
@@ -6728,6 +5367,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Hull City AFC",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Chelsea FC",
         "venue": "H",
@@ -6754,19 +5400,19 @@
         "venue": "A",
         "score": "2-2",
         "result": "D"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Fulham FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "h2h": null
   },
   "560706": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "AFC Bournemouth",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-13",
         "opponent": "Aston Villa FC",
@@ -6794,13 +5440,6 @@
         "venue": "A",
         "score": "0-3",
         "result": "L"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Crystal Palace FC",
-        "venue": "H",
-        "score": "3-2",
-        "result": "W"
       }
     ],
     "away_recent": [
@@ -7153,6 +5792,13 @@
   "567398": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "FC Alverca",
+        "venue": "A",
+        "score": "1-0",
+        "result": "W"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Sporting Clube de Portugal",
         "venue": "H",
@@ -7179,13 +5825,6 @@
         "venue": "A",
         "score": "2-1",
         "result": "W"
-      },
-      {
-        "date": "2026-11-02",
-        "opponent": "Vit\u00f3ria SC",
-        "venue": "H",
-        "score": "0-0",
-        "result": "D"
       }
     ],
     "away_recent": [
@@ -7307,6 +5946,13 @@
   "562044": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Queens Park Rangers FC",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
         "date": "2026-12-11",
         "opponent": "Bolton Wanderers FC",
         "venue": "A",
@@ -7333,16 +5979,16 @@
         "venue": "H",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Bristol City FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Southampton FC",
+        "venue": "A",
+        "score": "2-3",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Derby County FC",
@@ -7368,13 +6014,6 @@
         "date": "2026-11-28",
         "opponent": "Charlton Athletic FC",
         "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Watford FC",
-        "venue": "A",
         "score": "1-0",
         "result": "W"
       }
@@ -7461,6 +6100,13 @@
   "560716": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Manchester City FC",
+        "venue": "A",
+        "score": "1-2",
+        "result": "L"
+      },
+      {
         "date": "2026-12-14",
         "opponent": "Tottenham Hotspur FC",
         "venue": "H",
@@ -7487,16 +6133,16 @@
         "venue": "A",
         "score": "3-2",
         "result": "W"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Brighton & Hove Albion FC",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Fulham FC",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Liverpool FC",
@@ -7524,19 +6170,19 @@
         "venue": "H",
         "score": "3-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Chelsea FC",
-        "venue": "A",
-        "score": "4-1",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "560719": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Liverpool FC",
+        "venue": "A",
+        "score": "1-2",
+        "result": "L"
+      },
       {
         "date": "2026-12-14",
         "opponent": "Hull City AFC",
@@ -7562,13 +6208,6 @@
         "date": "2026-11-29",
         "opponent": "Sunderland AFC",
         "venue": "A",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Ipswich Town FC",
-        "venue": "H",
         "score": "2-0",
         "result": "W"
       }
@@ -7652,6 +6291,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Swansea City AFC",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Middlesbrough FC",
         "venue": "H",
@@ -7678,19 +6324,19 @@
         "venue": "H",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Cardiff City FC",
-        "venue": "A",
-        "score": "4-0",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "562038": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Lincoln City FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Blackburn Rovers FC",
@@ -7718,13 +6364,6 @@
         "venue": "H",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Wolverhampton Wanderers FC",
-        "venue": "A",
-        "score": "0-3",
-        "result": "L"
       }
     ],
     "away_recent": [
@@ -7769,6 +6408,13 @@
   "562039": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Preston North End FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Charlton Athletic FC",
         "venue": "A",
@@ -7795,16 +6441,16 @@
         "venue": "H",
         "score": "3-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Middlesbrough FC",
-        "venue": "A",
-        "score": "1-2",
-        "result": "L"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Wrexham AFC",
+        "venue": "A",
+        "score": "1-2",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Watford FC",
@@ -7832,19 +6478,19 @@
         "venue": "H",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Norwich City FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "h2h": null
   },
   "562040": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Bolton Wanderers FC",
+        "venue": "H",
+        "score": "3-2",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Queens Park Rangers FC",
@@ -7872,16 +6518,16 @@
         "venue": "A",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Blackburn Rovers FC",
-        "venue": "H",
-        "score": "0-1",
-        "result": "L"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Norwich City FC",
+        "venue": "A",
+        "score": "1-3",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Millwall FC",
@@ -7909,19 +6555,19 @@
         "venue": "A",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Derby County FC",
-        "venue": "H",
-        "score": "3-0",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "562042": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Wolverhampton Wanderers FC",
+        "venue": "H",
+        "score": "3-1",
+        "result": "W"
+      },
       {
         "date": "2026-12-13",
         "opponent": "Lincoln City FC",
@@ -7949,16 +6595,16 @@
         "venue": "A",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Queens Park Rangers FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Millwall FC",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Swansea City AFC",
@@ -7986,19 +6632,19 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Lincoln City FC",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "562043": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Stoke City FC",
+        "venue": "H",
+        "score": "3-3",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Sheffield United FC",
@@ -8026,16 +6672,16 @@
         "venue": "A",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Birmingham City FC",
-        "venue": "H",
-        "score": "0-2",
-        "result": "L"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Derby County FC",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-13",
         "opponent": "Norwich City FC",
@@ -8063,19 +6709,19 @@
         "venue": "H",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Charlton Athletic FC",
-        "venue": "A",
-        "score": "0-4",
-        "result": "L"
       }
     ],
     "h2h": null
   },
   "562046": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Portsmouth FC",
+        "venue": "H",
+        "score": "1-0",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Preston North End FC",
@@ -8103,16 +6749,16 @@
         "venue": "A",
         "score": "0-2",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Swansea City AFC",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Watford FC",
+        "venue": "A",
+        "score": "2-3",
+        "result": "L"
+      },
       {
         "date": "2026-12-11",
         "opponent": "Wrexham AFC",
@@ -8140,19 +6786,19 @@
         "venue": "A",
         "score": "4-2",
         "result": "W"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "West Bromwich Albion FC",
-        "venue": "H",
-        "score": "1-3",
-        "result": "L"
       }
     ],
     "h2h": null
   },
   "562047": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Cardiff City FC",
+        "venue": "H",
+        "score": "1-4",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "West Ham United FC",
@@ -8180,16 +6826,16 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Wrexham AFC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Burnley FC",
+        "venue": "A",
+        "score": "3-3",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "West Bromwich Albion FC",
@@ -8217,19 +6863,19 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Millwall FC",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "562048": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Charlton Athletic FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Wolverhampton Wanderers FC",
@@ -8257,16 +6903,16 @@
         "venue": "H",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Stoke City FC",
-        "venue": "A",
-        "score": "1-2",
-        "result": "L"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Middlesbrough FC",
+        "venue": "A",
+        "score": "0-1",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Birmingham City FC",
@@ -8294,19 +6940,19 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "West Ham United FC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "562045": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "West Ham United FC",
+        "venue": "H",
+        "score": "0-2",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Portsmouth FC",
@@ -8334,16 +6980,16 @@
         "venue": "H",
         "score": "2-4",
         "result": "L"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Burnley FC",
-        "venue": "A",
-        "score": "2-0",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Bristol City FC",
+        "venue": "A",
+        "score": "4-1",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Southampton FC",
@@ -8370,13 +7016,6 @@
         "opponent": "Swansea City AFC",
         "venue": "A",
         "score": "0-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Preston North End FC",
-        "venue": "H",
-        "score": "0-4",
         "result": "L"
       }
     ],
@@ -8422,6 +7061,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Hull City AFC",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Chelsea FC",
         "venue": "H",
@@ -8448,19 +7094,19 @@
         "venue": "A",
         "score": "2-2",
         "result": "D"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Fulham FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "h2h": null
   },
   "562041": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Blackburn Rovers FC",
+        "venue": "H",
+        "score": "3-2",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Cardiff City FC",
@@ -8488,16 +7134,16 @@
         "venue": "H",
         "score": "2-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Sheffield United FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Birmingham City FC",
+        "venue": "A",
+        "score": "2-0",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Bristol City FC",
@@ -8525,13 +7171,6 @@
         "venue": "H",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Portsmouth FC",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
       }
     ],
     "h2h": null
@@ -8616,6 +7255,13 @@
   "560712": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Leeds United FC",
+        "venue": "A",
+        "score": "0-3",
+        "result": "L"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Brentford FC",
         "venue": "H",
@@ -8642,13 +7288,6 @@
         "venue": "H",
         "score": "1-2",
         "result": "L"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Manchester City FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "away_recent": [
@@ -8693,6 +7332,13 @@
   "560713": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "AFC Bournemouth",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
         "date": "2026-12-13",
         "opponent": "Aston Villa FC",
         "venue": "H",
@@ -8719,13 +7365,6 @@
         "venue": "A",
         "score": "0-3",
         "result": "L"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Crystal Palace FC",
-        "venue": "H",
-        "score": "3-2",
-        "result": "W"
       }
     ],
     "away_recent": [
@@ -8961,6 +7600,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Coventry City FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
         "date": "2026-12-13",
         "opponent": "Arsenal FC",
         "venue": "A",
@@ -8986,13 +7632,6 @@
         "opponent": "Fulham FC",
         "venue": "A",
         "score": "2-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Nottingham Forest FC",
-        "venue": "H",
-        "score": "2-0",
         "result": "W"
       }
     ],
@@ -9038,6 +7677,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Tottenham Hotspur FC",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Leeds United FC",
         "venue": "H",
@@ -9064,13 +7710,6 @@
         "venue": "A",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Manchester United FC",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
       }
     ],
     "h2h": null
@@ -9192,6 +7831,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Gil Vicente FC",
+        "venue": "H",
+        "score": "0-1",
+        "result": "L"
+      },
+      {
         "date": "2026-12-13",
         "opponent": "Vit\u00f3ria SC",
         "venue": "A",
@@ -9218,19 +7864,19 @@
         "venue": "H",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-02",
-        "opponent": "Sport Lisboa e Benfica",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
       }
     ],
     "h2h": null
   },
   "562059": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Charlton Athletic FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Wolverhampton Wanderers FC",
@@ -9258,16 +7904,16 @@
         "venue": "H",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Stoke City FC",
-        "venue": "A",
-        "score": "1-2",
-        "result": "L"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Norwich City FC",
+        "venue": "A",
+        "score": "1-3",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Millwall FC",
@@ -9295,19 +7941,19 @@
         "venue": "A",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Derby County FC",
-        "venue": "H",
-        "score": "3-0",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "562049": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Portsmouth FC",
+        "venue": "H",
+        "score": "1-0",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Preston North End FC",
@@ -9335,16 +7981,16 @@
         "venue": "A",
         "score": "0-2",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Swansea City AFC",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Swansea City AFC",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Middlesbrough FC",
@@ -9372,19 +8018,19 @@
         "venue": "H",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Cardiff City FC",
-        "venue": "A",
-        "score": "4-0",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "562050": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Blackburn Rovers FC",
+        "venue": "H",
+        "score": "3-2",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Cardiff City FC",
@@ -9412,16 +8058,16 @@
         "venue": "H",
         "score": "2-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Sheffield United FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Bristol City FC",
+        "venue": "A",
+        "score": "4-1",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Southampton FC",
@@ -9449,19 +8095,19 @@
         "venue": "A",
         "score": "0-3",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Preston North End FC",
-        "venue": "H",
-        "score": "0-4",
-        "result": "L"
       }
     ],
     "h2h": null
   },
   "562051": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Bolton Wanderers FC",
+        "venue": "H",
+        "score": "3-2",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Queens Park Rangers FC",
@@ -9489,16 +8135,16 @@
         "venue": "A",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Blackburn Rovers FC",
-        "venue": "H",
-        "score": "0-1",
-        "result": "L"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Wrexham AFC",
+        "venue": "A",
+        "score": "1-2",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Watford FC",
@@ -9526,19 +8172,19 @@
         "venue": "H",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Norwich City FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "h2h": null
   },
   "562053": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Lincoln City FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Blackburn Rovers FC",
@@ -9566,16 +8212,16 @@
         "venue": "H",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Wolverhampton Wanderers FC",
-        "venue": "A",
-        "score": "0-3",
-        "result": "L"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Southampton FC",
+        "venue": "A",
+        "score": "2-3",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Derby County FC",
@@ -9603,19 +8249,19 @@
         "venue": "H",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Watford FC",
-        "venue": "A",
-        "score": "1-0",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "562054": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "West Ham United FC",
+        "venue": "H",
+        "score": "0-2",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Portsmouth FC",
@@ -9643,16 +8289,16 @@
         "venue": "H",
         "score": "2-4",
         "result": "L"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Burnley FC",
-        "venue": "A",
-        "score": "2-0",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Middlesbrough FC",
+        "venue": "A",
+        "score": "0-1",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Birmingham City FC",
@@ -9680,13 +8326,6 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "West Ham United FC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
       }
     ],
     "h2h": null
@@ -9731,6 +8370,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Burnley FC",
+        "venue": "A",
+        "score": "3-3",
+        "result": "D"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "West Bromwich Albion FC",
         "venue": "H",
@@ -9757,19 +8403,19 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Millwall FC",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "562056": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Wolverhampton Wanderers FC",
+        "venue": "H",
+        "score": "3-1",
+        "result": "W"
+      },
       {
         "date": "2026-12-13",
         "opponent": "Lincoln City FC",
@@ -9797,16 +8443,16 @@
         "venue": "A",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Queens Park Rangers FC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Derby County FC",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-13",
         "opponent": "Norwich City FC",
@@ -9834,19 +8480,19 @@
         "venue": "H",
         "score": "0-0",
         "result": "D"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Charlton Athletic FC",
-        "venue": "A",
-        "score": "0-4",
-        "result": "L"
       }
     ],
     "h2h": null
   },
   "562057": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Preston North End FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Charlton Athletic FC",
@@ -9874,16 +8520,16 @@
         "venue": "H",
         "score": "3-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Middlesbrough FC",
-        "venue": "A",
-        "score": "1-2",
-        "result": "L"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Millwall FC",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Swansea City AFC",
@@ -9911,19 +8557,19 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Lincoln City FC",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "562058": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Queens Park Rangers FC",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
       {
         "date": "2026-12-11",
         "opponent": "Bolton Wanderers FC",
@@ -9951,16 +8597,16 @@
         "venue": "H",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Bristol City FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Watford FC",
+        "venue": "A",
+        "score": "2-3",
+        "result": "L"
+      },
       {
         "date": "2026-12-11",
         "opponent": "Wrexham AFC",
@@ -9988,19 +8634,19 @@
         "venue": "A",
         "score": "4-2",
         "result": "W"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "West Bromwich Albion FC",
-        "venue": "H",
-        "score": "1-3",
-        "result": "L"
       }
     ],
     "h2h": null
   },
   "562060": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Cardiff City FC",
+        "venue": "H",
+        "score": "1-4",
+        "result": "L"
+      },
       {
         "date": "2026-12-12",
         "opponent": "West Ham United FC",
@@ -10028,16 +8674,16 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Wrexham AFC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Birmingham City FC",
+        "venue": "A",
+        "score": "2-0",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Bristol City FC",
@@ -10065,19 +8711,19 @@
         "venue": "H",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-24",
-        "opponent": "Portsmouth FC",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
       }
     ],
     "h2h": null
   },
   "562052": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Stoke City FC",
+        "venue": "H",
+        "score": "3-3",
+        "result": "D"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Sheffield United FC",
@@ -10105,13 +8751,6 @@
         "venue": "A",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-25",
-        "opponent": "Birmingham City FC",
-        "venue": "H",
-        "score": "0-2",
-        "result": "L"
       }
     ],
     "away_recent": [
@@ -10156,6 +8795,13 @@
   "560724": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Fulham FC",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Liverpool FC",
         "venue": "A",
@@ -10181,13 +8827,6 @@
         "opponent": "Coventry City FC",
         "venue": "H",
         "score": "3-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Chelsea FC",
-        "venue": "A",
-        "score": "4-1",
         "result": "W"
       }
     ],
@@ -10809,6 +9448,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Manchester City FC",
+        "venue": "A",
+        "score": "1-2",
+        "result": "L"
+      },
+      {
         "date": "2026-12-14",
         "opponent": "Tottenham Hotspur FC",
         "venue": "H",
@@ -10835,19 +9481,19 @@
         "venue": "A",
         "score": "3-2",
         "result": "W"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Brighton & Hove Albion FC",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "560727": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Tottenham Hotspur FC",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
       {
         "date": "2026-12-12",
         "opponent": "Leeds United FC",
@@ -10875,16 +9521,16 @@
         "venue": "A",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Manchester United FC",
-        "venue": "H",
-        "score": "4-0",
-        "result": "W"
       }
     ],
     "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "AFC Bournemouth",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
       {
         "date": "2026-12-13",
         "opponent": "Aston Villa FC",
@@ -10912,13 +9558,6 @@
         "venue": "A",
         "score": "0-3",
         "result": "L"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Crystal Palace FC",
-        "venue": "H",
-        "score": "3-2",
-        "result": "W"
       }
     ],
     "h2h": null
@@ -10963,6 +9602,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Leeds United FC",
+        "venue": "A",
+        "score": "0-3",
+        "result": "L"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Brentford FC",
         "venue": "H",
@@ -10989,13 +9635,6 @@
         "venue": "H",
         "score": "1-2",
         "result": "L"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Manchester City FC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "h2h": null
@@ -11040,6 +9679,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "RCD Espanyol de Barcelona",
+        "venue": "H",
+        "score": "0-2",
+        "result": "L"
+      },
+      {
         "date": "2026-12-13",
         "opponent": "Club Atl\u00e9tico de Madrid",
         "venue": "A",
@@ -11066,13 +9712,6 @@
         "venue": "A",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "Real Madrid CF",
-        "venue": "H",
-        "score": "0-3",
-        "result": "L"
       }
     ],
     "h2h": null
@@ -11234,6 +9873,13 @@
   "560722": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Coventry City FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
         "date": "2026-12-13",
         "opponent": "Arsenal FC",
         "venue": "A",
@@ -11259,13 +9905,6 @@
         "opponent": "Fulham FC",
         "venue": "A",
         "score": "2-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-21",
-        "opponent": "Nottingham Forest FC",
-        "venue": "H",
-        "score": "2-0",
         "result": "W"
       }
     ],
@@ -11348,6 +9987,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Villarreal CF",
+        "venue": "H",
+        "score": "1-3",
+        "result": "L"
+      },
+      {
         "date": "2026-12-13",
         "opponent": "Real Madrid CF",
         "venue": "A",
@@ -11374,13 +10020,6 @@
         "venue": "H",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "Athletic Club",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
       }
     ],
     "h2h": null
@@ -11425,6 +10064,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Como 1907",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
         "date": "2026-12-13",
         "opponent": "SSC Napoli",
         "venue": "A",
@@ -11451,19 +10097,19 @@
         "venue": "H",
         "score": "5-1",
         "result": "W"
-      },
-      {
-        "date": "2026-11-08",
-        "opponent": "Genoa CFC",
-        "venue": "A",
-        "score": "2-1",
-        "result": "W"
       }
     ],
     "h2h": null
   },
   "564805": {
     "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Valencia CF",
+        "venue": "A",
+        "score": "2-0",
+        "result": "W"
+      },
       {
         "date": "2026-12-14",
         "opponent": "RC Celta de Vigo",
@@ -11491,13 +10137,6 @@
         "venue": "A",
         "score": "1-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "RC Deportivo La Coru\u00f1a",
-        "venue": "H",
-        "score": "0-0",
-        "result": "D"
       }
     ],
     "away_recent": [
