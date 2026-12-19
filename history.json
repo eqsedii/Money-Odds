@@ -162,6 +162,66 @@
       "final_score": "1-5"
     },
     {
+      "date": "2026-12-04",
+      "id": "bb-21718295",
+      "sport": "Basketball",
+      "match": "Miami Heat vs LA Clippers",
+      "league": "NBA",
+      "pick": "Miami Heat Win",
+      "result": "win",
+      "final_score": "117-106"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "bb-21718303",
+      "sport": "Basketball",
+      "match": "Milwaukee Bucks vs Phoenix Suns",
+      "league": "NBA",
+      "pick": "Over 228.8 Points",
+      "result": "win",
+      "final_score": "113-119"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "bb-21718304",
+      "sport": "Basketball",
+      "match": "Minnesota Timberwolves vs Los Angeles Lakers",
+      "league": "NBA",
+      "pick": "Minnesota Timberwolves Win",
+      "result": "loss",
+      "final_score": "116-131"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "bb-21718305",
+      "sport": "Basketball",
+      "match": "New Orleans Pelicans vs Sacramento Kings",
+      "league": "NBA",
+      "pick": "New Orleans Pelicans Win",
+      "result": "loss",
+      "final_score": "112-123"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "bb-21718306",
+      "sport": "Basketball",
+      "match": "San Antonio Spurs vs Chicago Bulls",
+      "league": "NBA",
+      "pick": "San Antonio Spurs Win",
+      "result": "loss",
+      "final_score": "107-111"
+    },
+    {
+      "date": "2026-12-04",
+      "id": 562021,
+      "sport": "Football",
+      "match": "West Bromwich Albion FC vs Sheffield United FC",
+      "league": "Championship",
+      "pick": "Under 2.5 Goals",
+      "result": "win",
+      "final_score": "2-0"
+    },
+    {
       "date": "2026-12-03",
       "id": "bb-21718291",
       "sport": "Basketball",
@@ -4940,66 +5000,6 @@
       "pick": "Over 2.5 Goals",
       "result": "win",
       "final_score": "3-2"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 558830,
-      "sport": "Football",
-      "match": "Sparta Rotterdam vs AZ",
-      "league": "Eredivisie",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "1-5"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 558836,
-      "sport": "Football",
-      "match": "AFC Ajax vs ADO Den Haag",
-      "league": "Eredivisie",
-      "pick": "AFC Ajax Win",
-      "result": "win",
-      "final_score": "3-0"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 560646,
-      "sport": "Football",
-      "match": "Hull City AFC vs Brighton & Hove Albion FC",
-      "league": "Premier League",
-      "pick": "Brighton & Hove Albion FC Win",
-      "result": "loss",
-      "final_score": "2-0"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 558522,
-      "sport": "Football",
-      "match": "Bologna FC 1909 vs Udinese Calcio",
-      "league": "Serie A",
-      "pick": "Over 2.5 Goals",
-      "result": "loss",
-      "final_score": "1-1"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 558524,
-      "sport": "Football",
-      "match": "US Sassuolo Calcio vs Genoa CFC",
-      "league": "Serie A",
-      "pick": "BTTS - Yes",
-      "result": "loss",
-      "final_score": "0-2"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 559625,
-      "sport": "Football",
-      "match": "Paris FC vs Angers SCO",
-      "league": "Ligue 1",
-      "pick": "Paris FC Win",
-      "result": "win",
-      "final_score": "4-0"
     }
   ]
 }
