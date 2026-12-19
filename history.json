@@ -1,5 +1,5 @@
 {
-  "total_analyzed_since_start": 1732,
+  "total_analyzed_since_start": 1764,
   "history": [
     {
       "date": "2026-12-09",
@@ -80,6 +80,86 @@
       "pick": "FC Bayern M\u00fcnchen Win",
       "result": "win",
       "final_score": "2-0"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "bb-21718294",
+      "sport": "Basketball",
+      "match": "Charlotte Hornets vs Oklahoma City Thunder",
+      "league": "NBA",
+      "pick": "Oklahoma City Thunder Win",
+      "result": "loss",
+      "final_score": "121-109"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "bb-21718296",
+      "sport": "Basketball",
+      "match": "Washington Wizards vs New York Knicks",
+      "league": "NBA",
+      "pick": "New York Knicks Win",
+      "result": "loss",
+      "final_score": "108-105"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "bb-21718297",
+      "sport": "Basketball",
+      "match": "Boston Celtics vs Utah Jazz",
+      "league": "NBA",
+      "pick": "Boston Celtics Win",
+      "result": "win",
+      "final_score": "144-129"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "bb-21718299",
+      "sport": "Basketball",
+      "match": "Brooklyn Nets vs Orlando Magic",
+      "league": "NBA",
+      "pick": "Over 224.3 Points",
+      "result": "loss",
+      "final_score": "97-101"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "bb-21718300",
+      "sport": "Basketball",
+      "match": "Detroit Pistons vs Cleveland Cavaliers",
+      "league": "NBA",
+      "pick": "Detroit Pistons Win",
+      "result": "win",
+      "final_score": "118-109"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "bb-21718301",
+      "sport": "Basketball",
+      "match": "Toronto Raptors vs Golden State Warriors",
+      "league": "NBA",
+      "pick": "Toronto Raptors Win",
+      "result": "win",
+      "final_score": "115-112"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "bb-21718302",
+      "sport": "Basketball",
+      "match": "Memphis Grizzlies vs Houston Rockets",
+      "league": "NBA",
+      "pick": "Over 227.8 Points",
+      "result": "win",
+      "final_score": "104-131"
+    },
+    {
+      "date": "2026-12-04",
+      "id": 558486,
+      "sport": "Football",
+      "match": "US Lecce vs FC Internazionale Milano",
+      "league": "Serie A",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "1-5"
     },
     {
       "date": "2026-12-03",
@@ -4920,86 +5000,6 @@
       "pick": "Paris FC Win",
       "result": "win",
       "final_score": "4-0"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 565864,
-      "sport": "Football",
-      "match": "FC Augsburg vs 1. FSV Mainz 05",
-      "league": "Bundesliga",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "3-1"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 564750,
-      "sport": "Football",
-      "match": "Real Racing Club de Santander vs Real Sociedad de F\u00fatbol",
-      "league": "Primera Division",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "3-2"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 558829,
-      "sport": "Football",
-      "match": "Go Ahead Eagles vs Fortuna Sittard",
-      "league": "Eredivisie",
-      "pick": "BTTS - Yes",
-      "result": "loss",
-      "final_score": "0-1"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 559626,
-      "sport": "Football",
-      "match": "FC Lorient vs Stade Rennais FC 1901",
-      "league": "Ligue 1",
-      "pick": "BTTS - Yes",
-      "result": "win",
-      "final_score": "1-1"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 560645,
-      "sport": "Football",
-      "match": "Liverpool FC vs Manchester United FC",
-      "league": "Premier League",
-      "pick": "Under 2.5 Goals",
-      "result": "loss",
-      "final_score": "4-0"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 565863,
-      "sport": "Football",
-      "match": "SV Werder Bremen vs Hamburger SV",
-      "league": "Bundesliga",
-      "pick": "SV Werder Bremen Win",
-      "result": "win",
-      "final_score": "4-0"
-    },
-    {
-      "date": "2026-11-08",
-      "id": 558523,
-      "sport": "Football",
-      "match": "AC Milan vs Frosinone Calcio",
-      "league": "Serie A",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "5-1"
-    },
-    {
-      "date": "2026-11-08",
-      "id": "bb-21718162",
-      "sport": "Basketball",
-      "match": "Atlanta Hawks vs Detroit Pistons",
-      "league": "NBA",
-      "pick": "Over 224.7 Points",
-      "result": "loss",
-      "final_score": "107-97"
     }
   ]
 }
