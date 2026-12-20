@@ -1,5 +1,5 @@
 {
-  "total_analyzed_since_start": 1764,
+  "total_analyzed_since_start": 1790,
   "history": [
     {
       "date": "2026-12-09",
@@ -370,6 +370,36 @@
       "pick": "Under 2.5 Goals",
       "result": "win",
       "final_score": "1-1"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "bb-21718307",
+      "sport": "Basketball",
+      "match": "Charlotte Hornets vs Portland Trail Blazers",
+      "league": "NBA",
+      "pick": "Portland Trail Blazers Win",
+      "result": "win",
+      "final_score": "108-119"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "bb-21718308",
+      "sport": "Basketball",
+      "match": "Atlanta Hawks vs Orlando Magic",
+      "league": "NBA",
+      "pick": "Atlanta Hawks Win",
+      "result": "win",
+      "final_score": "99-91"
+    },
+    {
+      "date": "2026-12-05",
+      "id": 564793,
+      "sport": "Football",
+      "match": "FC Barcelona vs Real Sociedad de F\u00fatbol",
+      "league": "Primera Division",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "3-0"
     },
     {
       "date": "2026-12-04",
@@ -4970,36 +5000,6 @@
       "pick": "Over 2.5 Goals",
       "result": "loss",
       "final_score": "1-0"
-    },
-    {
-      "date": "2026-11-10",
-      "id": 575396,
-      "sport": "Football",
-      "match": "FK Bod\u00f8/Glimt vs LASK Linz",
-      "league": "UEFA Champions League",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "1-0"
-    },
-    {
-      "date": "2026-11-10",
-      "id": 561953,
-      "sport": "Football",
-      "match": "Cardiff City FC vs Preston North End FC",
-      "league": "Championship",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "0-4"
-    },
-    {
-      "date": "2026-11-10",
-      "id": 561954,
-      "sport": "Football",
-      "match": "Middlesbrough FC vs Swansea City AFC",
-      "league": "Championship",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "2-1"
     }
   ]
 }
