@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:07:27.545563Z",
+  "generated_at": "2026-12-20T15:13:01.486115Z",
   "predictions": [
     {
       "id": 564798,
@@ -166,6 +166,21 @@
       "locked": true
     },
     {
+      "id": 558478,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "ACF Fiorentina vs SS Lazio",
+      "home_team": "ACF Fiorentina",
+      "away_team": "SS Lazio",
+      "home_team_id": 99,
+      "away_team_id": 110,
+      "league": "Serie A",
+      "comp_code": "SA",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
       "id": 559588,
       "sport": "Football",
       "icon": "\u26bd",
@@ -266,21 +281,6 @@
       "away_team_id": 26,
       "league": "NBA",
       "kickoff": "2026-12-20",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 560693,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Brighton & Hove Albion FC vs Ipswich Town FC",
-      "home_team": "Brighton & Hove Albion FC",
-      "away_team": "Ipswich Town FC",
-      "home_team_id": 397,
-      "away_team_id": 349,
-      "league": "Premier League",
-      "comp_code": "PL",
-      "kickoff": "2026-12-20T14:00:00Z",
       "has_pick": true,
       "locked": true
     },
