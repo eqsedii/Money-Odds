@@ -342,6 +342,36 @@
       "final_score": "0-1"
     },
     {
+      "date": "2026-12-05",
+      "id": 558481,
+      "sport": "Football",
+      "match": "AS Roma vs Juventus FC",
+      "league": "Serie A",
+      "pick": "AS Roma Win",
+      "result": "loss",
+      "final_score": "0-3"
+    },
+    {
+      "date": "2026-12-05",
+      "id": 558799,
+      "sport": "Football",
+      "match": "FC Utrecht vs SC Heerenveen",
+      "league": "Eredivisie",
+      "pick": "Over 2.5 Goals",
+      "result": "loss",
+      "final_score": "0-0"
+    },
+    {
+      "date": "2026-12-05",
+      "id": 567391,
+      "sport": "Football",
+      "match": "FC Arouca vs Casa Pia AC",
+      "league": "Primeira Liga",
+      "pick": "Under 2.5 Goals",
+      "result": "win",
+      "final_score": "1-1"
+    },
+    {
       "date": "2026-12-04",
       "id": 558482,
       "sport": "Football",
@@ -4970,36 +5000,6 @@
       "pick": "Over 2.5 Goals",
       "result": "win",
       "final_score": "2-1"
-    },
-    {
-      "date": "2026-11-10",
-      "id": 561955,
-      "sport": "Football",
-      "match": "Portsmouth FC vs West Ham United FC",
-      "league": "Championship",
-      "pick": "Over 2.5 Goals",
-      "result": "loss",
-      "final_score": "1-0"
-    },
-    {
-      "date": "2026-11-10",
-      "id": 561956,
-      "sport": "Football",
-      "match": "Sheffield United FC vs Southampton FC",
-      "league": "Championship",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "1-1"
-    },
-    {
-      "date": "2026-11-10",
-      "id": 561958,
-      "sport": "Football",
-      "match": "Charlton Athletic FC vs Lincoln City FC",
-      "league": "Championship",
-      "pick": "Under 2.5 Goals",
-      "result": "loss",
-      "final_score": "4-0"
     }
   ]
 }

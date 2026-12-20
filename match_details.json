@@ -301,9 +301,16 @@
     "h2h": {
       "number_of_matches": 5,
       "home_wins": 0,
-      "draws": 3,
+      "draws": 4,
       "away_wins": 0,
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "FC Utrecht",
+          "away": "SC Heerenveen",
+          "score": "0-0",
+          "competition": "Eredivisie"
+        },
         {
           "date": "2026-02-01",
           "home": "SC Heerenveen",
@@ -330,13 +337,6 @@
           "home": "SC Heerenveen",
           "away": "FC Utrecht",
           "score": "1-1",
-          "competition": "Eredivisie"
-        },
-        {
-          "date": "2024-04-07",
-          "home": "SC Heerenveen",
-          "away": "FC Utrecht",
-          "score": "2-3",
           "competition": "Eredivisie"
         }
       ]
@@ -5829,6 +5829,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Casa Pia AC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
         "date": "2026-12-11",
         "opponent": "Acad\u00e9mico de Viseu FC",
         "venue": "A",
@@ -5855,13 +5862,6 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-01",
-        "opponent": "CD Nacional",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
       }
     ],
     "h2h": null
@@ -6023,6 +6023,13 @@
   "567393": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "FC Arouca",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
         "date": "2026-12-13",
         "opponent": "CD Nacional",
         "venue": "H",
@@ -6049,13 +6056,6 @@
         "venue": "A",
         "score": "1-1",
         "result": "D"
-      },
-      {
-        "date": "2026-10-30",
-        "opponent": "Sporting Clube de Portugal",
-        "venue": "H",
-        "score": "0-2",
-        "result": "L"
       }
     ],
     "away_recent": [
@@ -9796,6 +9796,13 @@
   "558471": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Juventus FC",
+        "venue": "H",
+        "score": "0-3",
+        "result": "L"
+      },
+      {
         "date": "2026-12-13",
         "opponent": "SS Lazio",
         "venue": "A",
@@ -9821,13 +9828,6 @@
         "opponent": "Parma Calcio 1913",
         "venue": "A",
         "score": "5-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "US Sassuolo Calcio",
-        "venue": "H",
-        "score": "3-0",
         "result": "W"
       }
     ],
@@ -9950,6 +9950,13 @@
   "564799": {
     "home_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "FC Barcelona",
+        "venue": "A",
+        "score": "0-3",
+        "result": "L"
+      },
+      {
         "date": "2026-12-13",
         "opponent": "Getafe CF",
         "venue": "H",
@@ -9975,13 +9982,6 @@
         "opponent": "Sevilla FC",
         "venue": "H",
         "score": "2-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Real Racing Club de Santander",
-        "venue": "A",
-        "score": "2-3",
         "result": "L"
       }
     ],
@@ -10141,6 +10141,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-19",
+        "opponent": "Real Sociedad de F\u00fatbol",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "M\u00e1laga CF",
         "venue": "A",
@@ -10166,13 +10173,6 @@
         "opponent": "RC Deportivo La Coru\u00f1a",
         "venue": "A",
         "score": "5-1",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-22",
-        "opponent": "Villarreal CF",
-        "venue": "H",
-        "score": "3-2",
         "result": "W"
       }
     ],
