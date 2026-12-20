@@ -402,6 +402,26 @@
       "final_score": "3-0"
     },
     {
+      "date": "2026-12-05",
+      "id": "bb-21718309",
+      "sport": "Basketball",
+      "match": "Dallas Mavericks vs Chicago Bulls",
+      "league": "NBA",
+      "pick": "Dallas Mavericks Win",
+      "result": "win",
+      "final_score": "128-107"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "bb-21718310",
+      "sport": "Basketball",
+      "match": "Denver Nuggets vs Los Angeles Lakers",
+      "league": "NBA",
+      "pick": "Over 230.4 Points",
+      "result": "loss",
+      "final_score": "106-114"
+    },
+    {
       "date": "2026-12-04",
       "id": 558482,
       "sport": "Football",
@@ -4980,26 +5000,6 @@
       "pick": "Detroit Pistons Win",
       "result": "win",
       "final_score": "86-104"
-    },
-    {
-      "date": "2026-11-10",
-      "id": "bb-21718182",
-      "sport": "Basketball",
-      "match": "Washington Wizards vs Boston Celtics",
-      "league": "NBA",
-      "pick": "Boston Celtics Win",
-      "result": "win",
-      "final_score": "116-131"
-    },
-    {
-      "date": "2026-11-10",
-      "id": 575395,
-      "sport": "Football",
-      "match": "Galatasaray SK vs Aston Villa FC",
-      "league": "UEFA Champions League",
-      "pick": "Over 2.5 Goals",
-      "result": "loss",
-      "final_score": "1-0"
     }
   ]
 }
