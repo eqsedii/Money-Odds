@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:08:43.961360Z",
+  "generated_at": "2026-12-21T20:49:44.974417Z",
   "fixtures": [
     {
       "id": "bb-21718321",
@@ -138,51 +138,6 @@
       "away_team_id": 8,
       "league": "NBA",
       "kickoff": "2026-12-21",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 567383,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Rio Ave FC vs Sport Lisboa e Benfica",
-      "home_team": "Rio Ave FC",
-      "away_team": "Sport Lisboa e Benfica",
-      "home_team_id": 496,
-      "away_team_id": 1903,
-      "league": "Primeira Liga",
-      "comp_code": "PPL",
-      "kickoff": "2026-12-21T18:45:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 560701,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Chelsea FC vs Aston Villa FC",
-      "home_team": "Chelsea FC",
-      "away_team": "Aston Villa FC",
-      "home_team_id": 61,
-      "away_team_id": 58,
-      "league": "Premier League",
-      "comp_code": "PL",
-      "kickoff": "2026-12-21T20:00:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 564788,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Athletic Club vs Real Betis Balompi\u00e9",
-      "home_team": "Athletic Club",
-      "away_team": "Real Betis Balompi\u00e9",
-      "home_team_id": 77,
-      "away_team_id": 90,
-      "league": "Primera Division",
-      "comp_code": "PD",
-      "kickoff": "2026-12-21T20:00:00Z",
       "has_pick": true,
       "locked": true
     },
