@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:16:06.813367Z",
+  "generated_at": "2026-12-21T00:17:23.255412Z",
   "predictions": [
     {
       "id": 564798,
@@ -13,21 +13,6 @@
       "league": "Primera Division",
       "comp_code": "PD",
       "kickoff": "2027-01-03T15:15:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 558473,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Cagliari Calcio vs Genoa CFC",
-      "home_team": "Cagliari Calcio",
-      "away_team": "Genoa CFC",
-      "home_team_id": 104,
-      "away_team_id": 107,
-      "league": "Serie A",
-      "comp_code": "SA",
-      "kickoff": "2027-01-02T11:30:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -58,6 +43,21 @@
       "league": "Premier League",
       "comp_code": "PL",
       "kickoff": "2026-12-21T20:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 558473,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Cagliari Calcio vs Genoa CFC",
+      "home_team": "Cagliari Calcio",
+      "away_team": "Genoa CFC",
+      "home_team_id": 104,
+      "away_team_id": 107,
+      "league": "Serie A",
+      "comp_code": "SA",
+      "kickoff": "2027-01-02T11:30:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -132,21 +132,6 @@
       "league": "Serie A",
       "comp_code": "SA",
       "kickoff": "2027-01-03T11:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 558478,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "ACF Fiorentina vs SS Lazio",
-      "home_team": "ACF Fiorentina",
-      "away_team": "SS Lazio",
-      "home_team_id": 99,
-      "away_team_id": 110,
-      "league": "Serie A",
-      "comp_code": "SA",
-      "kickoff": "2027-01-02T14:00:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -241,16 +226,17 @@
       "locked": true
     },
     {
-      "id": "bb-21718315",
-      "sport": "Basketball",
-      "icon": "\ud83c\udfc0",
-      "match": "Miami Heat vs Sacramento Kings",
-      "home_team": "Miami Heat",
-      "away_team": "Sacramento Kings",
-      "home_team_id": 16,
-      "away_team_id": 26,
-      "league": "NBA",
-      "kickoff": "2026-12-20",
+      "id": 558478,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "ACF Fiorentina vs SS Lazio",
+      "home_team": "ACF Fiorentina",
+      "away_team": "SS Lazio",
+      "home_team_id": 99,
+      "away_team_id": 110,
+      "league": "Serie A",
+      "comp_code": "SA",
+      "kickoff": "2027-01-02T14:00:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -284,17 +270,32 @@
       "locked": true
     },
     {
-      "id": 558795,
+      "id": 562033,
       "sport": "Football",
       "icon": "\u26bd",
-      "match": "PSV vs PEC Zwolle",
-      "home_team": "PSV",
-      "away_team": "PEC Zwolle",
-      "home_team_id": 674,
-      "away_team_id": 684,
-      "league": "Eredivisie",
-      "comp_code": "DED",
-      "kickoff": "2026-12-20T19:00:00Z",
+      "match": "Cardiff City FC vs Millwall FC",
+      "home_team": "Cardiff City FC",
+      "away_team": "Millwall FC",
+      "home_team_id": 715,
+      "away_team_id": 384,
+      "league": "Championship",
+      "comp_code": "ELC",
+      "kickoff": "2026-12-26T15:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 567394,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "FC Porto vs CD Nacional",
+      "home_team": "FC Porto",
+      "away_team": "CD Nacional",
+      "home_team_id": 503,
+      "away_team_id": 5529,
+      "league": "Primeira Liga",
+      "comp_code": "PPL",
+      "kickoff": "2026-12-28T20:45:00Z",
       "has_pick": true,
       "locked": true
     }
@@ -311,10 +312,10 @@
           "meta": "Primera Division"
         },
         {
-          "id": 558473,
+          "id": 567383,
           "icon": "\u26bd",
-          "match": "Cagliari Calcio vs Genoa CFC",
-          "meta": "Serie A"
+          "match": "Rio Ave FC vs Sport Lisboa e Benfica",
+          "meta": "Primeira Liga"
         }
       ]
     },
@@ -323,16 +324,16 @@
       "locked": true,
       "legs": [
         {
-          "id": 567383,
-          "icon": "\u26bd",
-          "match": "Rio Ave FC vs Sport Lisboa e Benfica",
-          "meta": "Primeira Liga"
-        },
-        {
           "id": 560701,
           "icon": "\u26bd",
           "match": "Chelsea FC vs Aston Villa FC",
           "meta": "Premier League"
+        },
+        {
+          "id": 558473,
+          "icon": "\u26bd",
+          "match": "Cagliari Calcio vs Genoa CFC",
+          "meta": "Serie A"
         },
         {
           "id": 558471,
