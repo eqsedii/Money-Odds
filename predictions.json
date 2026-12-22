@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:49:44.991867Z",
+  "generated_at": "2026-12-22T02:44:11.072685Z",
   "predictions": [
     {
       "id": 564798,
@@ -58,20 +58,6 @@
       "league": "Premier League",
       "comp_code": "PL",
       "kickoff": "2027-01-02T12:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": "bb-21718329",
-      "sport": "Basketball",
-      "icon": "\ud83c\udfc0",
-      "match": "San Antonio Spurs vs Milwaukee Bucks",
-      "home_team": "San Antonio Spurs",
-      "away_team": "Milwaukee Bucks",
-      "home_team_id": 27,
-      "away_team_id": 17,
-      "league": "NBA",
-      "kickoff": "2026-12-21",
       "has_pick": true,
       "locked": true
     },
@@ -151,17 +137,17 @@
       "locked": true
     },
     {
-      "id": 560706,
+      "id": 560735,
       "sport": "Football",
       "icon": "\u26bd",
-      "match": "Coventry City FC vs Chelsea FC",
-      "home_team": "Coventry City FC",
-      "away_team": "Chelsea FC",
-      "home_team_id": 1076,
-      "away_team_id": 61,
+      "match": "Brighton & Hove Albion FC vs AFC Bournemouth",
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "AFC Bournemouth",
+      "home_team_id": 397,
+      "away_team_id": 1044,
       "league": "Premier League",
       "comp_code": "PL",
-      "kickoff": "2026-12-27T14:00:00Z",
+      "kickoff": "2027-01-05T19:30:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -211,6 +197,21 @@
       "locked": true
     },
     {
+      "id": 560706,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Coventry City FC vs Chelsea FC",
+      "home_team": "Coventry City FC",
+      "away_team": "Chelsea FC",
+      "home_team_id": 1076,
+      "away_team_id": 61,
+      "league": "Premier League",
+      "comp_code": "PL",
+      "kickoff": "2026-12-27T14:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
       "id": "bb-21718432",
       "sport": "Basketball",
       "icon": "\ud83c\udfc0",
@@ -255,31 +256,17 @@
       "locked": true
     },
     {
-      "id": 567394,
+      "id": 558464,
       "sport": "Football",
       "icon": "\u26bd",
-      "match": "FC Porto vs CD Nacional",
-      "home_team": "FC Porto",
-      "away_team": "CD Nacional",
-      "home_team_id": 503,
-      "away_team_id": 5529,
-      "league": "Primeira Liga",
-      "comp_code": "PPL",
-      "kickoff": "2026-12-28T20:45:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": "bb-21718324",
-      "sport": "Basketball",
-      "icon": "\ud83c\udfc0",
-      "match": "Orlando Magic vs Sacramento Kings",
-      "home_team": "Orlando Magic",
-      "away_team": "Sacramento Kings",
-      "home_team_id": 22,
-      "away_team_id": 26,
-      "league": "NBA",
-      "kickoff": "2026-12-21",
+      "match": "AC Milan vs ACF Fiorentina",
+      "home_team": "AC Milan",
+      "away_team": "ACF Fiorentina",
+      "home_team_id": 98,
+      "away_team_id": 99,
+      "league": "Serie A",
+      "comp_code": "SA",
+      "kickoff": "2027-01-05T19:45:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -294,6 +281,21 @@
       "away_team_id": 17,
       "league": "NBA",
       "kickoff": "2026-12-29",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 562045,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Birmingham City FC vs Cardiff City FC",
+      "home_team": "Birmingham City FC",
+      "away_team": "Cardiff City FC",
+      "home_team_id": 332,
+      "away_team_id": 715,
+      "league": "Championship",
+      "comp_code": "ELC",
+      "kickoff": "2026-12-29T20:00:00Z",
       "has_pick": true,
       "locked": true
     }
@@ -334,10 +336,10 @@
           "meta": "Premier League"
         },
         {
-          "id": "bb-21718329",
-          "icon": "\ud83c\udfc0",
-          "match": "San Antonio Spurs vs Milwaukee Bucks",
-          "meta": "NBA"
+          "id": 567385,
+          "icon": "\u26bd",
+          "match": "Sporting Clube de Portugal vs GD Estoril Praia",
+          "meta": "Primeira Liga"
         }
       ]
     }

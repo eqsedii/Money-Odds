@@ -1,5 +1,5 @@
 {
-  "total_analyzed_since_start": 1797,
+  "total_analyzed_since_start": 1814,
   "history": [
     {
       "date": "2026-12-09",
@@ -20,6 +20,66 @@
       "pick": "Over 2.5 Goals",
       "result": "win",
       "final_score": "2-5"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "bb-21718321",
+      "sport": "Basketball",
+      "match": "Charlotte Hornets vs Philadelphia 76ers",
+      "league": "NBA",
+      "pick": "Philadelphia 76ers Win",
+      "result": "loss",
+      "final_score": "107-96"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "bb-21718322",
+      "sport": "Basketball",
+      "match": "Cleveland Cavaliers vs New York Knicks",
+      "league": "NBA",
+      "pick": "Over 225.9 Points",
+      "result": "loss",
+      "final_score": "107-100"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "bb-21718324",
+      "sport": "Basketball",
+      "match": "Orlando Magic vs Sacramento Kings",
+      "league": "NBA",
+      "pick": "Orlando Magic Win",
+      "result": "win",
+      "final_score": "136-103"
+    },
+    {
+      "date": "2026-12-07",
+      "id": 560701,
+      "sport": "Football",
+      "match": "Chelsea FC vs Aston Villa FC",
+      "league": "Premier League",
+      "pick": "Over 2.5 Goals",
+      "result": "loss",
+      "final_score": "0-2"
+    },
+    {
+      "date": "2026-12-07",
+      "id": 564788,
+      "sport": "Football",
+      "match": "Athletic Club vs Real Betis Balompi\u00e9",
+      "league": "Primera Division",
+      "pick": "BTTS - Yes",
+      "result": "win",
+      "final_score": "2-1"
+    },
+    {
+      "date": "2026-12-07",
+      "id": 567387,
+      "sport": "Football",
+      "match": "FC Famalic\u00e3o vs FC Porto",
+      "league": "Primeira Liga",
+      "pick": "FC Porto Win",
+      "result": "win",
+      "final_score": "3-4"
     },
     {
       "date": "2026-12-06",
@@ -4940,66 +5000,6 @@
       "pick": "SV Werder Bremen Win",
       "result": "loss",
       "final_score": "3-3"
-    },
-    {
-      "date": "2026-11-13",
-      "id": 558515,
-      "sport": "Football",
-      "match": "Venezia FC vs Bologna FC 1909",
-      "league": "Serie A",
-      "pick": "Bologna FC 1909 Win",
-      "result": "loss",
-      "final_score": "0-0"
-    },
-    {
-      "date": "2026-11-13",
-      "id": 559616,
-      "sport": "Football",
-      "match": "Stade Brestois 29 vs Paris FC",
-      "league": "Ligue 1",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "1-0"
-    },
-    {
-      "date": "2026-11-13",
-      "id": 560658,
-      "sport": "Football",
-      "match": "Nottingham Forest FC vs Chelsea FC",
-      "league": "Premier League",
-      "pick": "Under 2.5 Goals",
-      "result": "loss",
-      "final_score": "3-2"
-    },
-    {
-      "date": "2026-11-13",
-      "id": 567361,
-      "sport": "Football",
-      "match": "CS Mar\u00edtimo vs CD Nacional",
-      "league": "Primeira Liga",
-      "pick": "Under 2.5 Goals",
-      "result": "loss",
-      "final_score": "1-2"
-    },
-    {
-      "date": "2026-11-13",
-      "id": 555105,
-      "sport": "Football",
-      "match": "Fluminense FC vs Cruzeiro EC",
-      "league": "Campeonato Brasileiro S\u00e9rie A",
-      "pick": "Over 2.5 Goals",
-      "result": "loss",
-      "final_score": "0-1"
-    },
-    {
-      "date": "2026-11-13",
-      "id": "bb-21718193",
-      "sport": "Basketball",
-      "match": "New York Knicks vs Miami Heat",
-      "league": "NBA",
-      "pick": "New York Knicks Win",
-      "result": "loss",
-      "final_score": "105-108"
     }
   ]
 }
