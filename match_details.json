@@ -1,206 +1,4 @@
 {
-  "567384": {
-    "home_recent": [
-      {
-        "date": "2026-12-14",
-        "opponent": "Sport Lisboa e Benfica",
-        "venue": "A",
-        "score": "2-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "FC Arouca",
-        "venue": "H",
-        "score": "3-2",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-30",
-        "opponent": "Casa Pia AC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-08",
-        "opponent": "Rio Ave FC",
-        "venue": "A",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-01",
-        "opponent": "FC Famalic\u00e3o",
-        "venue": "H",
-        "score": "3-0",
-        "result": "W"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-11",
-        "opponent": "FC Arouca",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "FC Famalic\u00e3o",
-        "venue": "A",
-        "score": "1-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "FC Alverca",
-        "venue": "H",
-        "score": "1-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-08",
-        "opponent": "CD Nacional",
-        "venue": "A",
-        "score": "0-1",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-01",
-        "opponent": "Rio Ave FC",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 0,
-      "away_wins": 0,
-      "matches": []
-    }
-  },
-  "567385": {
-    "home_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "Gil Vicente FC",
-        "venue": "A",
-        "score": "4-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-04",
-        "opponent": "CS Mar\u00edtimo",
-        "venue": "H",
-        "score": "3-2",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "FC Porto",
-        "venue": "A",
-        "score": "0-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-07",
-        "opponent": "Moreirense FC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-30",
-        "opponent": "Casa Pia AC",
-        "venue": "A",
-        "score": "2-0",
-        "result": "W"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-12",
-        "opponent": "CD Santa Clara",
-        "venue": "H",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "Vit\u00f3ria SC",
-        "venue": "H",
-        "score": "0-0",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-29",
-        "opponent": "Gil Vicente FC",
-        "venue": "A",
-        "score": "1-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-31",
-        "opponent": "FC Porto",
-        "venue": "A",
-        "score": "0-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-25",
-        "opponent": "Moreirense FC",
-        "venue": "H",
-        "score": "1-3",
-        "result": "L"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 0,
-      "away_wins": 0,
-      "matches": [
-        {
-          "date": "2026-02-27",
-          "home": "Sporting Clube de Portugal",
-          "away": "GD Estoril Praia",
-          "score": "3-0",
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2025-09-27",
-          "home": "GD Estoril Praia",
-          "away": "Sporting Clube de Portugal",
-          "score": "0-1",
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2025-03-03",
-          "home": "Sporting Clube de Portugal",
-          "away": "GD Estoril Praia",
-          "score": "3-1",
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2024-09-27",
-          "home": "GD Estoril Praia",
-          "away": "Sporting Clube de Portugal",
-          "score": "0-3",
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2024-05-11",
-          "home": "GD Estoril Praia",
-          "away": "Sporting Clube de Portugal",
-          "score": "0-1",
-          "competition": "Primeira Liga"
-        }
-      ]
-    }
-  },
   "560702": {
     "home_recent": [
       {
@@ -2651,6 +2449,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-22",
+        "opponent": "Acad\u00e9mico de Viseu FC",
+        "venue": "H",
+        "score": "3-2",
+        "result": "W"
+      },
+      {
         "date": "2026-12-14",
         "opponent": "Sport Lisboa e Benfica",
         "venue": "A",
@@ -2676,13 +2481,6 @@
         "opponent": "Rio Ave FC",
         "venue": "A",
         "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-01",
-        "opponent": "FC Famalic\u00e3o",
-        "venue": "H",
-        "score": "3-0",
         "result": "W"
       }
     ],
@@ -4366,7 +4164,49 @@
         "result": "L"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-10-24",
+          "home": "Portsmouth FC",
+          "away": "Millwall FC",
+          "score": "2-1",
+          "competition": "Championship"
+        },
+        {
+          "date": "2026-02-21",
+          "home": "Millwall FC",
+          "away": "Portsmouth FC",
+          "score": "1-3",
+          "competition": "Championship"
+        },
+        {
+          "date": "2025-11-22",
+          "home": "Portsmouth FC",
+          "away": "Millwall FC",
+          "score": "3-1",
+          "competition": "Championship"
+        },
+        {
+          "date": "2025-04-05",
+          "home": "Millwall FC",
+          "away": "Portsmouth FC",
+          "score": "2-1",
+          "competition": "Championship"
+        },
+        {
+          "date": "2025-01-28",
+          "home": "Portsmouth FC",
+          "away": "Millwall FC",
+          "score": "0-1",
+          "competition": "Championship"
+        }
+      ]
+    }
   },
   "562045": {
     "home_recent": [
@@ -4443,7 +4283,42 @@
         "result": "L"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-10-24",
+          "home": "Cardiff City FC",
+          "away": "Birmingham City FC",
+          "score": "1-0",
+          "competition": "Championship"
+        },
+        {
+          "date": "2024-04-10",
+          "home": "Birmingham City FC",
+          "away": "Cardiff City FC",
+          "score": "0-1",
+          "competition": "Championship"
+        },
+        {
+          "date": "2023-12-13",
+          "home": "Cardiff City FC",
+          "away": "Birmingham City FC",
+          "score": "0-1",
+          "competition": "Championship"
+        },
+        {
+          "date": "2023-02-14",
+          "home": "Birmingham City FC",
+          "away": "Cardiff City FC",
+          "score": "0-2",
+          "competition": "Championship"
+        }
+      ]
+    }
   },
   "560720": {
     "home_recent": [
@@ -4639,6 +4514,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-22",
+        "opponent": "GD Estoril Praia",
+        "venue": "H",
+        "score": "3-1",
+        "result": "W"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Gil Vicente FC",
         "venue": "A",
@@ -4664,13 +4546,6 @@
         "opponent": "Moreirense FC",
         "venue": "H",
         "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-30",
-        "opponent": "Casa Pia AC",
-        "venue": "A",
-        "score": "2-0",
         "result": "W"
       }
     ],
@@ -5218,6 +5093,13 @@
   "567400": {
     "home_recent": [
       {
+        "date": "2026-12-22",
+        "opponent": "Sporting Clube de Portugal",
+        "venue": "A",
+        "score": "1-3",
+        "result": "L"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "CD Santa Clara",
         "venue": "H",
@@ -5243,13 +5125,6 @@
         "opponent": "FC Porto",
         "venue": "A",
         "score": "0-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-25",
-        "opponent": "Moreirense FC",
-        "venue": "H",
-        "score": "1-3",
         "result": "L"
       }
     ],
@@ -7913,6 +7788,13 @@
   "567409": {
     "home_recent": [
       {
+        "date": "2026-12-22",
+        "opponent": "GD Estoril Praia",
+        "venue": "H",
+        "score": "3-1",
+        "result": "W"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "Gil Vicente FC",
         "venue": "A",
@@ -7938,13 +7820,6 @@
         "opponent": "Moreirense FC",
         "venue": "H",
         "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-10-30",
-        "opponent": "Casa Pia AC",
-        "venue": "A",
-        "score": "2-0",
         "result": "W"
       }
     ],
@@ -8566,6 +8441,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-22",
+        "opponent": "Sporting Clube de Braga",
+        "venue": "A",
+        "score": "2-3",
+        "result": "L"
+      },
+      {
         "date": "2026-12-11",
         "opponent": "FC Arouca",
         "venue": "H",
@@ -8592,13 +8474,6 @@
         "venue": "A",
         "score": "0-1",
         "result": "L"
-      },
-      {
-        "date": "2026-11-01",
-        "opponent": "Rio Ave FC",
-        "venue": "H",
-        "score": "2-1",
-        "result": "W"
       }
     ],
     "h2h": null
@@ -9453,6 +9328,13 @@
   "567348": {
     "home_recent": [
       {
+        "date": "2026-12-22",
+        "opponent": "Sporting Clube de Portugal",
+        "venue": "A",
+        "score": "1-3",
+        "result": "L"
+      },
+      {
         "date": "2026-12-12",
         "opponent": "CD Santa Clara",
         "venue": "H",
@@ -9478,13 +9360,6 @@
         "opponent": "FC Porto",
         "venue": "A",
         "score": "0-4",
-        "result": "L"
-      },
-      {
-        "date": "2026-10-25",
-        "opponent": "Moreirense FC",
-        "venue": "H",
-        "score": "1-3",
         "result": "L"
       }
     ],
@@ -10143,265 +10018,698 @@
     ],
     "h2h": null
   },
-  "bb-21718332": {
+  "558465": {
     "home_recent": [
       {
-        "date": "2026-12-12",
-        "opponent": "Charlotte Hornets",
-        "venue": "H",
-        "score": "90-96",
-        "result": "L"
+        "date": "2026-12-19",
+        "opponent": "AS Roma",
+        "venue": "A",
+        "score": "3-0",
+        "result": "W"
       },
       {
-        "date": "2026-12-10",
-        "opponent": "Indiana Pacers",
+        "date": "2026-12-14",
+        "opponent": "AC Monza",
         "venue": "H",
-        "score": "106-105",
-        "result": "W"
+        "score": "1-2",
+        "result": "L"
       },
       {
         "date": "2026-12-06",
-        "opponent": "New York Knicks",
-        "venue": "A",
-        "score": "115-112",
+        "opponent": "Udinese Calcio",
+        "venue": "H",
+        "score": "4-0",
         "result": "W"
       },
       {
-        "date": "2026-12-03",
-        "opponent": "Miami Heat",
+        "date": "2026-11-29",
+        "opponent": "Como 1907",
         "venue": "A",
-        "score": "121-125",
+        "score": "0-3",
         "result": "L"
       },
       {
-        "date": "2026-11-30",
-        "opponent": "Charlotte Hornets",
-        "venue": "A",
-        "score": "103-115",
-        "result": "L"
+        "date": "2026-11-22",
+        "opponent": "Venezia FC",
+        "venue": "H",
+        "score": "4-0",
+        "result": "W"
       }
     ],
     "away_recent": [
       {
-        "date": "2026-12-14",
-        "opponent": "Charlotte Hornets",
-        "venue": "A",
-        "score": "99-110",
-        "result": "L"
+        "date": "2026-12-20",
+        "opponent": "Cagliari Calcio",
+        "venue": "H",
+        "score": "1-0",
+        "result": "W"
       },
       {
         "date": "2026-12-13",
-        "opponent": "Oklahoma City Thunder",
+        "opponent": "FC Internazionale Milano",
         "venue": "A",
-        "score": "110-116",
+        "score": "3-3",
+        "result": "D"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Genoa CFC",
+        "venue": "A",
+        "score": "2-2",
+        "result": "D"
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "SS Lazio",
+        "venue": "H",
+        "score": "1-2",
         "result": "L"
       },
       {
-        "date": "2026-12-10",
-        "opponent": "Milwaukee Bucks",
+        "date": "2026-11-21",
+        "opponent": "SSC Napoli",
         "venue": "A",
-        "score": "130-119",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-07",
-        "opponent": "Charlotte Hornets",
-        "venue": "H",
-        "score": "117-111",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-02",
-        "opponent": "San Antonio Spurs",
-        "venue": "A",
-        "score": "109-120",
+        "score": "0-1",
         "result": "L"
       }
     ],
-    "h2h": {
-      "number_of_matches": 2,
-      "matches": [
-        {
-          "date": "2026-10-23",
-          "home": "Washington Wizards",
-          "away": "Toronto Raptors",
-          "score": "102-112",
-          "competition": "NBA"
-        },
-        {
-          "date": "2026-11-18",
-          "home": "Toronto Raptors",
-          "away": "Washington Wizards",
-          "score": "99-103",
-          "competition": "NBA"
-        }
-      ]
-    }
+    "h2h": null
   },
-  "bb-21718333": {
+  "558459": {
     "home_recent": [
       {
-        "date": "2026-12-13",
-        "opponent": "Toronto Raptors",
+        "date": "2026-12-18",
+        "opponent": "SS Lazio",
         "venue": "H",
-        "score": "116-110",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-10",
-        "opponent": "Phoenix Suns",
-        "venue": "A",
-        "score": "123-104",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "Los Angeles Lakers",
-        "venue": "H",
-        "score": "113-117",
+        "score": "2-6",
         "result": "L"
       },
       {
-        "date": "2026-12-02",
-        "opponent": "Brooklyn Nets",
-        "venue": "H",
-        "score": "111-119",
-        "result": "L"
-      },
-      {
-        "date": "2026-11-30",
-        "opponent": "Brooklyn Nets",
+        "date": "2026-12-11",
+        "opponent": "Udinese Calcio",
         "venue": "A",
-        "score": "109-101",
-        "result": "W"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-14",
-        "opponent": "Brooklyn Nets",
-        "venue": "H",
-        "score": "106-108",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-13",
-        "opponent": "Indiana Pacers",
-        "venue": "A",
-        "score": "108-122",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-10",
-        "opponent": "Philadelphia 76ers",
-        "venue": "A",
-        "score": "110-93",
+        "score": "3-2",
         "result": "W"
       },
       {
         "date": "2026-12-05",
-        "opponent": "Boston Celtics",
+        "opponent": "FC Internazionale Milano",
         "venue": "H",
-        "score": "103-117",
+        "score": "4-4",
+        "result": "D"
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Parma Calcio 1913",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-22",
+        "opponent": "AC Milan",
+        "venue": "A",
+        "score": "1-5",
+        "result": "L"
+      }
+    ],
+    "away_recent": [
+      {
+        "date": "2026-12-20",
+        "opponent": "ACF Fiorentina",
+        "venue": "A",
+        "score": "3-1",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Como 1907",
+        "venue": "A",
+        "score": "1-2",
         "result": "L"
       },
       {
-        "date": "2026-12-02",
-        "opponent": "Memphis Grizzlies",
+        "date": "2026-12-04",
+        "opponent": "AS Roma",
         "venue": "H",
-        "score": "97-89",
+        "score": "1-0",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-27",
+        "opponent": "Venezia FC",
+        "venue": "A",
+        "score": "0-0",
+        "result": "D"
+      },
+      {
+        "date": "2026-11-22",
+        "opponent": "Udinese Calcio",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      }
+    ],
+    "h2h": null
+  },
+  "558468": {
+    "home_recent": [
+      {
+        "date": "2026-12-18",
+        "opponent": "FC Internazionale Milano",
+        "venue": "H",
+        "score": "1-5",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "US Sassuolo Calcio",
+        "venue": "H",
+        "score": "0-1",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "SSC Napoli",
+        "venue": "A",
+        "score": "1-0",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-30",
+        "opponent": "Atalanta BC",
+        "venue": "H",
+        "score": "1-2",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21",
+        "opponent": "SS Lazio",
+        "venue": "A",
+        "score": "0-3",
+        "result": "L"
+      }
+    ],
+    "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "US Sassuolo Calcio",
+        "venue": "A",
+        "score": "1-4",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "ACF Fiorentina",
+        "venue": "H",
+        "score": "1-0",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "AC Milan",
+        "venue": "A",
+        "score": "0-1",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Frosinone Calcio",
+        "venue": "A",
+        "score": "0-3",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-21",
+        "opponent": "AS Roma",
+        "venue": "H",
+        "score": "1-5",
+        "result": "L"
+      }
+    ],
+    "h2h": null
+  },
+  "558466": {
+    "home_recent": [
+      {
+        "date": "2026-12-20",
+        "opponent": "SSC Napoli",
+        "venue": "H",
+        "score": "2-2",
+        "result": "D"
+      },
+      {
+        "date": "2026-12-14",
+        "opponent": "Genoa CFC",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "SS Lazio",
+        "venue": "A",
+        "score": "2-2",
+        "result": "D"
+      },
+      {
+        "date": "2026-11-30",
+        "opponent": "US Lecce",
+        "venue": "A",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-22",
+        "opponent": "FC Internazionale Milano",
+        "venue": "H",
+        "score": "4-4",
+        "result": "D"
+      }
+    ],
+    "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "AC Milan",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Bologna FC 1909",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "AC Monza",
+        "venue": "A",
+        "score": "0-2",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "Juventus FC",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-21",
+        "opponent": "Cagliari Calcio",
+        "venue": "H",
+        "score": "2-0",
         "result": "W"
       }
     ],
     "h2h": null
   },
-  "bb-21718334": {
+  "560737": {
     "home_recent": [
       {
-        "date": "2026-12-14",
-        "opponent": "Memphis Grizzlies",
+        "date": "2026-12-19",
+        "opponent": "Leeds United FC",
         "venue": "A",
-        "score": "129-135",
+        "score": "0-3",
         "result": "L"
       },
       {
         "date": "2026-12-12",
-        "opponent": "Cleveland Cavaliers",
-        "venue": "A",
-        "score": "116-106",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-10",
-        "opponent": "Denver Nuggets",
+        "opponent": "Brentford FC",
         "venue": "H",
-        "score": "142-117",
-        "result": "W"
+        "score": "0-2",
+        "result": "L"
       },
       {
-        "date": "2026-12-07",
-        "opponent": "New Orleans Pelicans",
+        "date": "2026-12-06",
+        "opponent": "Everton FC",
         "venue": "A",
-        "score": "120-119",
-        "result": "W"
+        "score": "2-2",
+        "result": "D"
       },
       {
-        "date": "2026-12-01",
-        "opponent": "Utah Jazz",
+        "date": "2026-12-03",
+        "opponent": "Tottenham Hotspur FC",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "AFC Bournemouth",
         "venue": "H",
-        "score": "110-114",
+        "score": "1-2",
         "result": "L"
       }
     ],
     "away_recent": [
       {
-        "date": "2026-12-16",
-        "opponent": "Brooklyn Nets",
+        "date": "2026-12-19",
+        "opponent": "Liverpool FC",
         "venue": "A",
-        "score": "124-118",
-        "result": "W"
+        "score": "1-2",
+        "result": "L"
       },
       {
         "date": "2026-12-14",
-        "opponent": "Milwaukee Bucks",
-        "venue": "H",
-        "score": "119-104",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-10",
-        "opponent": "Portland Trail Blazers",
-        "venue": "H",
-        "score": "129-95",
-        "result": "W"
-      },
-      {
-        "date": "2026-12-04",
-        "opponent": "San Antonio Spurs",
-        "venue": "H",
-        "score": "122-129",
+        "opponent": "Hull City AFC",
+        "venue": "A",
+        "score": "0-2",
         "result": "L"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Arsenal FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent": "Fulham FC",
+        "venue": "H",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "Sunderland AFC",
+        "venue": "A",
+        "score": "2-0",
+        "result": "W"
+      }
+    ],
+    "h2h": null
+  },
+  "560740": {
+    "home_recent": [
+      {
+        "date": "2026-12-20",
+        "opponent": "Sunderland AFC",
+        "venue": "A",
+        "score": "2-2",
+        "result": "D"
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Manchester United FC",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Aston Villa FC",
+        "venue": "A",
+        "score": "3-3",
+        "result": "D"
       },
       {
         "date": "2026-12-02",
-        "opponent": "Orlando Magic",
+        "opponent": "Chelsea FC",
+        "venue": "A",
+        "score": "1-2",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "Hull City AFC",
         "venue": "H",
-        "score": "96-104",
+        "score": "2-3",
         "result": "L"
       }
     ],
-    "h2h": {
-      "number_of_matches": 1,
-      "matches": [
-        {
-          "date": "2026-11-18",
-          "home": "Dallas Mavericks",
-          "away": "Golden State Warriors",
-          "score": "116-94",
-          "competition": "NBA"
-        }
-      ]
-    }
+    "away_recent": [
+      {
+        "date": "2026-12-21",
+        "opponent": "Aston Villa FC",
+        "venue": "H",
+        "score": "0-2",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Manchester City FC",
+        "venue": "A",
+        "score": "3-3",
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Liverpool FC",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Crystal Palace FC",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-27",
+        "opponent": "Nottingham Forest FC",
+        "venue": "A",
+        "score": "2-3",
+        "result": "L"
+      }
+    ],
+    "h2h": null
+  },
+  "560741": {
+    "home_recent": [
+      {
+        "date": "2026-12-20",
+        "opponent": "Brighton & Hove Albion FC",
+        "venue": "A",
+        "score": "0-4",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Newcastle United FC",
+        "venue": "H",
+        "score": "0-3",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Leeds United FC",
+        "venue": "A",
+        "score": "1-2",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-01",
+        "opponent": "Coventry City FC",
+        "venue": "A",
+        "score": "0-2",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Aston Villa FC",
+        "venue": "H",
+        "score": "2-2",
+        "result": "D"
+      }
+    ],
+    "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "AFC Bournemouth",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Aston Villa FC",
+        "venue": "H",
+        "score": "0-6",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Manchester United FC",
+        "venue": "A",
+        "score": "1-3",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-01",
+        "opponent": "Ipswich Town FC",
+        "venue": "H",
+        "score": "2-0",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Leeds United FC",
+        "venue": "A",
+        "score": "0-3",
+        "result": "L"
+      }
+    ],
+    "h2h": null
+  },
+  "558467": {
+    "home_recent": [
+      {
+        "date": "2026-12-18",
+        "opponent": "Frosinone Calcio",
+        "venue": "A",
+        "score": "6-2",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "AS Roma",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Atalanta BC",
+        "venue": "H",
+        "score": "2-2",
+        "result": "D"
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Torino FC",
+        "venue": "A",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-21",
+        "opponent": "US Lecce",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      }
+    ],
+    "away_recent": [
+      {
+        "date": "2026-12-18",
+        "opponent": "US Lecce",
+        "venue": "A",
+        "score": "5-1",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Torino FC",
+        "venue": "H",
+        "score": "3-3",
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Frosinone Calcio",
+        "venue": "A",
+        "score": "4-4",
+        "result": "D"
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Genoa CFC",
+        "venue": "H",
+        "score": "4-0",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-22",
+        "opponent": "Atalanta BC",
+        "venue": "A",
+        "score": "4-4",
+        "result": "D"
+      }
+    ],
+    "h2h": null
+  },
+  "560733": {
+    "home_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Fulham FC",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Liverpool FC",
+        "venue": "A",
+        "score": "0-0",
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Ipswich Town FC",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Manchester City FC",
+        "venue": "A",
+        "score": "0-2",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Coventry City FC",
+        "venue": "H",
+        "score": "3-0",
+        "result": "W"
+      }
+    ],
+    "away_recent": [
+      {
+        "date": "2026-12-19",
+        "opponent": "Hull City AFC",
+        "venue": "H",
+        "score": "2-1",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Chelsea FC",
+        "venue": "H",
+        "score": "3-3",
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Brentford FC",
+        "venue": "A",
+        "score": "1-1",
+        "result": "D"
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Leeds United FC",
+        "venue": "H",
+        "score": "2-0",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "Arsenal FC",
+        "venue": "A",
+        "score": "2-2",
+        "result": "D"
+      }
+    ],
+    "h2h": null
   },
   "bb-21718335": {
     "home_recent": [
@@ -19330,6 +19638,402 @@
         "venue": "H",
         "score": "97-89",
         "result": "W"
+      }
+    ],
+    "h2h": null
+  },
+  "bb-21718450": {
+    "home_recent": [
+      {
+        "date": "2026-12-14",
+        "opponent": "Detroit Pistons",
+        "venue": "A",
+        "score": "108-106",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-13",
+        "opponent": "Boston Celtics",
+        "venue": "H",
+        "score": "105-115",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-10",
+        "opponent": "New Orleans Pelicans",
+        "venue": "H",
+        "score": "121-116",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-07",
+        "opponent": "Chicago Bulls",
+        "venue": "A",
+        "score": "118-91",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Oklahoma City Thunder",
+        "venue": "A",
+        "score": "119-111",
+        "result": "W"
+      }
+    ],
+    "away_recent": [
+      {
+        "date": "2026-12-10",
+        "opponent": "Los Angeles Lakers",
+        "venue": "A",
+        "score": "120-119",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Milwaukee Bucks",
+        "venue": "H",
+        "score": "136-109",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent": "Portland Trail Blazers",
+        "venue": "A",
+        "score": "109-118",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-01",
+        "opponent": "Golden State Warriors",
+        "venue": "A",
+        "score": "114-110",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "Phoenix Suns",
+        "venue": "H",
+        "score": "112-105",
+        "result": "W"
+      }
+    ],
+    "h2h": null
+  },
+  "bb-21718451": {
+    "home_recent": [
+      {
+        "date": "2026-12-10",
+        "opponent": "Detroit Pistons",
+        "venue": "H",
+        "score": "93-110",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-04",
+        "opponent": "Atlanta Hawks",
+        "venue": "A",
+        "score": "98-107",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Denver Nuggets",
+        "venue": "H",
+        "score": "119-103",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-01",
+        "opponent": "Memphis Grizzlies",
+        "venue": "H",
+        "score": "103-97",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Houston Rockets",
+        "venue": "A",
+        "score": "93-131",
+        "result": "L"
+      }
+    ],
+    "away_recent": [
+      {
+        "date": "2026-12-13",
+        "opponent": "Toronto Raptors",
+        "venue": "H",
+        "score": "116-110",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-10",
+        "opponent": "Phoenix Suns",
+        "venue": "A",
+        "score": "123-104",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Los Angeles Lakers",
+        "venue": "H",
+        "score": "113-117",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Brooklyn Nets",
+        "venue": "H",
+        "score": "111-119",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-30",
+        "opponent": "Brooklyn Nets",
+        "venue": "A",
+        "score": "109-101",
+        "result": "W"
+      }
+    ],
+    "h2h": null
+  },
+  "bb-21718452": {
+    "home_recent": [
+      {
+        "date": "2026-12-10",
+        "opponent": "Brooklyn Nets",
+        "venue": "A",
+        "score": "116-121",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-07",
+        "opponent": "Golden State Warriors",
+        "venue": "H",
+        "score": "119-120",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Los Angeles Lakers",
+        "venue": "H",
+        "score": "123-129",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-30",
+        "opponent": "Sacramento Kings",
+        "venue": "A",
+        "score": "113-105",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "Portland Trail Blazers",
+        "venue": "A",
+        "score": "109-112",
+        "result": "L"
+      }
+    ],
+    "away_recent": [
+      {
+        "date": "2026-12-12",
+        "opponent": "Atlanta Hawks",
+        "venue": "H",
+        "score": "114-121",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-10",
+        "opponent": "Dallas Mavericks",
+        "venue": "A",
+        "score": "95-129",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent": "Memphis Grizzlies",
+        "venue": "H",
+        "score": "88-102",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent": "Utah Jazz",
+        "venue": "H",
+        "score": "118-109",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-01",
+        "opponent": "Minnesota Timberwolves",
+        "venue": "H",
+        "score": "104-113",
+        "result": "L"
+      }
+    ],
+    "h2h": {
+      "number_of_matches": 1,
+      "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Portland Trail Blazers",
+          "away": "New Orleans Pelicans",
+          "score": "112-109",
+          "competition": "NBA"
+        }
+      ]
+    }
+  },
+  "bb-21718453": {
+    "home_recent": [
+      {
+        "date": "2026-12-08",
+        "opponent": "Memphis Grizzlies",
+        "venue": "A",
+        "score": "109-91",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-04",
+        "opponent": "Dallas Mavericks",
+        "venue": "A",
+        "score": "129-122",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Toronto Raptors",
+        "venue": "H",
+        "score": "120-109",
+        "result": "W"
+      },
+      {
+        "date": "2026-11-30",
+        "opponent": "Milwaukee Bucks",
+        "venue": "A",
+        "score": "125-132",
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent": "Boston Celtics",
+        "venue": "H",
+        "score": "126-105",
+        "result": "W"
+      }
+    ],
+    "away_recent": [
+      {
+        "date": "2026-12-13",
+        "opponent": "Detroit Pistons",
+        "venue": "H",
+        "score": "122-108",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-10",
+        "opponent": "Washington Wizards",
+        "venue": "A",
+        "score": "105-106",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-07",
+        "opponent": "Miami Heat",
+        "venue": "H",
+        "score": "138-110",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Atlanta Hawks",
+        "venue": "A",
+        "score": "127-119",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-01",
+        "opponent": "Cleveland Cavaliers",
+        "venue": "A",
+        "score": "124-107",
+        "result": "W"
+      }
+    ],
+    "h2h": null
+  },
+  "bb-21718454": {
+    "home_recent": [
+      {
+        "date": "2026-12-14",
+        "opponent": "Memphis Grizzlies",
+        "venue": "A",
+        "score": "129-135",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-12",
+        "opponent": "Cleveland Cavaliers",
+        "venue": "A",
+        "score": "116-106",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-10",
+        "opponent": "Denver Nuggets",
+        "venue": "H",
+        "score": "142-117",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-07",
+        "opponent": "New Orleans Pelicans",
+        "venue": "A",
+        "score": "120-119",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-01",
+        "opponent": "Utah Jazz",
+        "venue": "H",
+        "score": "110-114",
+        "result": "L"
+      }
+    ],
+    "away_recent": [
+      {
+        "date": "2026-12-12",
+        "opponent": "Miami Heat",
+        "venue": "A",
+        "score": "98-104",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-10",
+        "opponent": "Charlotte Hornets",
+        "venue": "A",
+        "score": "114-103",
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent": "Washington Wizards",
+        "venue": "H",
+        "score": "112-115",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-02",
+        "opponent": "Milwaukee Bucks",
+        "venue": "A",
+        "score": "103-114",
+        "result": "L"
+      },
+      {
+        "date": "2026-12-01",
+        "opponent": "Chicago Bulls",
+        "venue": "A",
+        "score": "117-123",
+        "result": "L"
       }
     ],
     "h2h": null
