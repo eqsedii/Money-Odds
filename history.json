@@ -12,6 +12,56 @@
       "final_score": "94-84"
     },
     {
+      "date": "2026-12-08",
+      "id": "bb-21718332",
+      "sport": "Basketball",
+      "match": "Washington Wizards vs Toronto Raptors",
+      "league": "NBA",
+      "pick": "Over 226.5 Points",
+      "result": "loss",
+      "final_score": "109-102"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "bb-21718333",
+      "sport": "Basketball",
+      "match": "Oklahoma City Thunder vs Detroit Pistons",
+      "league": "NBA",
+      "pick": "Over 221.6 Points",
+      "result": "win",
+      "final_score": "117-127"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "bb-21718334",
+      "sport": "Basketball",
+      "match": "Golden State Warriors vs Dallas Mavericks",
+      "league": "NBA",
+      "pick": "Golden State Warriors Win",
+      "result": "loss",
+      "final_score": "118-128"
+    },
+    {
+      "date": "2026-12-08",
+      "id": 567384,
+      "sport": "Football",
+      "match": "Sporting Clube de Braga vs Acad\u00e9mico de Viseu FC",
+      "league": "Primeira Liga",
+      "pick": "Sporting Clube de Braga Win",
+      "result": "win",
+      "final_score": "3-2"
+    },
+    {
+      "date": "2026-12-08",
+      "id": 567385,
+      "sport": "Football",
+      "match": "Sporting Clube de Portugal vs GD Estoril Praia",
+      "league": "Primeira Liga",
+      "pick": "Sporting Clube de Portugal Win",
+      "result": "win",
+      "final_score": "3-1"
+    },
+    {
       "date": "2026-12-07",
       "id": 567383,
       "sport": "Football",
@@ -4950,56 +5000,6 @@
       "pick": "FC Internazionale Milano Win",
       "result": "win",
       "final_score": "4-0"
-    },
-    {
-      "date": "2026-11-14",
-      "id": 559617,
-      "sport": "Football",
-      "match": "Le Mans FC vs Lille OSC",
-      "league": "Ligue 1",
-      "pick": "Lille OSC Win",
-      "result": "loss",
-      "final_score": "2-1"
-    },
-    {
-      "date": "2026-11-14",
-      "id": 559620,
-      "sport": "Football",
-      "match": "OGC Nice vs ES Troyes AC",
-      "league": "Ligue 1",
-      "pick": "BTTS - No",
-      "result": "loss",
-      "final_score": "4-1"
-    },
-    {
-      "date": "2026-11-14",
-      "id": 559613,
-      "sport": "Football",
-      "match": "Le Havre AC vs RC Strasbourg Alsace",
-      "league": "Ligue 1",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "1-3"
-    },
-    {
-      "date": "2026-11-14",
-      "id": 559614,
-      "sport": "Football",
-      "match": "Paris Saint-Germain FC vs FC Lorient",
-      "league": "Ligue 1",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "2-0"
-    },
-    {
-      "date": "2026-11-14",
-      "id": 564762,
-      "sport": "Football",
-      "match": "Real Madrid CF vs Deportivo Alav\u00e9s",
-      "league": "Primera Division",
-      "pick": "Real Madrid CF Win",
-      "result": "loss",
-      "final_score": "1-2"
     }
   ]
 }
