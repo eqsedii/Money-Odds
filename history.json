@@ -1,6 +1,36 @@
 {
-  "total_analyzed_since_start": 1854,
+  "total_analyzed_since_start": 1876,
   "history": [
+    {
+      "date": "2026-12-11",
+      "id": "bb-21717864",
+      "sport": "Basketball",
+      "match": "New York Knicks vs San Antonio Spurs",
+      "league": "NBA",
+      "pick": "Over 221.3 Points",
+      "result": "loss",
+      "final_score": "91-93"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "bb-21717865",
+      "sport": "Basketball",
+      "match": "Boston Celtics vs Miami Heat",
+      "league": "NBA",
+      "pick": "Boston Celtics Win",
+      "result": "win",
+      "final_score": "131-85"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "bb-21717866",
+      "sport": "Basketball",
+      "match": "Los Angeles Lakers vs Philadelphia 76ers",
+      "league": "NBA",
+      "pick": "Los Angeles Lakers Win",
+      "result": "loss",
+      "final_score": "104-126"
+    },
     {
       "date": "2026-12-09",
       "id": "bb-25248214",
@@ -4970,36 +5000,6 @@
       "pick": "Under 2.5 Goals",
       "result": "win",
       "final_score": "0-2"
-    },
-    {
-      "date": "2026-11-14",
-      "id": 567362,
-      "sport": "Football",
-      "match": "FC Arouca vs Rio Ave FC",
-      "league": "Primeira Liga",
-      "pick": "FC Arouca Win",
-      "result": "loss",
-      "final_score": "0-0"
-    },
-    {
-      "date": "2026-11-14",
-      "id": 559612,
-      "sport": "Football",
-      "match": "Angers SCO vs Racing Club de Lens",
-      "league": "Ligue 1",
-      "pick": "Racing Club de Lens Win",
-      "result": "win",
-      "final_score": "2-5"
-    },
-    {
-      "date": "2026-11-14",
-      "id": 558514,
-      "sport": "Football",
-      "match": "Torino FC vs SS Lazio",
-      "league": "Serie A",
-      "pick": "SS Lazio Win",
-      "result": "win",
-      "final_score": "1-2"
     }
   ]
 }
