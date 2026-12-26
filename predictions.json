@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:29:57.317555Z",
+  "generated_at": "2026-12-26T17:22:19.046953Z",
   "predictions": [
     {
       "id": 564798,
@@ -242,21 +242,6 @@
       "locked": true
     },
     {
-      "id": 562048,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Millwall FC vs Portsmouth FC",
-      "home_team": "Millwall FC",
-      "away_team": "Portsmouth FC",
-      "home_team_id": 384,
-      "away_team_id": 325,
-      "league": "Championship",
-      "comp_code": "ELC",
-      "kickoff": "2026-12-29T19:45:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 560721,
       "sport": "Football",
       "icon": "\u26bd",
@@ -268,6 +253,21 @@
       "league": "Premier League",
       "comp_code": "PL",
       "kickoff": "2026-12-30T19:30:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 565902,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "VfB Stuttgart vs FC Augsburg",
+      "home_team": "VfB Stuttgart",
+      "away_team": "FC Augsburg",
+      "home_team_id": 10,
+      "away_team_id": 16,
+      "league": "Bundesliga",
+      "comp_code": "BL1",
+      "kickoff": "2027-01-09T14:30:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -287,17 +287,17 @@
       "locked": true
     },
     {
-      "id": 565902,
+      "id": 560706,
       "sport": "Football",
       "icon": "\u26bd",
-      "match": "VfB Stuttgart vs FC Augsburg",
-      "home_team": "VfB Stuttgart",
-      "away_team": "FC Augsburg",
-      "home_team_id": 10,
-      "away_team_id": 16,
-      "league": "Bundesliga",
-      "comp_code": "BL1",
-      "kickoff": "2027-01-09T14:30:00Z",
+      "match": "Coventry City FC vs Chelsea FC",
+      "home_team": "Coventry City FC",
+      "away_team": "Chelsea FC",
+      "home_team_id": 1076,
+      "away_team_id": 61,
+      "league": "Premier League",
+      "comp_code": "PL",
+      "kickoff": "2026-12-27T14:00:00Z",
       "has_pick": true,
       "locked": true
     }
