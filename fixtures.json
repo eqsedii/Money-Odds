@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:35:48.588989Z",
+  "generated_at": "2026-12-27T19:33:05.647672Z",
   "fixtures": [
     {
       "id": "bb-21718364",
@@ -181,21 +181,6 @@
       "league": "Premier League",
       "comp_code": "PL",
       "kickoff": "2026-12-27T14:00:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 567395,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "CD Santa Clara vs CF Estrela da Amadora",
-      "home_team": "CD Santa Clara",
-      "away_team": "CF Estrela da Amadora",
-      "home_team_id": 5530,
-      "away_team_id": 9136,
-      "league": "Primeira Liga",
-      "comp_code": "PPL",
-      "kickoff": "2026-12-27T15:30:00Z",
       "has_pick": true,
       "locked": true
     },

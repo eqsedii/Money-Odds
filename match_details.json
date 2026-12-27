@@ -79,117 +79,13 @@
       "home_wins": 0,
       "draws": 1,
       "away_wins": 0,
-      "matches": []
-    }
-  },
-  "567395": {
-    "home_recent": [
-      {
-        "date": "2026-12-20",
-        "opponent": "Vit\u00f3ria SC",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-12",
-        "opponent": "GD Estoril Praia",
-        "venue": "A",
-        "score": "0-2",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-05",
-        "opponent": "FC Porto",
-        "venue": "H",
-        "score": "2-2",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Moreirense FC",
-        "venue": "A",
-        "score": "2-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-08",
-        "opponent": "Gil Vicente FC",
-        "venue": "H",
-        "score": "1-2",
-        "result": "L"
-      }
-    ],
-    "away_recent": [
-      {
-        "date": "2026-12-20",
-        "opponent": "CS Mar\u00edtimo",
-        "venue": "H",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-12-13",
-        "opponent": "FC Porto",
-        "venue": "A",
-        "score": "2-3",
-        "result": "L"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent": "Gil Vicente FC",
-        "venue": "H",
-        "score": "1-0",
-        "result": "W"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent": "Vit\u00f3ria SC",
-        "venue": "A",
-        "score": "1-1",
-        "result": "D"
-      },
-      {
-        "date": "2026-11-08",
-        "opponent": "Sport Lisboa e Benfica",
-        "venue": "H",
-        "score": "2-3",
-        "result": "L"
-      }
-    ],
-    "h2h": {
-      "number_of_matches": 5,
-      "home_wins": 0,
-      "draws": 3,
-      "away_wins": 0,
       "matches": [
         {
-          "date": "2026-02-07",
-          "home": "CF Estrela da Amadora",
-          "away": "CD Santa Clara",
-          "score": "1-0",
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2025-08-31",
-          "home": "CD Santa Clara",
-          "away": "CF Estrela da Amadora",
-          "score": "0-0",
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2025-02-23",
-          "home": "CF Estrela da Amadora",
-          "away": "CD Santa Clara",
-          "score": "0-0",
-          "competition": "Primeira Liga"
-        },
-        {
-          "date": "2024-09-21",
-          "home": "CD Santa Clara",
-          "away": "CF Estrela da Amadora",
-          "score": "1-0",
-          "competition": "Primeira Liga"
+          "date": "2026-12-27",
+          "home": "Coventry City FC",
+          "away": "Chelsea FC",
+          "score": "1-3",
+          "competition": "Premier League"
         }
       ]
     }
@@ -275,6 +171,13 @@
       "draws": 1,
       "away_wins": 0,
       "matches": [
+        {
+          "date": "2026-12-27",
+          "home": "Manchester United FC",
+          "away": "Nottingham Forest FC",
+          "score": "2-0",
+          "competition": "Premier League"
+        },
         {
           "date": "2026-05-17",
           "home": "Manchester United FC",
@@ -4469,7 +4372,42 @@
         "result": "W"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 2,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-12-12",
+          "home": "Charlton Athletic FC",
+          "away": "Swansea City AFC",
+          "score": "1-1",
+          "competition": "Championship"
+        },
+        {
+          "date": "2026-05-02",
+          "home": "Swansea City AFC",
+          "away": "Charlton Athletic FC",
+          "score": "3-1",
+          "competition": "Championship"
+        },
+        {
+          "date": "2025-11-01",
+          "home": "Charlton Athletic FC",
+          "away": "Swansea City AFC",
+          "score": "1-1",
+          "competition": "Championship"
+        },
+        {
+          "date": "2020-01-02",
+          "home": "Swansea City AFC",
+          "away": "Charlton Athletic FC",
+          "score": "1-0",
+          "competition": "Championship"
+        }
+      ]
+    }
   },
   "562058": {
     "home_recent": [
@@ -6436,6 +6374,13 @@
     ],
     "away_recent": [
       {
+        "date": "2026-12-27",
+        "opponent": "CF Estrela da Amadora",
+        "venue": "H",
+        "score": "4-0",
+        "result": "W"
+      },
+      {
         "date": "2026-12-20",
         "opponent": "Vit\u00f3ria SC",
         "venue": "H",
@@ -6462,13 +6407,6 @@
         "venue": "A",
         "score": "2-0",
         "result": "W"
-      },
-      {
-        "date": "2026-11-08",
-        "opponent": "Gil Vicente FC",
-        "venue": "H",
-        "score": "1-2",
-        "result": "L"
       }
     ],
     "h2h": null
