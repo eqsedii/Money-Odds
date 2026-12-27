@@ -1,5 +1,5 @@
 {
-  "total_analyzed_since_start": 1876,
+  "total_analyzed_since_start": 1906,
   "history": [
     {
       "date": "2026-12-12",
@@ -190,6 +190,76 @@
       "pick": "Under 2.5 Goals",
       "result": "win",
       "final_score": "1-1"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "bb-21718356",
+      "sport": "Basketball",
+      "match": "Atlanta Hawks vs Charlotte Hornets",
+      "league": "NBA",
+      "pick": "Atlanta Hawks Win",
+      "result": "loss",
+      "final_score": "107-111"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "bb-21718357",
+      "sport": "Basketball",
+      "match": "Utah Jazz vs Indiana Pacers",
+      "league": "NBA",
+      "pick": "Over 227.3 Points",
+      "result": "win",
+      "final_score": "114-118"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "bb-21718358",
+      "sport": "Basketball",
+      "match": "Brooklyn Nets vs New Orleans Pelicans",
+      "league": "NBA",
+      "pick": "Brooklyn Nets Win",
+      "result": "win",
+      "final_score": "113-110"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "bb-21718359",
+      "sport": "Basketball",
+      "match": "Orlando Magic vs Toronto Raptors",
+      "league": "NBA",
+      "pick": "Over 222.5 Points",
+      "result": "loss",
+      "final_score": "94-84"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "bb-21718361",
+      "sport": "Basketball",
+      "match": "Chicago Bulls vs Detroit Pistons",
+      "league": "NBA",
+      "pick": "Detroit Pistons Win",
+      "result": "win",
+      "final_score": "106-115"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "bb-21718362",
+      "sport": "Basketball",
+      "match": "Dallas Mavericks vs Phoenix Suns",
+      "league": "NBA",
+      "pick": "Dallas Mavericks Win",
+      "result": "win",
+      "final_score": "117-109"
+    },
+    {
+      "date": "2026-12-12",
+      "id": 560707,
+      "sport": "Football",
+      "match": "Newcastle United FC vs Manchester City FC",
+      "league": "Premier League",
+      "pick": "BTTS - Yes",
+      "result": "win",
+      "final_score": "1-2"
     },
     {
       "date": "2026-12-11",
@@ -4930,76 +5000,6 @@
       "pick": "Borussia Dortmund Win",
       "result": "loss",
       "final_score": "1-2"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 558822,
-      "sport": "Football",
-      "match": "NEC vs FC Twente '65",
-      "league": "Eredivisie",
-      "pick": "FC Twente '65 Win",
-      "result": "win",
-      "final_score": "0-1"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 555104,
-      "sport": "Football",
-      "match": "Coritiba FBC vs CR Flamengo",
-      "league": "Campeonato Brasileiro S\u00e9rie A",
-      "pick": "CR Flamengo Win",
-      "result": "loss",
-      "final_score": "2-2"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 555109,
-      "sport": "Football",
-      "match": "EC Vit\u00f3ria vs Santos FC",
-      "league": "Campeonato Brasileiro S\u00e9rie A",
-      "pick": "Under 2.5 Goals",
-      "result": "loss",
-      "final_score": "2-3"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 558511,
-      "sport": "Football",
-      "match": "Como 1907 vs Juventus FC",
-      "league": "Serie A",
-      "pick": "BTTS - No",
-      "result": "win",
-      "final_score": "3-0"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 559615,
-      "sport": "Football",
-      "match": "Olympique Lyonnais vs AS Monaco FC",
-      "league": "Ligue 1",
-      "pick": "BTTS - No",
-      "result": "loss",
-      "final_score": "1-3"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 564764,
-      "sport": "Football",
-      "match": "Real Sociedad de F\u00fatbol vs Sevilla FC",
-      "league": "Primera Division",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "2-4"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 567358,
-      "sport": "Football",
-      "match": "FC Porto vs Sporting Clube de Portugal",
-      "league": "Primeira Liga",
-      "pick": "FC Porto Win",
-      "result": "win",
-      "final_score": "2-0"
     }
   ]
 }
