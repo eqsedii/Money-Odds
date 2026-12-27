@@ -262,6 +262,16 @@
       "final_score": "1-2"
     },
     {
+      "date": "2026-12-12",
+      "id": "bb-21718363",
+      "sport": "Basketball",
+      "match": "LA Clippers vs Memphis Grizzlies",
+      "league": "NBA",
+      "pick": "Memphis Grizzlies Win",
+      "result": "win",
+      "final_score": "100-122"
+    },
+    {
       "date": "2026-12-11",
       "id": "bb-21717864",
       "sport": "Basketball",
@@ -4990,16 +5000,6 @@
       "pick": "BTTS - No",
       "result": "loss",
       "final_score": "4-1"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 565872,
-      "sport": "Football",
-      "match": "Borussia Dortmund vs Bayer 04 Leverkusen",
-      "league": "Bundesliga",
-      "pick": "Borussia Dortmund Win",
-      "result": "loss",
-      "final_score": "1-2"
     }
   ]
 }
