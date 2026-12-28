@@ -1,5 +1,5 @@
 {
-  "total_analyzed_since_start": 1906,
+  "total_analyzed_since_start": 1917,
   "history": [
     {
       "date": "2026-12-13",
@@ -30,6 +30,26 @@
       "pick": "Over 2.5 Goals",
       "result": "loss",
       "final_score": "2-0"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "bb-21718364",
+      "sport": "Basketball",
+      "match": "Houston Rockets vs Oklahoma City Thunder",
+      "league": "NBA",
+      "pick": "Houston Rockets Win",
+      "result": "loss",
+      "final_score": "102-119"
+    },
+    {
+      "date": "2026-12-13",
+      "id": 560704,
+      "sport": "Football",
+      "match": "Crystal Palace FC vs Arsenal FC",
+      "league": "Premier League",
+      "pick": "Over 2.5 Goals",
+      "result": "loss",
+      "final_score": "1-1"
     },
     {
       "date": "2026-12-12",
@@ -4980,26 +5000,6 @@
       "pick": "New York Knicks Win",
       "result": "loss",
       "final_score": "108-132"
-    },
-    {
-      "date": "2026-11-15",
-      "id": "bb-21718215",
-      "sport": "Basketball",
-      "match": "Toronto Raptors vs Denver Nuggets",
-      "league": "NBA",
-      "pick": "Toronto Raptors Win",
-      "result": "win",
-      "final_score": "118-105"
-    },
-    {
-      "date": "2026-11-15",
-      "id": "bb-21718216",
-      "sport": "Basketball",
-      "match": "Portland Trail Blazers vs New Orleans Pelicans",
-      "league": "NBA",
-      "pick": "Portland Trail Blazers Win",
-      "result": "win",
-      "final_score": "112-109"
     }
   ]
 }
