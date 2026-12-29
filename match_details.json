@@ -2517,7 +2517,49 @@
         "result": "W"
       }
     ],
-    "h2h": null
+    "h2h": {
+      "number_of_matches": 5,
+      "home_wins": 0,
+      "draws": 2,
+      "away_wins": 0,
+      "matches": [
+        {
+          "date": "2026-05-15",
+          "home": "Aston Villa FC",
+          "away": "Liverpool FC",
+          "score": "4-2",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2025-11-01",
+          "home": "Liverpool FC",
+          "away": "Aston Villa FC",
+          "score": "2-0",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2025-02-19",
+          "home": "Aston Villa FC",
+          "away": "Liverpool FC",
+          "score": "2-2",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2024-11-09",
+          "home": "Liverpool FC",
+          "away": "Aston Villa FC",
+          "score": "2-0",
+          "competition": "Premier League"
+        },
+        {
+          "date": "2024-05-13",
+          "home": "Aston Villa FC",
+          "away": "Liverpool FC",
+          "score": "3-3",
+          "competition": "Premier League"
+        }
+      ]
+    }
   },
   "560718": {
     "home_recent": [
