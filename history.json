@@ -2,6 +2,136 @@
   "total_analyzed_since_start": 1929,
   "history": [
     {
+      "date": "2026-12-15",
+      "id": 562044,
+      "sport": "Football",
+      "match": "Wrexham AFC vs Blackburn Rovers FC",
+      "league": "Championship",
+      "pick": "Under 2.5 Goals",
+      "result": "win",
+      "final_score": "0-1"
+    },
+    {
+      "date": "2026-12-15",
+      "id": 567393,
+      "sport": "Football",
+      "match": "Casa Pia AC vs FC Famalic\u00e3o",
+      "league": "Primeira Liga",
+      "pick": "FC Famalic\u00e3o Win",
+      "result": "loss",
+      "final_score": "2-2"
+    },
+    {
+      "date": "2026-12-15",
+      "id": 560716,
+      "sport": "Football",
+      "match": "Hull City AFC vs Leeds United FC",
+      "league": "Premier League",
+      "pick": "Under 2.5 Goals",
+      "result": "loss",
+      "final_score": "0-5"
+    },
+    {
+      "date": "2026-12-15",
+      "id": 560719,
+      "sport": "Football",
+      "match": "Tottenham Hotspur FC vs Brighton & Hove Albion FC",
+      "league": "Premier League",
+      "pick": "Under 2.5 Goals",
+      "result": "win",
+      "final_score": "1-1"
+    },
+    {
+      "date": "2026-12-15",
+      "id": 562037,
+      "sport": "Football",
+      "match": "West Bromwich Albion FC vs Preston North End FC",
+      "league": "Championship",
+      "pick": "BTTS - No",
+      "result": "win",
+      "final_score": "0-6"
+    },
+    {
+      "date": "2026-12-15",
+      "id": 562038,
+      "sport": "Football",
+      "match": "Derby County FC vs Sheffield United FC",
+      "league": "Championship",
+      "pick": "Under 2.5 Goals",
+      "result": "loss",
+      "final_score": "2-2"
+    },
+    {
+      "date": "2026-12-15",
+      "id": 562039,
+      "sport": "Football",
+      "match": "Swansea City AFC vs Queens Park Rangers FC",
+      "league": "Championship",
+      "pick": "Under 2.5 Goals",
+      "result": "loss",
+      "final_score": "2-2"
+    },
+    {
+      "date": "2026-12-15",
+      "id": 562040,
+      "sport": "Football",
+      "match": "Watford FC vs Wolverhampton Wanderers FC",
+      "league": "Championship",
+      "pick": "BTTS - No",
+      "result": "win",
+      "final_score": "0-0"
+    },
+    {
+      "date": "2026-12-15",
+      "id": 562042,
+      "sport": "Football",
+      "match": "Norwich City FC vs Charlton Athletic FC",
+      "league": "Championship",
+      "pick": "Norwich City FC Win",
+      "result": "win",
+      "final_score": "1-0"
+    },
+    {
+      "date": "2026-12-15",
+      "id": 562043,
+      "sport": "Football",
+      "match": "Burnley FC vs Lincoln City FC",
+      "league": "Championship",
+      "pick": "Under 2.5 Goals",
+      "result": "win",
+      "final_score": "1-0"
+    },
+    {
+      "date": "2026-12-15",
+      "id": 562046,
+      "sport": "Football",
+      "match": "Middlesbrough FC vs Bolton Wanderers FC",
+      "league": "Championship",
+      "pick": "Over 2.5 Goals",
+      "result": "win",
+      "final_score": "3-2"
+    },
+    {
+      "date": "2026-12-15",
+      "id": 562047,
+      "sport": "Football",
+      "match": "Bristol City FC vs Stoke City FC",
+      "league": "Championship",
+      "pick": "BTTS - No",
+      "result": "win",
+      "final_score": "0-3"
+    },
+    {
+      "date": "2026-12-15",
+      "id": 562048,
+      "sport": "Football",
+      "match": "Millwall FC vs Portsmouth FC",
+      "league": "Championship",
+      "pick": "Under 2.5 Goals",
+      "result": "loss",
+      "final_score": "4-2"
+    },
+    {
       "date": "2026-12-14",
       "id": "bb-21718376",
       "sport": "Basketball",
@@ -4870,136 +5000,6 @@
       "pick": "Over 236.2 Points",
       "result": "loss",
       "final_score": "105-113"
-    },
-    {
-      "date": "2026-11-16",
-      "id": 558516,
-      "sport": "Football",
-      "match": "US Lecce vs Atalanta BC",
-      "league": "Serie A",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "1-2"
-    },
-    {
-      "date": "2026-11-16",
-      "id": 558510,
-      "sport": "Football",
-      "match": "Cagliari Calcio vs AC Milan",
-      "league": "Serie A",
-      "pick": "BTTS - No",
-      "result": "win",
-      "final_score": "0-1"
-    },
-    {
-      "date": "2026-11-16",
-      "id": 564763,
-      "sport": "Football",
-      "match": "RCD Espanyol de Barcelona vs Getafe CF",
-      "league": "Primera Division",
-      "pick": "BTTS - No",
-      "result": "win",
-      "final_score": "0-0"
-    },
-    {
-      "date": "2026-11-16",
-      "id": 567359,
-      "sport": "Football",
-      "match": "Casa Pia AC vs Sporting Clube de Braga",
-      "league": "Primeira Liga",
-      "pick": "BTTS - No",
-      "result": "loss",
-      "final_score": "1-1"
-    },
-    {
-      "date": "2026-11-16",
-      "id": 567360,
-      "sport": "Football",
-      "match": "Sport Lisboa e Benfica vs FC Famalic\u00e3o",
-      "league": "Primeira Liga",
-      "pick": "BTTS - Yes",
-      "result": "loss",
-      "final_score": "4-0"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 555101,
-      "sport": "Football",
-      "match": "Botafogo FR vs EC Bahia",
-      "league": "Campeonato Brasileiro S\u00e9rie A",
-      "pick": "BTTS - Yes",
-      "result": "win",
-      "final_score": "1-2"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 558827,
-      "sport": "Football",
-      "match": "ADO Den Haag vs FC Utrecht",
-      "league": "Eredivisie",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "3-4"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 558517,
-      "sport": "Football",
-      "match": "Udinese Calcio vs ACF Fiorentina",
-      "league": "Serie A",
-      "pick": "ACF Fiorentina Win",
-      "result": "loss",
-      "final_score": "1-0"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 560656,
-      "sport": "Football",
-      "match": "Everton FC vs Liverpool FC",
-      "league": "Premier League",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "1-1"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 561976,
-      "sport": "Football",
-      "match": "Swansea City AFC vs Cardiff City FC",
-      "league": "Championship",
-      "pick": "Swansea City AFC Win",
-      "result": "win",
-      "final_score": "3-0"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 564761,
-      "sport": "Football",
-      "match": "Valencia CF vs CA Osasuna",
-      "league": "Primera Division",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "1-1"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 558821,
-      "sport": "Football",
-      "match": "Fortuna Sittard vs SC Heerenveen",
-      "league": "Eredivisie",
-      "pick": "Over 2.5 Goals",
-      "result": "win",
-      "final_score": "1-2"
-    },
-    {
-      "date": "2026-11-15",
-      "id": 558824,
-      "sport": "Football",
-      "match": "Feyenoord Rotterdam vs AFC Ajax",
-      "league": "Eredivisie",
-      "pick": "Over 2.5 Goals",
-      "result": "loss",
-      "final_score": "1-1"
     }
   ]
 }
