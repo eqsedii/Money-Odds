@@ -232,6 +232,36 @@
       "final_score": "3-1"
     },
     {
+      "date": "2026-12-15",
+      "id": "bb-21718387",
+      "sport": "Basketball",
+      "match": "Portland Trail Blazers vs Brooklyn Nets",
+      "league": "NBA",
+      "pick": "Portland Trail Blazers Win",
+      "result": "win",
+      "final_score": "132-118"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "bb-21718388",
+      "sport": "Basketball",
+      "match": "Sacramento Kings vs Philadelphia 76ers",
+      "league": "NBA",
+      "pick": "Philadelphia 76ers Win",
+      "result": "win",
+      "final_score": "85-128"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "bb-21718389",
+      "sport": "Basketball",
+      "match": "Los Angeles Lakers vs Houston Rockets",
+      "league": "NBA",
+      "pick": "Over 229.6 Points",
+      "result": "win",
+      "final_score": "131-113"
+    },
+    {
       "date": "2026-12-14",
       "id": "bb-21718376",
       "sport": "Basketball",
@@ -4970,36 +5000,6 @@
       "pick": "Over 230.9 Points",
       "result": "loss",
       "final_score": "103-97"
-    },
-    {
-      "date": "2026-11-17",
-      "id": "bb-21718228",
-      "sport": "Basketball",
-      "match": "Miami Heat vs Atlanta Hawks",
-      "league": "NBA",
-      "pick": "Over 237.5 Points",
-      "result": "loss",
-      "final_score": "105-100"
-    },
-    {
-      "date": "2026-11-17",
-      "id": "bb-21718229",
-      "sport": "Basketball",
-      "match": "Chicago Bulls vs New York Knicks",
-      "league": "NBA",
-      "pick": "New York Knicks Win",
-      "result": "loss",
-      "final_score": "123-117"
-    },
-    {
-      "date": "2026-11-17",
-      "id": "bb-21718230",
-      "sport": "Basketball",
-      "match": "Houston Rockets vs Toronto Raptors",
-      "league": "NBA",
-      "pick": "Houston Rockets Win",
-      "result": "win",
-      "final_score": "119-114"
     }
   ]
 }
