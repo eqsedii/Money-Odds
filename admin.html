@@ -910,8 +910,8 @@ async function loadAgentPending(){
       <div class="leg-row">
         <div style="display:flex;justify-content:space-between;align-items:flex-start;">
           <div>
-            <div style="font-weight:600;font-size:14px;">${app.name} ${agentBadge('pending')}</div>
-            <div class="note" style="margin-top:4px;">M-Pesa: ${app.phone}<br>WhatsApp: ${app.whatsapp || '—'}<br>Home town: ${app.county || '—'}</div>
+            <div style="font-weight:600;font-size:14px;">${esc(app.name)} ${agentBadge('pending')}</div>
+            <div class="note" style="margin-top:4px;">M-Pesa: ${esc(app.phone)}<br>WhatsApp: ${esc(app.whatsapp || '—')}<br>Home town: ${esc(app.county || '—')}</div>
           </div>
         </div>
         <div class="btn-row">
@@ -1067,8 +1067,8 @@ async function loadWithdrawals(){
       <div class="leg-row">
         <div style="display:flex;justify-content:space-between;align-items:flex-start;">
           <div>
-            <div style="font-weight:600;font-size:14px;">${w.name} <span class="bm-badge-preview" style="background:var(--gold-soft);color:var(--gold);">${w.code}</span></div>
-            <div class="note" style="margin-top:4px;">Send to: <b style="color:var(--text);">${w.phone}</b></div>
+            <div style="font-weight:600;font-size:14px;">${esc(w.name)} <span class="bm-badge-preview" style="background:var(--gold-soft);color:var(--gold);">${w.code}</span></div>
+            <div class="note" style="margin-top:4px;">Send to: <b style="color:var(--text);">${esc(w.phone)}</b></div>
           </div>
           <div style="font-size:18px;font-weight:700;color:var(--gold);white-space:nowrap;">Ksh ${w.amount}</div>
         </div>

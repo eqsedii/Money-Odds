@@ -189,6 +189,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;color:var(--text-dim);fon
 <div class="footer-credit">DEVELOPED AND REGULATED BY MODE TECHS KENYA.</div>
 </footer>
 
+<script src="/payflow.js?v=1"></script>
 <script>
 // ---- CONFIGURE THIS: your deployed Worker's base URL ----
 const WORKER_BASE = "https://money-odds-api.arphaxad98.workers.dev";
@@ -265,65 +266,12 @@ setStatus(
   });
 }
 
-async function pollPayheroCompletion(externalReference, statusElId, phone, onSuccess){
-  const maxAttempts = 40; // ~2 minutes at 3s intervals
-  let attempts = 0;
-
-  const poll = async () => {
-    attempts++;
-    try {
-      const res = await fetch(`${WORKER_BASE}/payhero-check?ref=${encodeURIComponent(externalReference)}`);
-      const data = await res.json();
-
-      if(data.status === 'complete'){
-        saveAccessToken(data.token, data.expiry, phone);
-        setStatus(statusElId, 'success', '✓ Payment confirmed! Your picks are unlocked for 7 days.');
-        onSuccess();
-        return;
-      }
-      if(data.status === 'failed'){
-        setStatus(statusElId, 'error', 'Payment was not completed (cancelled or failed). Please try again.');
-        document.getElementById('modalSubmitBtn').disabled = false;
-        document.getElementById('modalSubmitBtn').textContent = 'Continue to Payment';
-        return;
-      }
-    } catch(e){ /* keep polling */ }
-
-    if(attempts >= maxAttempts){
-      setStatus(statusElId, 'error', 'Still waiting. If you paid, enter your number under "Already paid" below.');
-      return;
-    }
-    setTimeout(poll, 3000);
-  };
-  poll();
+function pollPayheroCompletion(ref, statusElId, phone, onSuccess){
+  const btn = document.getElementById('modalSubmitBtn');
+  PayFlow.watch(WORKER_BASE, ref, 59, data => { saveAccessToken(data.token, data.expiry, phone); onSuccess(); },
+    () => { btn.disabled = false; btn.textContent = 'Continue to Payment'; });
 }
-
-function startCardPayment(){
-  setStatus('cardStatus', 'error', 'Card payments aren\'t live yet — check back shortly.');
-}
-
-async function restoreAccess(){
-  const phoneInput = document.getElementById('restorePhone').value.trim();
-  if(!phoneInput){
-    setStatus('restoreStatus', 'error', 'Enter the phone number you paid with.');
-    return;
-  }
-  try {
-    const res = await fetch(`${WORKER_BASE}/restore?phone=${encodeURIComponent(phoneInput)}`);
-    const data = await res.json();
-    if(data.status === 'active'){
-      saveAccessToken(data.token, data.expiry, phoneInput);
-      setStatus('restoreStatus', 'success', '✓ Unlocked! Redirecting…');
-      setTimeout(() => { window.location.href = '/predictions'; }, 1200);
-    } else if(data.status === 'expired'){
-      setStatus('restoreStatus', 'error', 'Your subscription has expired. Please pay again.');
-    } else {
-      setStatus('restoreStatus', 'error', 'No payment found for that number.');
-    }
-  } catch(e){
-    setStatus('restoreStatus', 'error', 'Something went wrong — please try again.');
-  }
-}
+window.addEventListener('load', () => { const p = PayFlow.pending(); if(p) pollPayheroCompletion(p.ref, 'modalStatus', '', () => setTimeout(() => location.href = '/predictions', 2500)); });
 </script>
 
 <a href="/exclusive" class="fab-exclusive"><span class="fab-icon">⭐</span>VIP GOLDEN SLIP</a>

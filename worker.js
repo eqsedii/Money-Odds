@@ -67,6 +67,18 @@ function randomToken() {
   return Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
 }
 
+// Approximate rate limit (KV is eventually consistent). Fails open so a KV
+// problem never blocks real customers.
+async function tooMany(env, name, max, seconds) {
+  try {
+    const key = `limit:${name}`;
+    const n = parseInt((await env.UNLOCKS.get(key)) || "0", 10);
+    if (n >= max) return true;
+    await env.UNLOCKS.put(key, String(n + 1), { expirationTtl: seconds });
+  } catch (e) { console.log("limit error", String(e)); }
+  return false;
+}
+
 function isAdmin(request, env) {
   const key = request.headers.get("x-admin-key");
   return !!env.ADMIN_API_KEY && key === env.ADMIN_API_KEY;
@@ -161,7 +173,8 @@ async function handleUnlockedPicks(request, env) {
     const privateData = await loadPrivatePicks(env);
     return json({ ok: true, expiry: data.expiry, token: data.token, privateData });
   } catch (e) {
-    return json({ error: "could_not_load_pick_data", detail: String(e) }, 502);
+    console.log("picks error", String(e));
+    return json({ error: "could_not_load_pick_data" }, 502);
   }
 }
 
@@ -1111,11 +1124,19 @@ async function finalizeExclusiveUnlock(env, pending, { phone, transactionCode, s
   // M.O.A.P agent commission — credited here (not in the webhook) so it
   // fires the same way whether the webhook or the payhero-check poll
   // fallback is the one that finalizes this payment.
+  // Every VIP payment leaves a 90-day trail (with or without a referral code),
+  // so a "my commission is missing" claim can be checked afterwards.
+  let outcome = { credited: false, reason: "no_ref_code" };
   if (pending.ref) {
     try {
-      await creditAgentCommission(env, pending.ref, finalPhone, { key: pending.externalRef || transactionCode, transactionCode });
-    } catch (e) { console.log("agent commission error", String(e)); }
+      outcome = await creditAgentCommission(env, pending.ref, finalPhone, { key: pending.externalRef || transactionCode, transactionCode });
+    } catch (e) { outcome = { credited: false, reason: String(e) }; }
   }
+  const entry = JSON.stringify({ ref: pending.ref || null, phone: finalPhone, at: Date.now(), source: source || "payhero", transactionCode: transactionCode || null, ...outcome });
+  console.log("commission", entry);
+  try {
+    await env.UNLOCKS.put(`commission-log:${Date.now()}:${finalPhone}`, entry, { expirationTtl: 90 * 86400 });
+  } catch (e) { console.log("commission log error", String(e)); }
 
   return { token };
 }
@@ -1168,7 +1189,9 @@ async function handlePayheroInitiate(request, env) {
     desc = "MoneyOdds Exclusive slip";
   }
 
-  const externalRef = `moneyodds_${Date.now()}`;
+  if (await tooMany(env, `stk:${phone}`, 3, 120)) return json({ error: "too_many_requests" }, 429);
+
+  const externalRef = `moneyodds_${Date.now()}_${randomId(4)}`;
 
   const resp = await fetch("https://backend.payhero.co.ke/api/v2/payments", {
     method: "POST",
@@ -1189,12 +1212,13 @@ async function handlePayheroInitiate(request, env) {
 
   const data = await resp.json().catch(() => null);
   if (!resp.ok) {
-    return json({ error: "payhero_request_failed", detail: data }, 502);
+    console.log("payhero error", JSON.stringify(data));
+    return json({ error: "payhero_request_failed" }, 502);
   }
 
   await env.UNLOCKS.put(
     `payhero-pending:${externalRef}`,
-    JSON.stringify({ status: "pending", phone, name, kind, slip_id: slipId, amount, ref, externalRef }),
+    JSON.stringify({ status: "pending", phone, name, kind, slip_id: slipId, amount, ref, externalRef, payheroRef: data?.reference || null }),
     { expirationTtl: 86400 }
   );
   await env.UNLOCKS.put(`pending-phone:${kind === "exclusive" ? "exc" : "sub"}:${phone}`, externalRef, { expirationTtl: 86400 });
@@ -1266,7 +1290,7 @@ async function resolvePendingByRef(env, ref) {
   const pending = JSON.parse(raw);
   if (pending.status === "complete" || pending.status === "failed") return pending;
 
-  const statusResp = await checkPayheroTransactionStatus(env, ref).catch(() => null);
+  const statusResp = await checkPayheroTransactionStatus(env, pending.payheroRef || ref).catch(() => null);
   if (!statusResp) return pending;
 
   if (statusResp.status === "SUCCESS") {
@@ -1486,6 +1510,7 @@ async function handleAgentResetPassword(request, env) {
   const resetCode = String(body.reset_code || "").trim();
   const password = body.password || "";
   if (!code || !resetCode || password.length < 6) return json({ error: "invalid_input" }, 400);
+  if (await tooMany(env, `reset:${code}`, 5, 3600)) return json({ error: "too_many_attempts" }, 429);
   const rec = await env.UNLOCKS.get(`agent-reset:${code}`);
   if (!rec || JSON.parse(rec).resetCode !== resetCode) return json({ error: "invalid_reset_code" }, 403);
   const raw = await env.UNLOCKS.get(`agent:${code}`);
@@ -1503,6 +1528,7 @@ async function handleAgentLogin(request, env) {
   const code = (body.code || "").trim().toUpperCase();
   const password = body.password || "";
   if (!code || !password) return json({ error: "missing_credentials" }, 400);
+  if (await tooMany(env, `login:${code}`, 10, 900)) return json({ error: "too_many_attempts" }, 429);
 
   const raw = await env.UNLOCKS.get(`agent:${code}`);
   if (!raw) return json({ error: "invalid_credentials" }, 401);
@@ -1922,7 +1948,8 @@ export default {
 
       return json({ error: "not_found" }, 404);
     } catch (e) {
-      return json({ error: "internal_error", detail: String(e) }, 500);
+      console.log("error", String(e));
+      return json({ error: "internal_error" }, 500);
     }
   },
 

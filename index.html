@@ -129,6 +129,13 @@ footer{border-top:1px solid var(--line);padding:40px 0;color:var(--text-dim);fon
 .install-banner button.install-dismiss{background:none;border:none;color:var(--text-dim);font-size:20px;line-height:1;cursor:pointer;padding:4px 2px;flex-shrink:0;}
 .footer-credit{text-align:center;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:11px;letter-spacing:0.6px;color:var(--text-dim);}
 </style>
+<style>
+.loader-overlay{background:#05070b!important}
+.loader-ring{position:relative;width:240px;height:240px;display:flex;align-items:center;justify-content:center}
+.loader-ring:before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(transparent 20%,#f5a623,#ffe29a,transparent 80%);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 0);mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 0);animation:lr 1.3s linear infinite}
+.loader-ring .loader-video{width:224px;height:224px;object-fit:cover;mix-blend-mode:screen;-webkit-mask:radial-gradient(circle,#000 52%,transparent 71%);mask:radial-gradient(circle,#000 52%,transparent 71%)}
+@keyframes lr{to{transform:rotate(360deg)}}
+</style>
 </head>
 <body>
 
@@ -267,9 +274,9 @@ footer{border-top:1px solid var(--line);padding:40px 0;color:var(--text-dim);fon
 </footer>
 
 <div class="loader-overlay" id="loaderOverlay">
-<video class="loader-video" autoplay muted loop playsinline>
+<div class="loader-ring"><video class="loader-video" autoplay muted loop playsinline>
 <source src="loading-logo.mp4" type="video/mp4">
-</video>
+</video></div>
 </div>
 
 <div class="install-banner" id="installBanner">

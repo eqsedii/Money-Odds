@@ -212,6 +212,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;color:var(--text-dim);fon
 <div class="footer-credit">DEVELOPED AND REGULATED BY MODE TECHS KENYA.</div>
 </footer>
 
+<script src="/payflow.js?v=1"></script>
 <script>
 const WORKER_BASE = "https://money-odds-api.arphaxad98.workers.dev";
 
@@ -438,37 +439,13 @@ async function submitPayment(){
   }
 }
 
-async function pollExclusivePayment(ref, btn){
-  const maxAttempts = 40;
-  let attempts = 0;
-  const poll = async () => {
-    attempts++;
-    try {
-      const res = await fetch(`${WORKER_BASE}/payhero-check?ref=${encodeURIComponent(ref)}`);
-      const data = await res.json();
-      if(data.status === 'complete' && data.token){
-        saveExclusiveAccess(data.token, data.slip_id || (currentSlip && currentSlip.slip_id));
-        setStatus('modalStatus', 'success', '✓ Unlocked! Loading your picks…');
-        btn.textContent = 'Unlocked ✓';
-        if(window.Celebrate) Celebrate.show({ emoji:'🏆', title:'VIP Golden Slip unlocked!', sub:'Payment received — your exclusive picks are loading. Good luck!', button:'Show me the slip' });
-        setTimeout(() => { closePayModal(); loadSlip(); }, 1200);
-        return;
-      }
-      if(data.status === 'failed'){
-        setStatus('modalStatus', 'error', 'Payment was not completed. Please try again.');
-        btn.disabled = false;
-        btn.textContent = 'Pay Ksh 99';
-        return;
-      }
-    } catch(e){ /* keep polling */ }
-    if(attempts >= maxAttempts){
-      setStatus('modalStatus', 'error', 'Still waiting on confirmation — if you entered your PIN, try the "Already paid" box below shortly, or contact us for your unlock code.');
-      return;
-    }
-    setTimeout(poll, 3000);
-  };
-  poll();
+function pollExclusivePayment(ref, btn){
+  PayFlow.watch(WORKER_BASE, ref, 99, data => {
+    saveExclusiveAccess(data.token, data.slip_id || (currentSlip && currentSlip.slip_id));
+    closePayModal(); loadSlip();
+  }, () => { if(btn){ btn.disabled = false; btn.textContent = 'Pay Ksh 99'; } });
 }
+window.addEventListener('load', () => { const p = PayFlow.pending(); if(p) pollExclusivePayment(p.ref); });
 
 async function restoreByPhone(){
   const phone = document.getElementById('restorePhone').value.trim();
