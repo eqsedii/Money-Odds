@@ -189,7 +189,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;color:var(--text-dim);fon
 <div class="footer-credit">DEVELOPED AND REGULATED BY MODE TECHS KENYA.</div>
 </footer>
 
-<script src="/payflow.js?v=1"></script>
+<script src="/payflow.js?v=2"></script>
 <script>
 // ---- CONFIGURE THIS: your deployed Worker's base URL ----
 const WORKER_BASE = "https://money-odds-api.arphaxad98.workers.dev";
@@ -255,7 +255,6 @@ setStatus(
     }
     pollPayheroCompletion(data.externalReference, 'modalStatus', phone, () => {
       submitBtn.textContent = 'Unlocked ✓';
-      if(window.Celebrate) Celebrate.show({ emoji:'🎉', title:'Payment successful!', sub:'Welcome to Money Odds — all picks are unlocked for 7 days.', button:'See my picks' });
       setTimeout(() => { window.location.href = '/predictions'; }, 4200);
     });
   })

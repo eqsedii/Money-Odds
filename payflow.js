@@ -1,20 +1,32 @@
 /* Live payment overlay + polling. PayFlow.watch(base, ref, amount, onPaid) */
 (function(){
-var css='#pf{position:fixed;inset:0;z-index:2000;display:flex;align-items:center;justify-content:center;background:rgba(6,9,14,.86);padding:20px;font-family:Inter,sans-serif}#pf .c{width:100%;max-width:340px;background:#fff;color:#1c1650;border-radius:22px;padding:30px 22px;text-align:center;animation:pfin .45s cubic-bezier(.2,1.3,.4,1)}#pf h3{margin:18px 0 6px;font-size:20px}#pf p{margin:0;font-size:14px;color:#57527f}#pf button{margin-top:20px;border:0;border-radius:30px;padding:12px 30px;font-weight:700;color:#fff;background:#5b2df0;cursor:pointer}#pf .i{width:110px;height:110px;margin:auto;position:relative;display:flex;align-items:center;justify-content:center}#pf svg{width:100%;height:100%;fill:none;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}#pf .ph{width:52px;height:88px;border:5px solid #5b2df0;border-radius:12px;display:flex;align-items:flex-end;justify-content:center;gap:4px;padding-bottom:30px;animation:pfbuzz 1.6s infinite}#pf .ph b{width:6px;height:6px;border-radius:50%;background:#5b2df0;animation:pftype 1.2s infinite}#pf .ph b:nth-child(2){animation-delay:.2s}#pf .ph b:nth-child(3){animation-delay:.4s}#pf .o{position:absolute;inset:0;animation:pfspin 1.4s cubic-bezier(.6,.2,.4,.8) infinite}#pf .o:before{content:"";position:absolute;top:0;left:47px;width:16px;height:16px;border-radius:50%;background:#5b2df0}#pf .o:nth-child(2){animation-delay:.12s;opacity:.6}#pf .o:nth-child(3){animation-delay:.24s;opacity:.3}#pf .d{stroke-dasharray:200;stroke-dashoffset:200;animation:pfdraw .7s .2s forwards}#pf .shake{animation:pfshake .6s .3s}#pf .f{position:absolute;top:50%;left:50%;width:8px;height:12px;animation:pffly 1s ease-out forwards;opacity:0}@keyframes pfin{from{transform:translateY(60px);opacity:0}}@keyframes pfbuzz{0%,50%,100%{transform:rotate(0)}10%,30%{transform:rotate(-9deg)}20%,40%{transform:rotate(9deg)}}@keyframes pftype{40%{transform:translateY(-9px)}}@keyframes pfspin{to{transform:rotate(360deg)}}@keyframes pfdraw{to{stroke-dashoffset:0}}@keyframes pfshake{20%,60%{transform:translateX(-10px)}40%,80%{transform:translateX(10px)}}@keyframes pffly{0%{opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(400deg);opacity:0}}';
-var box,hidden=false;
-function svg(color,paths){return '<svg viewBox="0 0 110 110" stroke="'+color+'"><circle class="d" cx="55" cy="55" r="48"/>'+paths+'</svg>';}
-function show(icon,title,text,btn,fn){
-  if(!box){var s=document.createElement('style');s.textContent=css;document.head.appendChild(s);box=document.createElement('div');box.id='pf';box.setAttribute('role','alertdialog');document.body.appendChild(box);}
-  box.style.display='flex';
-  box.innerHTML='<div class="c"><div class="i">'+icon+'</div><h3>'+title+'</h3><p>'+text+'</p>'+(btn?'<button>'+btn+'</button>':'')+'</div>';
-  if(btn)box.querySelector('button').onclick=fn;
+var css='.pf-on>:not(.pf):not(.modal-close){display:none!important}.pf{text-align:center;animation:pfin .35s ease}.pf-steps{display:flex;gap:6px;margin:30px 0 20px}.pf-steps i{flex:1;height:4px;border-radius:4px;background:var(--line);overflow:hidden;position:relative}.pf-steps i.on{background:var(--gold)}.pf-steps i.now:after{content:"";position:absolute;inset:0;background:var(--gold);animation:pffill 1.6s ease-in-out infinite}.pf svg{width:100%;max-width:220px;height:120px;fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.pf h3{margin:14px 0 6px;font-size:19px;color:var(--text)}.pf p{margin:0;font-size:13.5px;color:var(--text-dim)}.pf button{margin-top:20px;width:100%;padding:13px;border-radius:10px;border:0;background:var(--gold);color:#1A1204;font-weight:700;cursor:pointer}.pf button.q{background:none;border:1px solid var(--line);color:var(--text-dim)}.pf .key{fill:var(--line);animation:pfkey 1.6s infinite}.pf .spin{animation:pfspin 1s linear infinite;transform-box:fill-box;transform-origin:center}.pf .roll{animation:pfroll 1.8s ease-in-out infinite alternate}.pf .net{stroke:var(--line);stroke-width:1.5}.pf .shot{animation:pfshot .8s cubic-bezier(.2,.7,.4,1) both}.pf .miss{animation:pfmiss 1s ease-out both}.pf .bulge{animation:pfbulge .5s .65s}@keyframes pfin{from{opacity:0;transform:translateY(12px)}}@keyframes pffill{from{transform:translateX(-100%)}to{transform:translateX(100%)}}@keyframes pfkey{25%{fill:var(--gold)}}@keyframes pfspin{to{transform:rotate(360deg)}}@keyframes pfroll{from{transform:translateX(-70px)}to{transform:translateX(70px)}}@keyframes pfshot{from{transform:translate(-90px,45px) scale(1.6)}}@keyframes pfmiss{0%{transform:translate(-90px,45px)}55%{transform:translate(55px,-25px)}100%{transform:translate(-20px,50px)}}@keyframes pfbulge{50%{transform:scale(1.06)}}';
+var ball='<circle r="13" fill="var(--text)"/><path d="M0 -6l6 4-2 7h-8l-2-7z" fill="var(--bg)"/><path d="M0-6v-7M6-2l6-2M4 5l4 6M-4 5l-4 6M-6-2l-6-2" stroke="var(--bg)" stroke-width="1.5"/>';
+var goal='<g class="bulge"><path class="net" d="M50 25v80M70 25v80M90 25v80M110 25v80M130 25v80M150 25v80M170 25v80M40 45h140M40 65h140M40 85h140"/></g><path stroke="var(--text)" d="M40 108V22h140v86"/>';
+function art(kind){
+  var h='<svg viewBox="0 0 220 120">';
+  if(kind==='pin'){h+='<rect x="75" y="4" width="70" height="112" rx="12" stroke="var(--gold)"/><path stroke="var(--cyan)" d="M95 30h30"/>';for(var i=0;i<4;i++)h+='<circle class="key" style="animation-delay:'+i*.3+'s" cx="'+(89+i*14)+'" cy="65" r="5"/>';}
+  if(kind==='roll')h+='<path stroke="var(--line)" d="M20 95h180"/><g class="roll"><g transform="translate(110 80)"><g class="spin">'+ball+'</g></g></g>';
+  if(kind==='goal')h+=goal+'<g class="shot"><g transform="translate(110 68)">'+ball+'</g></g>';
+  if(kind==='miss')h+=goal.replace('class="bulge"','')+'<g class="miss"><g transform="translate(125 48)">'+ball+'</g></g>';
+  return h+'</svg>';
 }
-function close(){box.style.display='none';}
+var box,host,hidden=false,styled=false;
+function show(kind,step,title,text,btn,fn,quiet){
+  if(!styled){styled=true;var s=document.createElement('style');s.textContent=css;document.head.appendChild(s);}
+  host=document.querySelector('.modal-box');
+  host.parentNode.classList.add('open');host.classList.add('pf-on');
+  if(!box){box=document.createElement('div');box.className='pf';box.setAttribute('aria-live','polite');host.appendChild(box);host.querySelector('.modal-close').addEventListener('click',function(){hidden=true;});}
+  var steps='';for(var i=1;i<=3;i++)steps+='<i class="'+(i<step?'on':i===step?'now':'')+'"></i>';
+  box.innerHTML='<div class="pf-steps">'+steps+'</div>'+art(kind)+'<h3>'+title+'</h3><p>'+text+'</p><button'+(quiet?' class="q"':'')+'>'+btn+'</button>';
+  box.querySelector('button').onclick=fn;
+}
+function close(){host.classList.remove('pf-on');host.parentNode.classList.remove('open');if(box){box.remove();box=null;}}
 function watch(base,ref,amount,onPaid,onFail){
   var start=Date.now(),done=false,busy=false,timer,stage=0;hidden=false;
   try{localStorage.setItem('mo_pending',JSON.stringify({ref:ref,amount:amount,at:start,page:location.pathname}));}catch(e){}
-  function cancel(){hidden=true;show(svg('#77719c','<path class="d" d="M40 40l30 30M70 40L40 70"/>'),'Window closed','If you already entered your PIN, access will still unlock here.','Got it',close);}
-  function waiting(){show('<div class="ph"><b></b><b></b><b></b></div>','Check your phone','Enter your M-Pesa PIN to pay KSh '+amount+'.','Cancel',cancel);}
+  function cancel(){hidden=true;close();}
+  function waiting(){show('pin',2,'Check your phone','Enter your M-Pesa PIN to pay KSh '+amount+'.','Hide',cancel,true);}
   function end(){done=true;clearTimeout(timer);document.removeEventListener('visibilitychange',wake);try{localStorage.removeItem('mo_pending');}catch(e){}}
   function wake(){if(!document.hidden)poll();}
   async function poll(){
@@ -23,17 +35,16 @@ function watch(base,ref,amount,onPaid,onFail){
     try{d=await (await fetch(base+'/payhero-check?ref='+encodeURIComponent(ref)+'&_='+Date.now(),{cache:'no-store'})).json();}catch(e){}
     busy=false;if(done)return;
     if(d.status==='complete'&&d.token){
-      end();var bits='';for(var i=0;i<24;i++){var a=i/24*6.28;bits+='<i class="f" style="background:'+['#f5a623','#12a150','#3b82f6','#8b5cf6'][i%4]+';--x:'+Math.cos(a)*(70+i%3*30)+'px;--y:'+Math.sin(a)*(70+i%3*30)+'px"></i>';}
-      show(svg('#12a150','<path class="d" d="M34 57l14 14 29-30"/>')+bits,'Payment successful!','KSh '+amount+' received.','Continue',close);
+      end();show('goal',4,'Goal! Payment received','KSh '+amount+' paid. Your picks are unlocked.','View my picks',close);
       onPaid(d);return;
     }
     if(d.status==='failed'){
-      end();show('<div class="shake">'+svg('#d0021b','<path class="d" d="M55 33v27M55 76v1"/>')+'</div>','Payment not completed','It was cancelled or it failed. Please try again.','Try again',close);
+      end();show('miss',2,'Off the post','The payment was cancelled or failed.','Try again',close);
       if(onFail)onFail();return;
     }
     var age=Date.now()-start;
-    if(age>15000&&stage<1&&!hidden){stage=1;show('<div class="o"></div><div class="o"></div><div class="o"></div>','Confirming payment…','Waiting for M-Pesa. No need to refresh.','Close',cancel);}
-    if(age>180000){end();show(svg('#d98a00','<path class="d" d="M55 33v24l17 10"/>'),'Still not confirmed','If you paid, use “Already paid” with your number.','OK',close);if(onFail)onFail();return;}
+    if(age>15000&&stage<1&&!hidden){stage=1;show('roll',3,'Confirming payment','Waiting for M-Pesa. No need to refresh.','Hide',cancel,true);}
+    if(age>180000){end();show('miss',3,'Still not confirmed','If you paid, use “Already paid” with your number.','OK',close);if(onFail)onFail();return;}
     timer=setTimeout(poll,2500);
   }
   document.addEventListener('visibilitychange',wake);waiting();poll();

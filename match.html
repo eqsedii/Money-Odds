@@ -98,11 +98,18 @@ footer{border-top:1px solid var(--line);padding:40px 0;color:var(--text-dim);fon
 .footer-credit{text-align:center;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:11px;letter-spacing:0.6px;color:var(--text-dim);}
 </style>
 <style>
-.loader-overlay{background:#05070b!important}
-.loader-ring{position:relative;width:240px;height:240px;display:flex;align-items:center;justify-content:center}
-.loader-ring:before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(transparent 20%,#f5a623,#ffe29a,transparent 80%);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 0);mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 0);animation:lr 1.3s linear infinite}
-.loader-ring .loader-video{width:224px;height:224px;object-fit:cover;mix-blend-mode:screen;-webkit-mask:radial-gradient(circle,#000 52%,transparent 71%);mask:radial-gradient(circle,#000 52%,transparent 71%)}
-@keyframes lr{to{transform:rotate(360deg)}}
+.loader-overlay{background:var(--bg);backdrop-filter:none}
+.mo-load{text-align:center;width:240px}
+.mo-load img{width:150px;animation:moFloat 2.2s ease-in-out infinite;filter:drop-shadow(0 0 18px #F5A62355)}
+.mo-load svg{display:block;width:100%;fill:none;overflow:visible}
+.mo-load .grid{stroke:var(--line)}
+.mo-load .line{stroke:var(--gold);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;animation:moDraw 1.8s linear infinite}
+.mo-load p{color:var(--text-dim);font-size:13px;margin:12px 0 0}
+.mo-load p span{color:var(--cyan);animation:moDot 1.2s infinite}
+.mo-load p span:nth-child(2){animation-delay:.2s}.mo-load p span:nth-child(3){animation-delay:.4s}
+@keyframes moDraw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes moFloat{50%{transform:translateY(-7px)}}
+@keyframes moDot{50%{opacity:.15}}
 </style>
 </head>
 <body>
@@ -142,9 +149,11 @@ footer{border-top:1px solid var(--line);padding:40px 0;color:var(--text-dim);fon
 </footer>
 
 <div class="loader-overlay" id="loaderOverlay">
-<div class="loader-ring"><video class="loader-video" autoplay muted loop playsinline>
-<source src="loading-logo.mp4" type="video/mp4">
-</video></div>
+<div class="mo-load">
+<img src="logo-transparent.webp" alt="Money Odds">
+<svg viewBox="0 0 220 90"><path class="grid" d="M10 80h200M10 55h200M10 30h200"/><path id="moLine" class="line" pathLength="100" d="M12 76L50 56L80 66L120 36L150 46L205 10"/><g><circle r="8" fill="#E8EAED"/><path d="M0-4l4 3-1.5 4h-5L-4-1z" fill="#0A0E14"/><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#moLine"/></animateMotion></g></svg>
+<p>Reading the odds<span>.</span><span>.</span><span>.</span></p>
+</div>
 </div>
 
 <script>

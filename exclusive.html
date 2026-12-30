@@ -212,7 +212,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;color:var(--text-dim);fon
 <div class="footer-credit">DEVELOPED AND REGULATED BY MODE TECHS KENYA.</div>
 </footer>
 
-<script src="/payflow.js?v=1"></script>
+<script src="/payflow.js?v=2"></script>
 <script>
 const WORKER_BASE = "https://money-odds-api.arphaxad98.workers.dev";
 
@@ -442,7 +442,7 @@ async function submitPayment(){
 function pollExclusivePayment(ref, btn){
   PayFlow.watch(WORKER_BASE, ref, 99, data => {
     saveExclusiveAccess(data.token, data.slip_id || (currentSlip && currentSlip.slip_id));
-    closePayModal(); loadSlip();
+    loadSlip();
   }, () => { if(btn){ btn.disabled = false; btn.textContent = 'Pay Ksh 99'; } });
 }
 window.addEventListener('load', () => { const p = PayFlow.pending(); if(p) pollExclusivePayment(p.ref); });
