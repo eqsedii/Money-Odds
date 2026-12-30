@@ -1003,6 +1003,7 @@ async function handleAdminSmsPaste(request, env) {
     const record = JSON.stringify({ token, expiry, phone: phoneHint, source: "admin-sms-paste", transactionCode: parsed.transactionCode });
     await env.UNLOCKS.put(`phone:${phoneHint}`, record, { expirationTtl: SUBSCRIPTION_DAYS * 86400 + 3600 });
     await env.UNLOCKS.put(`token:${token}`, record, { expirationTtl: SUBSCRIPTION_DAYS * 86400 + 3600 });
+    await recordSale(env, parsed.transactionCode, "m", { plan: "weekly", name: "", phone: phoneHint, ref: "", code: parsed.transactionCode });
     return json({ ok: true, unlocked: "subscription", phone: phoneHint, transactionCode: parsed.transactionCode });
   }
 
@@ -1015,6 +1016,7 @@ async function handleAdminSmsPaste(request, env) {
     await env.UNLOCKS.put(`exclusive-phone:${phoneHint}`, record, { expirationTtl: 30 * 86400 });
     let commission = null;
     const agentCode = (body.agent_code || "").trim();
+    await recordSale(env, parsed.transactionCode, "m", { plan: "vip", name: "", phone: phoneHint, ref: agentCode.toUpperCase(), code: parsed.transactionCode });
     if (agentCode) commission = await creditAgentCommission(env, agentCode, phoneHint, { key: parsed.transactionCode, transactionCode: parsed.transactionCode, source: "admin-sms-paste" });
     return json({ ok: true, unlocked: "exclusive", commission, slip_id: slip.slip_id, phone: phoneHint, transactionCode: parsed.transactionCode, note: "No code needed — the customer can restore access themselves by entering that phone number on the VIP Golden Slip page." });
   }
@@ -1060,6 +1062,33 @@ async function handleRecentUnlocks(env) {
   return json({ ok: true, events: list.map((x) => ({ first: x.first, kind: x.kind, minutes_ago: Math.max(1, Math.round((Date.now() - x.at) / 60000)) })) });
 }
 
+// One permanent buyer row per sale, newest first. Details live in KV metadata,
+// so the admin list needs no extra reads.
+async function recordSale(env, id, via, sale) {
+  try {
+    const at = Number(String(id).split("_")[1]) || Date.now();
+    await env.UNLOCKS.put(`sale:${1e13 - at}:${id}:${via}`, "1", { metadata: { at, ...sale } });
+  } catch (e) { console.log("sale log error", String(e)); }
+}
+
+async function handleAdminSales(request, env) {
+  if (!isAdmin(request, env)) return json({ error: "unauthorized" }, 401);
+  const list = await env.UNLOCKS.list({ prefix: "sale:", limit: 1000 });
+  const byId = new Map();
+  for (const k of list.keys) {
+    const id = k.name.split(":").slice(0, 3).join(":");
+    const old = byId.get(id);
+    if (!old || (!old.code && k.metadata?.code)) byId.set(id, k.metadata);
+  }
+  const sales = [...byId.values()].filter(Boolean);
+  const agents = {};
+  for (const ref of new Set(sales.map((s) => s.ref).filter(Boolean))) {
+    const raw = await env.UNLOCKS.get(`agent:${ref}`);
+    if (raw) { const a = JSON.parse(raw); agents[ref] = { name: a.name, phone: a.phone }; }
+  }
+  return json({ sales, agents });
+}
+
 async function finalizeSubscriptionUnlock(env, pending, { phone, transactionCode, source } = {}) {
   const finalPhone = normalizePhone(phone) || pending.phone;
   const token = randomToken();
@@ -1077,6 +1106,7 @@ async function finalizeSubscriptionUnlock(env, pending, { phone, transactionCode
   for (const ph of new Set([finalPhone, pending.phone].filter(Boolean))) {
     await env.UNLOCKS.put(`phone:${ph}`, record, { expirationTtl: ttl });
   }
+  await recordSale(env, pending.externalRef || token, transactionCode ? "w" : "p", { plan: "weekly", name: pending.name || "", phone: finalPhone, ref: pending.ref || "", code: transactionCode || "" });
   await recordRecentUnlock(env, pending.name, "subscription");
   return { token, expiry };
 }
@@ -1119,6 +1149,7 @@ async function finalizeExclusiveUnlock(env, pending, { phone, transactionCode, s
   for (const ph of new Set([finalPhone, pending.phone].filter(Boolean))) {
     await env.UNLOCKS.put(`exclusive-phone:${ph}`, record, { expirationTtl: 30 * 86400 });
   }
+  await recordSale(env, pending.externalRef || token, transactionCode ? "w" : "p", { plan: "vip", name: pending.name || "", phone: finalPhone, ref: pending.ref || "", code: transactionCode || "" });
   await recordRecentUnlock(env, pending.name, "exclusive");
 
   // M.O.A.P agent commission — credited here (not in the webhook) so it
@@ -1296,10 +1327,10 @@ async function resolvePendingByRef(env, ref) {
   if (statusResp.status === "SUCCESS") {
     let updated;
     if (pending.kind === "exclusive") {
-      const { token } = await finalizeExclusiveUnlock(env, pending, { source: "payhero-poll" });
+      const { token } = await finalizeExclusiveUnlock(env, pending, { source: "payhero-poll", transactionCode: statusResp.provider_reference });
       updated = { status: "complete", token, kind: "exclusive", slip_id: pending.slip_id };
     } else {
-      const { token, expiry } = await finalizeSubscriptionUnlock(env, pending, { source: "payhero-poll" });
+      const { token, expiry } = await finalizeSubscriptionUnlock(env, pending, { source: "payhero-poll", transactionCode: statusResp.provider_reference });
       updated = { status: "complete", token, expiry, kind: "subscription" };
     }
     await env.UNLOCKS.put(`payhero-pending:${ref}`, JSON.stringify(updated), { expirationTtl: 86400 });
@@ -1940,6 +1971,7 @@ export default {
       if (url.pathname === "/admin/agent-invite-delete" && request.method === "POST") return await handleAdminAgentInviteDelete(request, env);
       if (url.pathname === "/admin/agent-credit" && request.method === "POST") return await handleAdminAgentCredit(request, env);
       if (url.pathname === "/admin/agent-terminate" && request.method === "POST") return await handleAdminAgentTerminate(request, env);
+      if (url.pathname === "/admin/sales") return await handleAdminSales(request, env);
       if (url.pathname === "/admin/agent-list") return await handleAdminAgentList(request, env);
       if (url.pathname === "/admin/agent-approve" && request.method === "POST") return await handleAdminAgentApprove(request, env);
       if (url.pathname === "/admin/agent-reject" && request.method === "POST") return await handleAdminAgentReject(request, env);

@@ -11,6 +11,8 @@ var timer;
 function show(ms){clearTimeout(timer);k.style.display='';k.style.opacity=1;if(!k.parentNode)document.body.appendChild(k);timer=setTimeout(hide,ms);}
 function hide(){k.style.opacity=0;timer=setTimeout(function(){k.style.display='none';},350);}
 show(2000);
+var ref=(new URLSearchParams(location.search).get('ref')||'').trim().toUpperCase();
+if(ref){try{localStorage.setItem('moneyOddsAgentRef',JSON.stringify({code:ref,at:Date.now()}));}catch(e){}}
 document.addEventListener('click',function(e){
   var a=e.target.closest&&e.target.closest('a[href]');
   if(!a||e.defaultPrevented||a.target==='_blank'||e.ctrlKey||e.metaKey)return;

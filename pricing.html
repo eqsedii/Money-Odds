@@ -90,7 +90,7 @@ footer{border-top:1px solid var(--line);padding:40px 0;color:var(--text-dim);fon
 </style>
 </head>
 <body>
-<script src="/shell.js?v=1"></script>
+<script src="/shell.js?v=2"></script>
 
 <video class="site-bg-video" autoplay muted loop playsinline>
 <source src="hero-bg.mp4" type="video/mp4">
@@ -239,7 +239,7 @@ function submitMpesaModal(){
   fetch(`${WORKER_BASE}/payhero-initiate`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ phone, name }),
+    body: JSON.stringify({ phone, name, ref: agentRef() }),
   })
   .then(r => r.json())
   .then(data => {
@@ -266,6 +266,10 @@ setStatus(
   });
 }
 
+function agentRef(){
+  try{ const r = JSON.parse(localStorage.getItem('moneyOddsAgentRef')); if(r && Date.now() - r.at < 30*86400000) return r.code; }catch(e){}
+  return '';
+}
 function pollPayheroCompletion(ref, statusElId, phone, onSuccess){
   const btn = document.getElementById('modalSubmitBtn');
   PayFlow.watch(WORKER_BASE, ref, 59, data => { saveAccessToken(data.token, data.expiry, phone); onSuccess(); },
