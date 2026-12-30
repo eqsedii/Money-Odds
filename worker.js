@@ -1073,9 +1073,16 @@ async function recordSale(env, id, via, sale) {
 
 async function handleAdminSales(request, env) {
   if (!isAdmin(request, env)) return json({ error: "unauthorized" }, 401);
-  const list = await env.UNLOCKS.list({ prefix: "sale:", limit: 1000 });
+  const keys = [];
+  let cursor;
+  for (let page = 0; page < 10; page++) {
+    const list = await env.UNLOCKS.list({ prefix: "sale:", cursor });
+    keys.push(...list.keys);
+    if (list.list_complete) break;
+    cursor = list.cursor;
+  }
   const byId = new Map();
-  for (const k of list.keys) {
+  for (const k of keys) {
     const id = k.name.split(":").slice(0, 3).join(":");
     const old = byId.get(id);
     if (!old || (!old.code && k.metadata?.code)) byId.set(id, k.metadata);

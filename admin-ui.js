@@ -12,7 +12,7 @@ html,body{overflow-x:hidden;max-width:100%}body{background:#050505!important;min
 .hero-g{padding:24px 20px;margin-bottom:14px;display:flex;gap:14px;align-items:center}
 .hero-g h2{margin:0;font-size:23px;line-height:1.25;background:linear-gradient(100deg,#fff,#f5c542,#fff2c0,#f5c542,#fff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:molten 7s linear infinite}
 .hero-g p{margin:8px 0 0;color:var(--text-dim);font-size:13px}
-.logo{flex:none;width:92px;margin-left:auto;filter:drop-shadow(0 0 16px #f5c54266) drop-shadow(0 0 30px #8b5cf644);animation:float 3.5s ease-in-out infinite}.mark{position:fixed;z-index:-1;width:min(90vw,520px);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.06;pointer-events:none}@keyframes float{50%{transform:translateY(-8px)}}.sale{padding:12px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.7}.sale b{color:var(--gold)}.sale em{font-style:normal;color:#c4a6ff}.coin{flex:none;width:64px;height:64px;margin-left:auto;border-radius:50%;display:grid;place-items:center;font:800 20px Georgia,serif;color:#3b2900;background:radial-gradient(circle at 30% 30%,#fff4c2,#f5c542 45%,#8a6200);border:3px double #6b4c00;animation:coin 4s ease-in-out infinite}
+.logo{flex:none;width:92px;margin-left:auto;filter:drop-shadow(0 0 16px #f5c54266) drop-shadow(0 0 30px #8b5cf644);animation:float 3.5s ease-in-out infinite}.mark{position:fixed;z-index:-1;width:min(90vw,520px);left:50%;top:50%;transform:translate(-50%,-50%);opacity:.06;pointer-events:none}@keyframes float{50%{transform:translateY(-8px)}}.sale{padding:12px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.7}.sale b{color:var(--gold)}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.wrap .tabs button,.wrap .more{border:1px solid #f5c54244;background:#f5c54212;color:var(--text);border-radius:12px;padding:10px 14px;font-weight:600;cursor:pointer}.wrap .tabs button.on{background:linear-gradient(110deg,#c8940f,#ffe08a);color:#170f00}.wrap .more{width:100%;margin-top:10px}.sale summary{cursor:pointer}.sale em{font-style:normal;color:#c4a6ff}.coin{flex:none;width:64px;height:64px;margin-left:auto;border-radius:50%;display:grid;place-items:center;font:800 20px Georgia,serif;color:#3b2900;background:radial-gradient(circle at 30% 30%,#fff4c2,#f5c542 45%,#8a6200);border:3px double #6b4c00;animation:coin 4s ease-in-out infinite}
 .vg{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:14px}@media(min-width:800px){.vg{grid-template-columns:repeat(4,1fr)}}
 .stat{padding:16px;color:var(--text-dim);font-size:12px;animation:rise .6s both}.stat:nth-child(2){animation-delay:.08s}.stat:nth-child(3){animation-delay:.16s}.stat:nth-child(4){animation-delay:.24s}
 .stat strong{display:block;font:400 34px Georgia,serif;color:var(--gold);margin-top:8px}
@@ -31,7 +31,10 @@ var wrap=document.querySelector('.wrap'),cards=[].slice.call(wrap.querySelectorA
 [].slice.call(wrap.children).some(function(el){if(el===cards[0])return true;if(!el.id&&!el.querySelector('input,button,[id]'))el.style.display='none';});
 var pages=[['Home','M3 11l9-8 9 8v10h-6v-6H9v6H3z'],['Slips','M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6',/publish|live slip|past slips|scheduled/i],['Links','M10 14l4-4M8 12l-3 3a3 3 0 004 4l3-3M16 12l3-3a3 3 0 00-4-4l-3 3',/bookmaker|special/i],['Ads','M4 10v4h4l9 5V5l-9 5zM20 9v6',/ad manager/i],['Unlock','M6 11h12v10H6zM8 11V8a4 4 0 018-1',/unlock/i],['Agents','M9 11a4 4 0 100-8 4 4 0 000 8zM2 21c0-8 14-8 14 0M17 4a4 4 0 010 7M19 15c2 1 3 3 3 6',/agent|withdrawal/i],['Buyers','M3 7h18v13H3zM3 11h18M7 16h4']];
 var wrapEl=document.querySelector('.wrap');
-var buyers=[['vip','VIP Golden Slip buyers (Ksh 99)'],['weekly','Weekly plan buyers (Ksh 59)']].map(function(x){var c=document.createElement('div');c.className='card';c.style.padding='18px';c.dataset.p=6;c.innerHTML='<h2>'+x[1]+'</h2><div id="s-'+x[0]+'">Loading…</div>';wrapEl.appendChild(c);cards.push(c);return x[0];});
+var bc=document.createElement('div');bc.className='card';bc.style.padding='18px';bc.dataset.p=6;
+bc.innerHTML='<h2>Buyers</h2><input id="bq" type="search" placeholder="Name, phone, M-Pesa code or agent code" style="width:100%;box-sizing:border-box"><div class="tabs"><button data-t="vip">VIP Slip</button><button data-t="weekly">Weekly</button></div><div id="bn"></div><div id="bl">Loading…</div><button id="bm" class="more">Show more</button>';
+wrapEl.appendChild(bc);cards.push(bc);
+var data=null,tab='vip',shown=15;
 function pageOf(c){if(c.dataset.p)return +c.dataset.p;var t=(c.querySelector('h2')||{}).textContent||'';for(var i=1;i<pages.length;i++)if(pages[i][2].test(t))return i;return 0;}
 var now=new Date(),vo=document.createElement('section');
 function stat(id,label){return '<div class="stat glass">'+label+'<strong id="'+id+'">–</strong></div>';}
@@ -44,19 +47,32 @@ function go(n){var k=0;cards.forEach(function(c){var on=pageOf(c)===n;c.style.di
 vo.querySelectorAll('[data-p]').forEach(function(b){b.onclick=function(){go(+b.dataset.p);};});
 function count(id,to){var el=document.getElementById(id),t0=performance.now();(function f(t){var p=Math.max(0,Math.min(1,(t-t0)/900));el.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)requestAnimationFrame(f);})(t0);}
 async function get(path){var r=await fetch(WORKER_BASE+path,{headers:adminHeaders()});if(!r.ok)throw r.status;return r.json();}
-async function sales(){
-  var d;try{d=await get('/admin/sales');}catch(e){d=null;}
-  buyers.forEach(function(plan){
-    var box=document.getElementById('s-'+plan);if(!d){box.textContent='Could not load. Tap Refresh on Home.';return;}
-    var list=d.sales.filter(function(x){return x.plan===plan;});
-    box.textContent=list.length?'':'No sales recorded yet.';
-    list.forEach(function(x){
-      var a=d.agents[x.ref]||{},row=document.createElement('div');row.className='sale';
-      [['b',x.name||'Name not given'],['div','Phone: '+x.phone],['div','M-Pesa code: '+(x.code||'not received')],['em',x.ref?'Agent link: '+x.ref+' · '+(a.name||'unknown agent')+' · '+(a.phone||''):'Direct link (no agent)'],['div',new Date(x.at).toLocaleString('en-GB')]].forEach(function(p){var e=document.createElement(p[0]);e.textContent=p[1];if(p[0]!=='div')e.style.display='block';row.appendChild(e);});
-      box.appendChild(row);
-    });
+function draw(){
+  var box=document.getElementById('bl'),note=document.getElementById('bn'),more=document.getElementById('bm');more.style.display='none';
+  if(!data){box.textContent='Could not load. Tap Refresh on Home.';note.textContent='';return;}
+  var q=document.getElementById('bq').value.trim().toLowerCase(),num=q.replace(/[\s+-]/g,'').replace(/^0(?=[17])/,'254');
+  var list=data.sales.filter(function(x){
+    if(!q)return x.plan===tab;
+    var a=data.agents[x.ref]||{};
+    return [x.name,x.code,x.ref,a.name].join('|').toLowerCase().indexOf(q)>-1||(/^\d{4,}$/.test(num)&&String(x.phone).indexOf(num)>-1);
   });
+  bc.querySelectorAll('[data-t]').forEach(function(t){var p=t.dataset.t;t.className=!q&&p===tab?'on':'';t.textContent=(p==='vip'?'VIP Slip':'Weekly')+' ('+data.sales.filter(function(x){return x.plan===p;}).length+')';});
+  note.textContent=q?list.length+' match'+(list.length===1?'':'es')+' across both plans':'';
+  box.textContent=list.length?'':(q?'Nothing found.':'No sales recorded yet.');
+  list.slice(0,shown).forEach(function(x){
+    var a=data.agents[x.ref]||{},d=document.createElement('details');d.className='sale';
+    var h=document.createElement('summary'),n=document.createElement('b');n.textContent=x.name||'Name not given';
+    h.appendChild(n);h.appendChild(document.createTextNode(' · '+x.phone+(q?' · '+(x.plan==='vip'?'VIP':'Weekly'):'')));d.appendChild(h);
+    ['M-Pesa code: '+(x.code||'not received'),new Date(x.at).toLocaleString('en-GB'),x.ref?'Agent: '+x.ref+' · '+(a.name||'unknown')+' · '+(a.phone||''):'Direct link (no agent)'].forEach(function(t){var e=document.createElement('div');e.textContent=t;d.appendChild(e);});
+    if(x.ref){var all=document.createElement('button');all.className='more';all.textContent='All customers of '+x.ref;all.onclick=function(){document.getElementById('bq').value=x.ref;shown=15;draw();scrollTo(0,0);};d.appendChild(all);}
+    box.appendChild(d);
+  });
+  more.style.display=list.length>shown?'':'none';
 }
+async function sales(){try{data=await get('/admin/sales');}catch(e){data=null;}draw();}
+document.getElementById('bq').oninput=function(){shown=15;draw();};
+bc.querySelectorAll('[data-t]').forEach(function(t){t.onclick=function(){tab=t.dataset.t;shown=15;document.getElementById('bq').value='';draw();};});
+document.getElementById('bm').onclick=function(){shown+=15;draw();};
 async function refresh(){
   sales();
   var box=document.getElementById('v5');
