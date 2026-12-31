@@ -82,6 +82,66 @@
       "final_score": "1-1"
     },
     {
+      "date": "2026-12-16",
+      "id": "bb-21718390",
+      "sport": "Basketball",
+      "match": "Detroit Pistons vs New Orleans Pelicans",
+      "league": "NBA",
+      "pick": "Detroit Pistons Win",
+      "result": "win",
+      "final_score": "115-97"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "bb-21718392",
+      "sport": "Basketball",
+      "match": "Toronto Raptors vs Washington Wizards",
+      "league": "NBA",
+      "pick": "Toronto Raptors Win",
+      "result": "win",
+      "final_score": "113-100"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "bb-21718393",
+      "sport": "Basketball",
+      "match": "Chicago Bulls vs Boston Celtics",
+      "league": "NBA",
+      "pick": "Boston Celtics Win",
+      "result": "win",
+      "final_score": "100-115"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "bb-21718394",
+      "sport": "Basketball",
+      "match": "Phoenix Suns vs Philadelphia 76ers",
+      "league": "NBA",
+      "pick": "Over 226.6 Points",
+      "result": "win",
+      "final_score": "123-117"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "bb-21718395",
+      "sport": "Basketball",
+      "match": "Utah Jazz vs New York Knicks",
+      "league": "NBA",
+      "pick": "Over 221.3 Points",
+      "result": "win",
+      "final_score": "111-115"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "bb-21718396",
+      "sport": "Basketball",
+      "match": "Golden State Warriors vs Houston Rockets",
+      "league": "NBA",
+      "pick": "Over 228.3 Points",
+      "result": "loss",
+      "final_score": "106-105"
+    },
+    {
       "date": "2026-12-15",
       "id": 562044,
       "sport": "Football",
@@ -4940,66 +5000,6 @@
       "pick": "Under 2.5 Goals",
       "result": "loss",
       "final_score": "2-1"
-    },
-    {
-      "date": "2026-11-18",
-      "id": 560671,
-      "sport": "Football",
-      "match": "AFC Bournemouth vs Brighton & Hove Albion FC",
-      "league": "Premier League",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "0-0"
-    },
-    {
-      "date": "2026-11-18",
-      "id": 564857,
-      "sport": "Football",
-      "match": "FC Barcelona vs Club Atl\u00e9tico de Madrid",
-      "league": "Primera Division",
-      "pick": "BTTS - Yes",
-      "result": "win",
-      "final_score": "2-1"
-    },
-    {
-      "date": "2026-11-18",
-      "id": "bb-21718234",
-      "sport": "Basketball",
-      "match": "Detroit Pistons vs Memphis Grizzlies",
-      "league": "NBA",
-      "pick": "Over 230.2 Points",
-      "result": "loss",
-      "final_score": "97-89"
-    },
-    {
-      "date": "2026-11-18",
-      "id": "bb-21718235",
-      "sport": "Basketball",
-      "match": "Philadelphia 76ers vs Denver Nuggets",
-      "league": "NBA",
-      "pick": "Philadelphia 76ers Win",
-      "result": "win",
-      "final_score": "119-103"
-    },
-    {
-      "date": "2026-11-18",
-      "id": "bb-21718236",
-      "sport": "Basketball",
-      "match": "Boston Celtics vs Charlotte Hornets",
-      "league": "NBA",
-      "pick": "Boston Celtics Win",
-      "result": "win",
-      "final_score": "105-99"
-    },
-    {
-      "date": "2026-11-18",
-      "id": "bb-21718237",
-      "sport": "Basketball",
-      "match": "Dallas Mavericks vs Orlando Magic",
-      "league": "NBA",
-      "pick": "Dallas Mavericks Win",
-      "result": "loss",
-      "final_score": "96-104"
     }
   ]
 }
