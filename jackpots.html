@@ -5,10 +5,14 @@ button,input{font:inherit;border-radius:12px;padding:13px}button{border:0;cursor
 .royal{display:block;width:100%;background:linear-gradient(110deg,#2746b8,#4169e1,#2746b8);color:#fff;margin:12px 0;font-size:17px}.gold{background:var(--gold);color:#1A1204;width:100%;margin-top:14px}
 .tabs{display:flex;gap:8px}.tabs button{flex:1;background:#141a24;color:var(--text)}.tabs .on{background:#4169e1}
 .prize{text-align:center;font-size:30px;font-weight:800;color:var(--gold);margin:16px 0 4px}.g{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.g b{color:var(--gold)}small{color:var(--text-dim)}
-.modal-overlay{position:fixed;inset:0;background:#000c;display:none;align-items:center;justify-content:center;padding:18px;z-index:200}.modal-overlay.open{display:flex}.modal-box{position:relative;background:#141a24;border-radius:18px;padding:22px;width:100%;max-width:360px}.modal-close{position:absolute;right:10px;top:8px;background:none;color:var(--text-dim);font-size:22px;padding:4px}</style></head>
-<body><script src="/shell.js?v=3"></script><script src="/payflow.js?v=2"></script>
-<main><a href="/">← Money Odds</a><h1>Jackpot Predictions</h1><div id="v">Loading…</div>
-<p><small>18+ only. Predictions are opinions, not guaranteed wins. Money Odds is not affiliated with SportPesa or Mozzart.</small></p></main>
+.modal-overlay{position:fixed;inset:0;background:#000c;display:none;align-items:center;justify-content:center;padding:18px;z-index:200}.modal-overlay.open{display:flex}.modal-box{position:relative;background:#141a24;border-radius:18px;padding:22px;width:100%;max-width:360px}.modal-close{position:absolute;right:10px;top:8px;background:none;color:var(--text-dim);font-size:22px;padding:4px}.hero{position:relative;margin:12px -16px 0;text-align:center;animation:up .6s both}.hero img{width:100%;display:block;-webkit-mask:linear-gradient(#000 65%,transparent);mask:linear-gradient(#000 65%,transparent)}.hero>div{margin-top:-24px;position:relative}main>a{display:inline-block;margin-bottom:10px;text-decoration:none}#v button:not(.royal):not(.gold):not(.on){background:#141a24;color:var(--text);border:1px solid #f5a62355}.brand{font-size:30px;font-weight:900;letter-spacing:4px}.jn{color:var(--text-dim);font-weight:600}.prize{font-size:38px;background:linear-gradient(100deg,#f5a623,#fff3c4,#f5a623);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gl 3s linear infinite}
+.cd{display:flex;justify-content:center;gap:8px;margin:12px 0}.cd span{background:#141a24;border:1px solid #f5a62355;border-radius:12px;padding:8px 0;width:62px;font-size:22px;font-weight:800}.cd small{display:block;font-size:10px}
+.royal{display:flex;justify-content:space-between;align-items:center;padding:20px;border:1px solid #7d97ff;border-radius:18px;box-shadow:0 10px 26px #4169e155;background-size:200% 100%;animation:up .6s both,gl 5s linear infinite}.royal:nth-child(2){animation-delay:.12s,0s}.royal:active{transform:scale(.97)}
+.row{animation:up .45s both;background:#111722;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}@keyframes gl{to{background-position:-250% 0}}</style></head>
+<body><script src="/shell.js?v=4"></script><script src="/payflow.js?v=2"></script>
+<main><a href="/">← Money Odds</a><div id="v">Loading…</div>
+<p style="text-align:center"><small>18+ · <a href="/about#terms">Terms</a></small></p></main>
 <div class="modal-overlay" id="m"><div class="modal-box"><button class="modal-close" aria-label="Close">×</button><h3 id="mt"></h3>
 <input id="nm" placeholder="Your name"><input id="ph" type="tel" placeholder="M-Pesa number 07…"><button class="gold" id="pay"></button>
 <input id="cd" placeholder="Already paid? Enter M-Pesa code"><button class="gold" id="res">Restore my picks</button><p id="msg"></p></div></div>
@@ -18,17 +22,20 @@ let all=[],cur=null;
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e;};
 const store=id=>'mo_jp_'+id;
 const get=id=>{try{return localStorage.getItem(store(id));}catch(e){return null;}};
-function home(){const v=$('v');v.textContent='';[['sportpesa','SportPesa Jackpot Prediction'],['mozzart','Mozzart Jackpot Prediction']].forEach(([b,t])=>{const x=el('button',t,'royal');x.onclick=()=>open(all.find(j=>j.brand===b).id);v.appendChild(x);});}
+function hero(v,brand,name,prize){const h=el('div','','hero'),i=el('img'),d=el('div');i.src='/jackpot-hero.webp';i.alt='Money Odds';h.appendChild(i);if(brand)d.appendChild(el('div',brand,'brand'));d.appendChild(el('div',name,'jn'));if(prize)d.appendChild(el('div',prize,'prize'));h.appendChild(d);v.appendChild(h);}
+let tick;
+function countdown(v,end){clearInterval(tick);if(!end)return;const c=el('div','','cd');v.appendChild(c);const draw=()=>{const s=Math.floor((end-Date.now())/1000);if(s<=0){c.textContent='Sales closed';clearInterval(tick);return;}c.textContent='';[[s/86400,'DAYS'],[s/3600%24,'HRS'],[s/60%60,'MIN'],[s%60,'SEC']].forEach(([n,l])=>{const x=el('span',String(Math.floor(n)).padStart(2,'0'));x.appendChild(el('small',l));c.appendChild(x);});};draw();tick=setInterval(draw,1000);}
+function home(){clearInterval(tick);const v=$('v');v.textContent='';hero(v,'','Jackpot Predictions');[['sportpesa','SportPesa Jackpot Prediction'],['mozzart','Mozzart Jackpot Prediction']].forEach(([b,t])=>{const x=el('button','','royal');x.appendChild(el('span',t));x.appendChild(el('span','➜'));x.onclick=()=>open(all.find(j=>j.brand===b).id);v.appendChild(x);});}
 async function open(id){
   cur=all.find(j=>j.id===id);const v=$('v');v.textContent='';
   const back=el('button','← All jackpots');back.onclick=home;v.appendChild(back);
   const same=all.filter(j=>j.brand===cur.brand);
   if(same.length>1){const t=el('div','','tabs');t.style.marginTop='12px';same.forEach(j=>{const b=el('button',j.size===17?'Mega Jackpot Pro':'Jackpot',j.id===id?'on':'');b.onclick=()=>open(j.id);t.appendChild(b);});v.appendChild(t);}
-  v.appendChild(el('div',cur.prize||'Prize to be announced','prize'));v.appendChild(el('div',cur.title+' · grand prize','g'));
+  hero(v,cur.brand.toUpperCase(),cur.title.replace(/^(SportPesa|Mozzart) /,cur.brand==='mozzart'?'Mozzart ':''),cur.prize||'Prize to be announced');countdown(v,cur.close);
   let games=cur.games,picks=null;const token=get(id);
   if(token){try{const d=await (await fetch(API+'/jackpot-picks?token='+token)).json();if(d.picks){games=d.games;picks=d.picks;}}catch(e){}}
   if(cur!==all.find(j=>j.id===id))return;
-  games.forEach((g,i)=>{const r=el('div','','g'),l=el('span',(i+1)+'. '+g.h+' vs '+g.a);if(g.t){l.appendChild(el('br'));l.appendChild(el('small',new Date(g.t).toLocaleString('en-GB',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})));}r.appendChild(l);r.appendChild(el('b',picks?picks[i]:'🔒'));v.appendChild(r);});
+  games.forEach((g,i)=>{const r=el('div','','g row');r.style.animationDelay=i*.05+'s';const l=el('span',(i+1)+'. '+g.h+' vs '+g.a);if(g.t){l.appendChild(el('br'));l.appendChild(el('small',new Date(g.t).toLocaleString('en-GB',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})));}r.appendChild(l);r.appendChild(el('b',picks?picks[i]:'🔒'));v.appendChild(r);});
   if(!games.length)v.appendChild(el('p','This week’s games are not up yet.'));
   if(!picks){const b=el('button',cur.ready?'Unlock predictions — KSh '+cur.price:'Predictions coming soon','gold');b.disabled=!cur.ready;b.onclick=()=>{$('mt').textContent=cur.title;$('pay').textContent='Pay KSh '+cur.price;$('msg').textContent='';$('m').classList.add('open');};v.appendChild(b);
     const r=el('button','Already paid? Restore');r.style.marginTop='8px';r.onclick=()=>{$('mt').textContent=cur.title;$('pay').textContent='Pay KSh '+cur.price;$('m').classList.add('open');};v.appendChild(r);}

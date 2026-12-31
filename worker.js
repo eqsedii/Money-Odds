@@ -1252,7 +1252,6 @@ async function syncSportPesa(env, force) {
 }
 
 async function handleJackpots(request, env) {
-  await syncSportPesa(env, false);
   const out = [];
   for (const [id, cfg] of Object.entries(JACKPOTS)) {
     const j = await readJackpot(env, id);
@@ -1296,6 +1295,38 @@ async function handleJackpotRestore(request, env) {
   const rec = JSON.parse((await env.UNLOCKS.get(`jp-code:${String(body.code || "").trim().toUpperCase()}`)) || "null");
   if (!rec || normalizePhone(rec.phone) !== phone) return json({ error: "not_found" }, 404);
   return json({ token: rec.token });
+}
+
+async function handleAdminJackpotRead(request, env) {
+  if (!isAdmin(request, env)) return json({ error: "unauthorized" }, 401);
+  if (!env.GEMINI_API_KEY) return json({ error: "GEMINI_API_KEY not set on the worker" }, 500);
+  const body = await request.json().catch(() => ({}));
+  if (!JACKPOTS[body.id]) return json({ error: "unknown_jackpot" }, 400);
+  const parts = (Array.isArray(body.images) ? body.images : []).slice(0, 10)
+    .map((img) => /^data:(image\/[a-z+]+);base64,(.+)$/i.exec(img || "")).filter(Boolean)
+    .map((m) => ({ inline_data: { mime_type: m[1], data: m[2] } }));
+  if (!parts.length) return json({ error: "no_valid_images" }, 400);
+  parts.push({ text: `Today is ${new Date().toISOString().slice(0, 10)}. These are screenshots of one bookmaker football jackpot, in order. Return JSON only: {"prize":"KSh 0","close":"YYYY-MM-DDTHH:MM","games":[{"home":"","away":"","kickoff":"YYYY-MM-DDTHH:MM"}]}. List every match once, in the jackpot's order. prize is the grand prize. close is the betting deadline if shown. Times are East Africa Time, dates are day/month. Use "" for anything not visible; never guess.` });
+  let data = null, last = "";
+  for (const model of [GEMINI_MODEL, "gemini-3.5-flash-lite", "gemini-flash-latest"]) {
+    const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+      method: "POST",
+      headers: { "content-type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
+      body: JSON.stringify({ contents: [{ parts }], generationConfig: { responseMimeType: "application/json" } }),
+    });
+    if (!resp.ok) { last = `${model}: ${resp.status}`; continue; }
+    const out = await resp.json();
+    try { data = JSON.parse(out.candidates[0].content.parts.map((p) => p.text || "").join("")); break; } catch (e) { last = "unreadable reply"; }
+  }
+  if (!data?.games?.length) return json({ error: `Could not read the screenshot (${last || "no games found"})` }, 502);
+  const time = (v) => Date.parse(`${v}:00+03:00`) || 0;
+  const games = data.games.filter((g) => g.home && g.away).map((g) => ({ h: String(g.home), a: String(g.away), t: time(g.kickoff) }));
+  const j = withGames(await readJackpot(env, body.id), games);
+  const starts = games.map((g) => g.t).filter(Boolean);
+  j.close = time(data.close) || (starts.length ? Math.min(...starts) : 0);
+  j.prize = String(data.prize || "");
+  await env.UNLOCKS.put(`jackpot:${body.id}`, JSON.stringify(j));
+  return json({ message: `Read ${games.length} games. Check them, add picks and Save.`, games: j.games, prize: j.prize, close: j.close });
 }
 
 async function handleAdminJackpot(request, env) {
@@ -2119,6 +2150,7 @@ export default {
       if (url.pathname === "/jackpot-picks") return await handleJackpotPicks(url, env);
       if (url.pathname === "/jackpot-restore" && request.method === "POST") return await handleJackpotRestore(request, env);
       if (url.pathname === "/admin/jackpot" && request.method === "POST") return await handleAdminJackpot(request, env);
+      if (url.pathname === "/admin/jackpot-read" && request.method === "POST") return await handleAdminJackpotRead(request, env);
       if (url.pathname === "/admin/sales") return await handleAdminSales(request, env);
       if (url.pathname === "/admin/agent-list") return await handleAdminAgentList(request, env);
       if (url.pathname === "/admin/agent-approve" && request.method === "POST") return await handleAdminAgentApprove(request, env);
