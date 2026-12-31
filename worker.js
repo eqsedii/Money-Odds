@@ -1097,6 +1097,7 @@ async function handleAdminSales(request, env) {
 }
 
 async function finalizeSubscriptionUnlock(env, pending, { phone, transactionCode, source } = {}) {
+  if (pending.kind === "jackpot") return finalizeJackpot(env, pending, { phone, transactionCode });
   const finalPhone = normalizePhone(phone) || pending.phone;
   const token = randomToken();
   const expiry = Date.now() + SUBSCRIPTION_DAYS * 24 * 60 * 60 * 1000;
@@ -1193,6 +1194,131 @@ async function checkPayheroTransactionStatus(env, reference) {
   return data; // { success, status: "QUEUED" | "SUCCESS" | "FAILED", reference, CheckoutRequestID }
 }
 
+/* ---------- Jackpots ---------- */
+const JACKPOTS = {
+  "sp-mega": { brand: "sportpesa", title: "SportPesa Mega Jackpot Pro", price: 499, size: 17 },
+  "sp-jp": { brand: "sportpesa", title: "SportPesa Jackpot", price: 300, size: 13 },
+  "mz": { brand: "mozzart", title: "Mozzart Weekly Jackpot", price: 299 },
+};
+const SP_FEED = "https://jackpot-offer-api.ke.sportpesa.com/api/jackpots/active";
+
+async function readJackpot(env, id) {
+  const raw = await env.UNLOCKS.get(`jackpot:${id}`);
+  return raw ? JSON.parse(raw) : { games: [], picks: [], prize: "", round: "" };
+}
+const jackpotReady = (j) => j.games.length > 0 && j.picks.length === j.games.length && (!j.close || Date.now() < j.close);
+
+// Finds every object holding a list of fixtures, whatever wraps it.
+function findRounds(node, out = []) {
+  if (!node || typeof node !== "object") return out;
+  if (Array.isArray(node.events) && node.events[0]?.competitorHome) out.push(node);
+  else for (const v of Object.values(node)) findRounds(v, out);
+  return out;
+}
+
+function withGames(old, games) {
+  const round = games.map((g) => `${g.h}-${g.a}`).join("|");
+  if (round === old.round) return { ...old, games };
+  return { ...old, games, round, picks: [] }; // new round: old picks no longer apply
+}
+
+async function syncSportPesa(env, force) {
+  if (!force && await env.UNLOCKS.get("jackpot-synced")) return "recent";
+  await env.UNLOCKS.put("jackpot-synced", "1", { expirationTtl: 1800 });
+  try {
+    const resp = await fetch(SP_FEED, { headers: { Accept: "application/json", "User-Agent": "Mozilla/5.0" } });
+    if (!resp.ok) return `SportPesa answered ${resp.status}`;
+    let found = 0;
+    for (const r of findRounds(await resp.json())) {
+      const id = Object.keys(JACKPOTS).find((k) => JACKPOTS[k].size === r.events.length);
+      if (!id) continue;
+      const games = r.events.map((e) => {
+        const when = Date.parse(e.date || e.kickoff || e.utcKickOffTime || "") || 0;
+        return { h: String(e.competitorHome), a: String(e.competitorAway), t: when };
+      });
+      const j = withGames(await readJackpot(env, id), games);
+      const times = games.map((g) => g.t).filter(Boolean);
+      if (times.length) j.close = Math.min(...times);
+      const prize = Object.entries(r).filter(([k, v]) => /amount|prize/i.test(k) && Number(v) > 0).map(([, v]) => Number(v));
+      if (prize.length) j.prize = `KSh ${Math.max(...prize).toLocaleString("en-KE")}`;
+      await env.UNLOCKS.put(`jackpot:${id}`, JSON.stringify(j));
+      found++;
+    }
+    return found ? `Synced ${found} SportPesa jackpot(s)` : "Feed format not recognised";
+  } catch (e) {
+    console.log("jackpot sync error", String(e));
+    return "Could not reach SportPesa";
+  }
+}
+
+async function handleJackpots(request, env) {
+  await syncSportPesa(env, false);
+  const out = [];
+  for (const [id, cfg] of Object.entries(JACKPOTS)) {
+    const j = await readJackpot(env, id);
+    out.push({ id, ...cfg, games: j.games, prize: j.prize, close: j.close || 0, ready: jackpotReady(j) });
+  }
+  return json({ jackpots: out });
+}
+
+async function handleJackpotPicks(url, env) {
+  const raw = await env.UNLOCKS.get(`jp-token:${url.searchParams.get("token") || ""}`);
+  if (!raw) return json({ error: "not_unlocked" }, 403);
+  const { id, round } = JSON.parse(raw);
+  const j = await readJackpot(env, id);
+  const snap = j.round === round && j.picks.length ? j : JSON.parse((await env.UNLOCKS.get(`jp-snap:${id}:${raw.length}:${await sha(round)}`)) || "null");
+  if (!snap) return json({ error: "not_unlocked" }, 403);
+  return json({ id, games: snap.games, picks: snap.picks });
+}
+
+async function sha(text) {
+  const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(d)].slice(0, 12).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function finalizeJackpot(env, pending, { phone, transactionCode } = {}) {
+  const token = randomToken();
+  const expiry = Date.now() + 14 * 86400000;
+  const finalPhone = phone || pending.phone;
+  const opts = { expirationTtl: 14 * 86400 };
+  await env.UNLOCKS.put(`jp-token:${token}`, JSON.stringify({ id: pending.slip_id, round: pending.round }), opts);
+  if (transactionCode) await env.UNLOCKS.put(`jp-code:${transactionCode.toUpperCase()}`, JSON.stringify({ token, phone: finalPhone }), opts);
+  await recordSale(env, pending.externalRef || token, transactionCode ? "w" : "p", { plan: "jackpot", item: JACKPOTS[pending.slip_id]?.title, name: pending.name || "", phone: finalPhone, ref: pending.ref || "", code: transactionCode || "" });
+  return { token, expiry };
+}
+
+// Restoring needs the phone AND the M-Pesa code, so a number alone is not enough.
+async function handleJackpotRestore(request, env) {
+  const body = await request.json().catch(() => ({}));
+  const phone = normalizePhone(body.phone);
+  if (!phone) return json({ error: "missing_phone" }, 400);
+  if (await tooMany(env, `jpr:${phone}`, 6, 900)) return json({ error: "too_many_attempts" }, 429);
+  const rec = JSON.parse((await env.UNLOCKS.get(`jp-code:${String(body.code || "").trim().toUpperCase()}`)) || "null");
+  if (!rec || normalizePhone(rec.phone) !== phone) return json({ error: "not_found" }, 404);
+  return json({ token: rec.token });
+}
+
+async function handleAdminJackpot(request, env) {
+  if (!isAdmin(request, env)) return json({ error: "unauthorized" }, 401);
+  const body = await request.json().catch(() => ({}));
+  if (body.sync) return json({ message: await syncSportPesa(env, true) });
+  if (!JACKPOTS[body.id]) return json({ error: "unknown_jackpot" }, 400);
+  let j = await readJackpot(env, body.id);
+  const lines = String(body.games || "").split("\n").map((l) => l.split(/\s+vs?\.?\s+/i)).filter((p) => p.length === 2);
+  if (lines.length) j = withGames(j, lines.map(([h, a], i) => ({ h: h.trim(), a: a.trim(), t: j.games[i]?.t || 0 })));
+  if (body.prize) j.prize = String(body.prize).trim();
+  if (body.close) j.close = Number(body.close);
+  const picks = String(body.picks || "").toUpperCase().match(/1X|X2|12|1|X|2/g) || [];
+  if (picks.length) {
+    if (picks.length !== j.games.length) return json({ error: `Need ${j.games.length} picks, got ${picks.length}` }, 400);
+    j.picks = picks;
+    const key = JSON.stringify({ id: body.id, round: j.round });
+    await env.UNLOCKS.put(`jp-snap:${body.id}:${key.length}:${await sha(j.round)}`, JSON.stringify({ games: j.games, picks }), { expirationTtl: 30 * 86400 });
+  }
+  await env.UNLOCKS.put(`jackpot:${body.id}`, JSON.stringify(j));
+  return json({ message: `Saved: ${j.games.length} games, ${j.picks.length} picks` });
+}
+
 async function handlePayheroInitiate(request, env) {
   let body;
   try {
@@ -1204,7 +1330,7 @@ async function handlePayheroInitiate(request, env) {
   const phone = normalizePhone(body.phone);
   if (!phone) return json({ error: "missing_phone" }, 400);
   const name = (body.name || "").trim() || null;
-  const kind = body.kind === "exclusive" ? "exclusive" : "subscription";
+  const kind = body.kind === "exclusive" ? "exclusive" : body.kind === "jackpot" ? "jackpot" : "subscription";
   const ref = (body.ref || "").trim().toUpperCase() || null; // agent referral code, if any
 
   if (!env.PAYHERO_AUTH_TOKEN || !env.PAYHERO_CHANNEL_ID) {
@@ -1225,6 +1351,17 @@ async function handlePayheroInitiate(request, env) {
     amount = EXCLUSIVE_PRICE;
     slipId = slip.slip_id;
     desc = "MoneyOdds Exclusive slip";
+  }
+
+  let round = null;
+  if (kind === "jackpot") {
+    const cfg = JACKPOTS[body.jackpot];
+    const j = cfg && await readJackpot(env, body.jackpot);
+    if (!j || !jackpotReady(j)) return json({ error: "jackpot_not_ready" }, 400);
+    amount = cfg.price;
+    slipId = body.jackpot;
+    round = j.round;
+    desc = cfg.title;
   }
 
   if (await tooMany(env, `stk:${phone}`, 3, 120)) return json({ error: "too_many_requests" }, 429);
@@ -1256,10 +1393,10 @@ async function handlePayheroInitiate(request, env) {
 
   await env.UNLOCKS.put(
     `payhero-pending:${externalRef}`,
-    JSON.stringify({ status: "pending", phone, name, kind, slip_id: slipId, amount, ref, externalRef, payheroRef: data?.reference || null }),
+    JSON.stringify({ status: "pending", phone, name, kind, slip_id: slipId, round, amount, ref, externalRef, payheroRef: data?.reference || null }),
     { expirationTtl: 86400 }
   );
-  await env.UNLOCKS.put(`pending-phone:${kind === "exclusive" ? "exc" : "sub"}:${phone}`, externalRef, { expirationTtl: 86400 });
+  await env.UNLOCKS.put(`pending-phone:${kind === "exclusive" ? "exc" : kind === "jackpot" ? "jp" : "sub"}:${phone}`, externalRef, { expirationTtl: 86400 });
 
   return json({ ok: true, externalReference: externalRef });
 }
@@ -1978,6 +2115,10 @@ export default {
       if (url.pathname === "/admin/agent-invite-delete" && request.method === "POST") return await handleAdminAgentInviteDelete(request, env);
       if (url.pathname === "/admin/agent-credit" && request.method === "POST") return await handleAdminAgentCredit(request, env);
       if (url.pathname === "/admin/agent-terminate" && request.method === "POST") return await handleAdminAgentTerminate(request, env);
+      if (url.pathname === "/jackpots") return await handleJackpots(request, env);
+      if (url.pathname === "/jackpot-picks") return await handleJackpotPicks(url, env);
+      if (url.pathname === "/jackpot-restore" && request.method === "POST") return await handleJackpotRestore(request, env);
+      if (url.pathname === "/admin/jackpot" && request.method === "POST") return await handleAdminJackpot(request, env);
       if (url.pathname === "/admin/sales") return await handleAdminSales(request, env);
       if (url.pathname === "/admin/agent-list") return await handleAdminAgentList(request, env);
       if (url.pathname === "/admin/agent-approve" && request.method === "POST") return await handleAdminAgentApprove(request, env);

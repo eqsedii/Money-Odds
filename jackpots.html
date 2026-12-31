@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jackpot Predictions | Money Odds</title>
+<style>:root{--bg:#0A0E14;--text:#E8EAED;--text-dim:#8B93A1;--line:#232b38;--gold:#F5A623;--cyan:#22d3ee}
+body{margin:0;background:var(--bg);color:var(--text);font:15px Inter,system-ui,sans-serif}main{max-width:620px;margin:auto;padding:16px}a{color:var(--gold)}
+button,input{font:inherit;border-radius:12px;padding:13px}button{border:0;cursor:pointer;font-weight:700}input{width:100%;box-sizing:border-box;background:#0f141d;color:var(--text);border:1px solid var(--line);margin-top:8px}
+.royal{display:block;width:100%;background:linear-gradient(110deg,#2746b8,#4169e1,#2746b8);color:#fff;margin:12px 0;font-size:17px}.gold{background:var(--gold);color:#1A1204;width:100%;margin-top:14px}
+.tabs{display:flex;gap:8px}.tabs button{flex:1;background:#141a24;color:var(--text)}.tabs .on{background:#4169e1}
+.prize{text-align:center;font-size:30px;font-weight:800;color:var(--gold);margin:16px 0 4px}.g{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.g b{color:var(--gold)}small{color:var(--text-dim)}
+.modal-overlay{position:fixed;inset:0;background:#000c;display:none;align-items:center;justify-content:center;padding:18px;z-index:200}.modal-overlay.open{display:flex}.modal-box{position:relative;background:#141a24;border-radius:18px;padding:22px;width:100%;max-width:360px}.modal-close{position:absolute;right:10px;top:8px;background:none;color:var(--text-dim);font-size:22px;padding:4px}</style></head>
+<body><script src="/shell.js?v=3"></script><script src="/payflow.js?v=2"></script>
+<main><a href="/">← Money Odds</a><h1>Jackpot Predictions</h1><div id="v">Loading…</div>
+<p><small>18+ only. Predictions are opinions, not guaranteed wins. Money Odds is not affiliated with SportPesa or Mozzart.</small></p></main>
+<div class="modal-overlay" id="m"><div class="modal-box"><button class="modal-close" aria-label="Close">×</button><h3 id="mt"></h3>
+<input id="nm" placeholder="Your name"><input id="ph" type="tel" placeholder="M-Pesa number 07…"><button class="gold" id="pay"></button>
+<input id="cd" placeholder="Already paid? Enter M-Pesa code"><button class="gold" id="res">Restore my picks</button><p id="msg"></p></div></div>
+<script>
+const API='https://money-odds-api.arphaxad98.workers.dev',$=id=>document.getElementById(id);
+let all=[],cur=null;
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e;};
+const store=id=>'mo_jp_'+id;
+const get=id=>{try{return localStorage.getItem(store(id));}catch(e){return null;}};
+function home(){const v=$('v');v.textContent='';[['sportpesa','SportPesa Jackpot Prediction'],['mozzart','Mozzart Jackpot Prediction']].forEach(([b,t])=>{const x=el('button',t,'royal');x.onclick=()=>open(all.find(j=>j.brand===b).id);v.appendChild(x);});}
+async function open(id){
+  cur=all.find(j=>j.id===id);const v=$('v');v.textContent='';
+  const back=el('button','← All jackpots');back.onclick=home;v.appendChild(back);
+  const same=all.filter(j=>j.brand===cur.brand);
+  if(same.length>1){const t=el('div','','tabs');t.style.marginTop='12px';same.forEach(j=>{const b=el('button',j.size===17?'Mega Jackpot Pro':'Jackpot',j.id===id?'on':'');b.onclick=()=>open(j.id);t.appendChild(b);});v.appendChild(t);}
+  v.appendChild(el('div',cur.prize||'Prize to be announced','prize'));v.appendChild(el('div',cur.title+' · grand prize','g'));
+  let games=cur.games,picks=null;const token=get(id);
+  if(token){try{const d=await (await fetch(API+'/jackpot-picks?token='+token)).json();if(d.picks){games=d.games;picks=d.picks;}}catch(e){}}
+  if(cur!==all.find(j=>j.id===id))return;
+  games.forEach((g,i)=>{const r=el('div','','g'),l=el('span',(i+1)+'. '+g.h+' vs '+g.a);if(g.t){l.appendChild(el('br'));l.appendChild(el('small',new Date(g.t).toLocaleString('en-GB',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})));}r.appendChild(l);r.appendChild(el('b',picks?picks[i]:'🔒'));v.appendChild(r);});
+  if(!games.length)v.appendChild(el('p','This week’s games are not up yet.'));
+  if(!picks){const b=el('button',cur.ready?'Unlock predictions — KSh '+cur.price:'Predictions coming soon','gold');b.disabled=!cur.ready;b.onclick=()=>{$('mt').textContent=cur.title;$('pay').textContent='Pay KSh '+cur.price;$('msg').textContent='';$('m').classList.add('open');};v.appendChild(b);
+    const r=el('button','Already paid? Restore');r.style.marginTop='8px';r.onclick=()=>{$('mt').textContent=cur.title;$('pay').textContent='Pay KSh '+cur.price;$('m').classList.add('open');};v.appendChild(r);}
+}
+function unlocked(id,token){try{localStorage.setItem(store(id),token);localStorage.removeItem('mo_jp_wait');}catch(e){}open(id);}
+function watch(ref,id,price){PayFlow.watch(API,ref,price,d=>unlocked(id,d.token),()=>{$('pay').disabled=false;});}
+async function post(path,body){const r=await fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});return r.json();}
+$('pay').onclick=async()=>{
+  if(!cur.ready||!$('ph').value.trim()){$('msg').textContent=cur.ready?'Enter your M-Pesa number.':'Predictions are not ready yet.';return;}
+  $('pay').disabled=true;let ref='';try{const a=JSON.parse(localStorage.getItem('moneyOddsAgentRef'));if(a&&Date.now()-a.at<30*86400000)ref=a.code;}catch(e){}
+  try{const d=await post('/payhero-initiate',{kind:'jackpot',jackpot:cur.id,phone:$('ph').value,name:$('nm').value,ref});if(!d.externalReference)throw 0;
+    try{localStorage.setItem('mo_jp_wait',cur.id);}catch(e){}watch(d.externalReference,cur.id,cur.price);}
+  catch(e){$('pay').disabled=false;$('msg').textContent='Could not send the prompt. Please try again.';}
+};
+$('res').onclick=async()=>{const d=await post('/jackpot-restore',{phone:$('ph').value,code:$('cd').value}).catch(()=>({}));if(d.token){$('m').classList.remove('open');unlocked(cur.id,d.token);}else $('msg').textContent='No match for that number and code.';};
+document.querySelector('.modal-close').onclick=()=>$('m').classList.remove('open');
+fetch(API+'/jackpots').then(r=>r.json()).then(d=>{all=d.jackpots;home();const p=PayFlow.pending(),id=localStorage.getItem('mo_jp_wait');if(p&&id){open(id);watch(p.ref,id,p.amount);}}).catch(()=>{$('v').textContent='Could not load jackpots. Please refresh.';});
+</script></body></html>
