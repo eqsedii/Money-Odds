@@ -1257,7 +1257,8 @@ async function handleJackpots(request, env) {
   const out = [];
   for (const [id, cfg] of Object.entries(JACKPOTS)) {
     const j = await readJackpot(env, id);
-    out.push({ id, ...cfg, games: j.games, prize: j.prize, close: j.close || 0, ready: jackpotReady(j) });
+    const live = j.games.length > 0 && j.picks.length === j.games.length && j.picks.every(Boolean);
+    out.push({ id, ...cfg, games: live ? j.games : [], prize: live ? j.prize : "", close: live ? j.close || 0 : 0, ready: jackpotReady(j) });
   }
   return json({ jackpots: out });
 }
@@ -1364,6 +1365,7 @@ async function handleAdminJackpot(request, env) {
     .map((g) => ({ h: String(g.h), a: String(g.a), l: String(g.l || ""), t: Number(g.t) || 0, o: g.o || [] }));
   if (!games.length) return json({ error: "No games to publish" }, 400);
   const picks = body.games.filter((g) => g.h && g.a).map((g) => (/^(1|X|2|1X|X2|12)$/.test(g.pick) ? g.pick : ""));
+  if (!picks.every(Boolean)) return json({ error: "Every game needs a pick before publishing" }, 400);
   j = withGames(j, games);
   j.picks = picks;
   j.manual = true;
