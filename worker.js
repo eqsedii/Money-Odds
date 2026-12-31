@@ -1206,7 +1206,7 @@ async function readJackpot(env, id) {
   const raw = await env.UNLOCKS.get(`jackpot:${id}`);
   return raw ? JSON.parse(raw) : { games: [], picks: [], prize: "", round: "" };
 }
-const jackpotReady = (j) => j.games.length > 0 && j.picks.length === j.games.length && (!j.close || Date.now() < j.close);
+const jackpotReady = (j) => j.games.length > 0 && j.picks.length === j.games.length && j.picks.every(Boolean) && (!j.close || Date.now() < j.close);
 
 // Finds every object holding a list of fixtures, whatever wraps it.
 function findRounds(node, out = []) {
@@ -1301,12 +1301,11 @@ async function handleAdminJackpotRead(request, env) {
   if (!isAdmin(request, env)) return json({ error: "unauthorized" }, 401);
   if (!env.GEMINI_API_KEY) return json({ error: "GEMINI_API_KEY not set on the worker" }, 500);
   const body = await request.json().catch(() => ({}));
-  if (!JACKPOTS[body.id]) return json({ error: "unknown_jackpot" }, 400);
   const parts = (Array.isArray(body.images) ? body.images : []).slice(0, 10)
     .map((img) => /^data:(image\/[a-z+]+);base64,(.+)$/i.exec(img || "")).filter(Boolean)
     .map((m) => ({ inline_data: { mime_type: m[1], data: m[2] } }));
   if (!parts.length) return json({ error: "no_valid_images" }, 400);
-  parts.push({ text: `Today is ${new Date().toISOString().slice(0, 10)}. These are screenshots of one bookmaker football jackpot, in order. Return JSON only: {"prize":"KSh 0","close":"YYYY-MM-DDTHH:MM","games":[{"home":"","away":"","kickoff":"YYYY-MM-DDTHH:MM"}]}. List every match once, in the jackpot's order. prize is the grand prize. close is the betting deadline if shown. Times are East Africa Time, dates are day/month. Use "" for anything not visible; never guess.` });
+  parts.push({ text: `These are screenshots of one football jackpot, in order. Today is ${new Date().toISOString().slice(0, 10)}. Return JSON only: {"prize":"KSh 0","games":[{"number":1,"home":"","away":"","league":"","kickoff":"YYYY-MM-DDTHH:MM","odds":["","",""],"pick":"","score":""}]}. Each match once (screenshots may overlap). odds are home, draw, away. pick is ONLY the outcome button visibly highlighted or selected: 1 (home), X (draw), 2 (away), or 1X, X2, 12 if two are highlighted; "" if none is. score is the final result like 2:1, "" if not shown. Times are East Africa Time, dates are day/month. Never guess.` });
   let data = null, last = "";
   for (const model of [GEMINI_MODEL, "gemini-3.5-flash-lite", "gemini-flash-latest"]) {
     const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
@@ -1319,35 +1318,56 @@ async function handleAdminJackpotRead(request, env) {
     try { data = JSON.parse(out.candidates[0].content.parts.map((p) => p.text || "").join("")); break; } catch (e) { last = "unreadable reply"; }
   }
   if (!data?.games?.length) return json({ error: `Could not read the screenshot (${last || "no games found"})` }, 502);
-  const time = (v) => Date.parse(`${v}:00+03:00`) || 0;
-  const games = data.games.filter((g) => g.home && g.away).map((g) => ({ h: String(g.home), a: String(g.away), t: time(g.kickoff) }));
-  const j = withGames(await readJackpot(env, body.id), games);
-  const starts = games.map((g) => g.t).filter(Boolean);
-  j.close = time(data.close) || (starts.length ? Math.min(...starts) : 0);
-  j.prize = String(data.prize || "");
-  await env.UNLOCKS.put(`jackpot:${body.id}`, JSON.stringify(j));
-  return json({ message: `Read ${games.length} games. Check them, add picks and Save.`, games: j.games, prize: j.prize, close: j.close });
+  const games = data.games.filter((g) => g.home && g.away).map((g) => ({
+    h: String(g.home), a: String(g.away), l: String(g.league || ""), t: Date.parse(`${g.kickoff}:00+03:00`) || 0,
+    o: Array.isArray(g.odds) ? g.odds.slice(0, 3).map(String) : [], pick: String(g.pick || "").toUpperCase(), score: String(g.score || ""),
+  }));
+  return json({ games, prize: String(data.prize || "") });
 }
+
+const sameTeam = (x, y) => String(x).toLowerCase().replace(/[^a-z0-9]/g, "") === String(y).toLowerCase().replace(/[^a-z0-9]/g, "");
+const isHit = (pick, score) => {
+  const m = /^(\d+)\s*[:\-]\s*(\d+)$/.exec(score || "");
+  if (!m) return null;
+  return pick.includes(+m[1] > +m[2] ? "1" : +m[1] < +m[2] ? "2" : "X");
+};
 
 async function handleAdminJackpot(request, env) {
   if (!isAdmin(request, env)) return json({ error: "unauthorized" }, 401);
   const body = await request.json().catch(() => ({}));
-  if (body.sync) return json({ message: await syncSportPesa(env, true) });
   if (!JACKPOTS[body.id]) return json({ error: "unknown_jackpot" }, 400);
   let j = await readJackpot(env, body.id);
-  const lines = String(body.games || "").split("\n").map((l) => l.split(/\s+vs?\.?\s+/i)).filter((p) => p.length === 2);
-  if (lines.length) j = withGames(j, lines.map(([h, a], i) => ({ h: h.trim(), a: a.trim(), t: j.games[i]?.t || 0 })));
-  if (body.prize) j.prize = String(body.prize).trim();
-  if (body.close) j.close = Number(body.close);
-  const picks = String(body.picks || "").toUpperCase().match(/1X|X2|12|1|X|2/g) || [];
-  if (picks.length) {
-    if (picks.length !== j.games.length) return json({ error: `Need ${j.games.length} picks, got ${picks.length}` }, 400);
-    j.picks = picks;
-    const key = JSON.stringify({ id: body.id, round: j.round });
-    await env.UNLOCKS.put(`jp-snap:${body.id}:${key.length}:${await sha(j.round)}`, JSON.stringify({ games: j.games, picks }), { expirationTtl: 30 * 86400 });
+  j.history = j.history || [];
+  if (body.load) return json({ jackpot: j });
+  const save = () => env.UNLOCKS.put(`jackpot:${body.id}`, JSON.stringify(j));
+
+  if (body.results) {
+    const found = (g) => body.results.find((r) => sameTeam(r.h, g.h) && sameTeam(r.a, g.a) && r.score);
+    const best = j.history.map((r) => [r.games.filter(found).length, r]).sort((a, b) => b[0] - a[0])[0];
+    if (!best || !best[0]) return json({ error: "These results do not match any published round" }, 400);
+    const round = best[1];
+    round.games.forEach((g) => { const r = found(g); if (r) g.score = r.score; });
+    await save();
+    return json({ message: `Results saved for ${best[0]} of ${round.games.length} games`, jackpot: j });
   }
-  await env.UNLOCKS.put(`jackpot:${body.id}`, JSON.stringify(j));
-  return json({ message: `Saved: ${j.games.length} games, ${j.picks.length} picks` });
+
+  const games = (Array.isArray(body.games) ? body.games : []).filter((g) => g.h && g.a)
+    .map((g) => ({ h: String(g.h), a: String(g.a), l: String(g.l || ""), t: Number(g.t) || 0, o: g.o || [] }));
+  if (!games.length) return json({ error: "No games to publish" }, 400);
+  const picks = body.games.filter((g) => g.h && g.a).map((g) => (/^(1|X|2|1X|X2|12)$/.test(g.pick) ? g.pick : ""));
+  j = withGames(j, games);
+  j.picks = picks;
+  j.prize = String(body.prize || "").trim();
+  const starts = games.map((g) => g.t).filter(Boolean);
+  j.close = Number(body.close) || (starts.length ? Math.min(...starts) : 0);
+  const complete = picks.every(Boolean);
+  if (complete) {
+    const key = JSON.stringify({ id: body.id, round: j.round });
+    await env.UNLOCKS.put(`jp-snap:${body.id}:${key.length}:${await sha(j.round)}`, JSON.stringify({ games, picks }), { expirationTtl: 30 * 86400 });
+    j.history = [{ round: j.round, at: Date.now(), games: games.map((g, i) => ({ h: g.h, a: g.a, pick: picks[i] })) }, ...j.history.filter((r) => r.round !== j.round)].slice(0, 12);
+  }
+  await save();
+  return json({ message: complete ? "Published. Customers can now buy." : "Saved as draft. Choose every pick to start selling.", jackpot: j });
 }
 
 async function handlePayheroInitiate(request, env) {

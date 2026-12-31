@@ -23,6 +23,10 @@ function show(ms,p){clearTimeout(timer);k.innerHTML='<div>'+layout(p||location.p
 function hide(){k.style.opacity=0;timer=setTimeout(function(){k.style.display='none';},350);}
 show(2000);
 document.addEventListener('DOMContentLoaded',function(){
+  var f=document.createElement('div');f.id='floats';
+  f.innerHTML=(/jackpots/.test(location.pathname)?'':'<a href="/jackpots" class="j">🏆 JACKPOTS</a>')+(/exclusive/.test(location.pathname)?'':'<a href="/exclusive" class="v">⭐ VIP GOLDEN SLIP</a>');
+  var st=document.createElement('style');st.textContent='.fab-exclusive{display:none!important}#floats{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:150;display:flex;flex-direction:column;align-items:flex-end;gap:10px}#floats a{padding:13px 18px;border-radius:40px;font:800 13px Inter,sans-serif;text-decoration:none;color:#fff;background-size:250% 100%;box-shadow:0 10px 24px #0008;animation:fl 2.8s ease-in-out infinite}#floats .j{background-image:linear-gradient(110deg,#2746b8 30%,#7d97ff 50%,#2746b8 70%);animation-delay:-1.4s}#floats .v{background-image:linear-gradient(110deg,#7c3aed 30%,#f5c542 50%,#7c3aed 70%)}@keyframes fl{0%{background-position:100% 0}50%{transform:translateY(-6px)}100%{background-position:-150% 0}}';
+  document.head.appendChild(st);document.body.appendChild(f);
   ['.nav-links','.footer-links'].forEach(function(q){var m=document.querySelector(q);if(m&&!m.querySelector('[href="/jackpots"]')){var a=document.createElement('a');a.href='/jackpots';a.textContent='Jackpots';m.appendChild(a);}if(m&&!m.querySelector('[href="/exclusive"]')){var v=document.createElement('a');v.href='/exclusive';v.textContent='VIP Golden Slip';m.appendChild(v);}});
 });
 var ref=(new URLSearchParams(location.search).get('ref')||'').trim().toUpperCase();
