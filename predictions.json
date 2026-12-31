@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:14:09.585175Z",
+  "generated_at": "2026-12-31T01:45:38.946170Z",
   "predictions": [
     {
       "id": 564798,
@@ -107,36 +107,6 @@
       "locked": true
     },
     {
-      "id": 560730,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Brighton & Hove Albion FC vs Manchester United FC",
-      "home_team": "Brighton & Hove Albion FC",
-      "away_team": "Manchester United FC",
-      "home_team_id": 397,
-      "away_team_id": 66,
-      "league": "Premier League",
-      "comp_code": "PL",
-      "kickoff": "2027-01-02T12:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 560735,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Brighton & Hove Albion FC vs AFC Bournemouth",
-      "home_team": "Brighton & Hove Albion FC",
-      "away_team": "AFC Bournemouth",
-      "home_team_id": 397,
-      "away_team_id": 1044,
-      "league": "Premier League",
-      "comp_code": "PL",
-      "kickoff": "2027-01-05T19:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
       "id": 562060,
       "sport": "Football",
       "icon": "\u26bd",
@@ -148,6 +118,21 @@
       "league": "Championship",
       "comp_code": "ELC",
       "kickoff": "2027-01-01T15:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 560730,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Brighton & Hove Albion FC vs Manchester United FC",
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "Manchester United FC",
+      "home_team_id": 397,
+      "away_team_id": 66,
+      "league": "Premier League",
+      "comp_code": "PL",
+      "kickoff": "2027-01-02T12:30:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -178,6 +163,21 @@
       "league": "Premier League",
       "comp_code": "PL",
       "kickoff": "2027-01-02T15:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 560735,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Brighton & Hove Albion FC vs AFC Bournemouth",
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "AFC Bournemouth",
+      "home_team_id": 397,
+      "away_team_id": 1044,
+      "league": "Premier League",
+      "comp_code": "PL",
+      "kickoff": "2027-01-05T19:30:00Z",
       "has_pick": true,
       "locked": true
     },
