@@ -1236,7 +1236,9 @@ async function syncSportPesa(env, force) {
         const when = Date.parse(e.date || e.kickoff || e.utcKickOffTime || "") || 0;
         return { h: String(e.competitorHome), a: String(e.competitorAway), t: when };
       });
-      const j = withGames(await readJackpot(env, id), games);
+      const old = await readJackpot(env, id);
+      if (old.manual && old.close > Date.now()) continue; // don't overwrite the specialist's slip
+      const j = withGames(old, games);
       const times = games.map((g) => g.t).filter(Boolean);
       if (times.length) j.close = Math.min(...times);
       const prize = Object.entries(r).filter(([k, v]) => /amount|prize/i.test(k) && Number(v) > 0).map(([, v]) => Number(v));
@@ -1341,6 +1343,13 @@ async function handleAdminJackpot(request, env) {
   if (body.load) return json({ jackpot: j });
   const save = () => env.UNLOCKS.put(`jackpot:${body.id}`, JSON.stringify(j));
 
+  if (body.remove) {
+    // Buyers keep their picks: the sold snapshot is stored separately.
+    j = { games: [], picks: [], prize: "", round: "", history: j.history.filter((r) => r.round !== j.round) };
+    await save();
+    return json({ message: "Jackpot slip deleted.", jackpot: j });
+  }
+
   if (body.results) {
     const found = (g) => body.results.find((r) => sameTeam(r.h, g.h) && sameTeam(r.a, g.a) && r.score);
     const best = j.history.map((r) => [r.games.filter(found).length, r]).sort((a, b) => b[0] - a[0])[0];
@@ -1357,6 +1366,7 @@ async function handleAdminJackpot(request, env) {
   const picks = body.games.filter((g) => g.h && g.a).map((g) => (/^(1|X|2|1X|X2|12)$/.test(g.pick) ? g.pick : ""));
   j = withGames(j, games);
   j.picks = picks;
+  j.manual = true;
   j.prize = String(body.prize || "").trim();
   const starts = games.map((g) => g.t).filter(Boolean);
   j.close = Number(body.close) || (starts.length ? Math.min(...starts) : 0);
@@ -2054,6 +2064,22 @@ async function expireInactiveAgents(env) {
   return count;
 }
 
+// Admin: take back commission credited by mistake.
+async function handleAdminAgentDebit(request, env) {
+  if (!isAdmin(request, env)) return json({ error: "unauthorized" }, 401);
+  const body = await request.json().catch(() => ({}));
+  const code = String(body.code || "").trim().toUpperCase();
+  const amount = Number(body.amount);
+  const agent = JSON.parse((await env.UNLOCKS.get(`agent:${code}`)) || "null");
+  if (!agent) return json({ error: "unknown_agent" }, 404);
+  if (!Number.isInteger(amount) || amount <= 0) return json({ error: "invalid_amount" }, 400);
+  if (amount > (agent.balance || 0)) return json({ error: `Balance is only Ksh ${agent.balance || 0}` }, 400);
+  agent.balance -= amount;
+  await env.UNLOCKS.put(`agent:${code}`, JSON.stringify(agent));
+  await env.UNLOCKS.put(`agent-txn:${code}:${Date.now()}`, JSON.stringify({ amount: -amount, phone: "Correction", date: Date.now(), source: "admin-debit" }));
+  return json({ ok: true, balance: agent.balance });
+}
+
 // Admin: manually credit a commission that was missed (e.g. a payment made
 // before the referral code was being passed through).
 async function handleAdminAgentCredit(request, env) {
@@ -2165,6 +2191,7 @@ export default {
       if (url.pathname === "/admin/agent-invite-list") return await handleAdminAgentInviteList(request, env);
       if (url.pathname === "/admin/agent-invite-delete" && request.method === "POST") return await handleAdminAgentInviteDelete(request, env);
       if (url.pathname === "/admin/agent-credit" && request.method === "POST") return await handleAdminAgentCredit(request, env);
+      if (url.pathname === "/admin/agent-debit" && request.method === "POST") return await handleAdminAgentDebit(request, env);
       if (url.pathname === "/admin/agent-terminate" && request.method === "POST") return await handleAdminAgentTerminate(request, env);
       if (url.pathname === "/jackpots") return await handleJackpots(request, env);
       if (url.pathname === "/jackpot-picks") return await handleJackpotPicks(url, env);
