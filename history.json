@@ -1,6 +1,66 @@
 {
-  "total_analyzed_since_start": 1950,
+  "total_analyzed_since_start": 1965,
   "history": [
+    {
+      "date": "2026-12-17",
+      "id": "bb-21718397",
+      "sport": "Basketball",
+      "match": "Charlotte Hornets vs San Antonio Spurs",
+      "league": "NBA",
+      "pick": "San Antonio Spurs Win",
+      "result": "win",
+      "final_score": "93-115"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "bb-21718398",
+      "sport": "Basketball",
+      "match": "Atlanta Hawks vs Milwaukee Bucks",
+      "league": "NBA",
+      "pick": "Atlanta Hawks Win",
+      "result": "win",
+      "final_score": "128-111"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "bb-21718399",
+      "sport": "Basketball",
+      "match": "Cleveland Cavaliers vs LA Clippers",
+      "league": "NBA",
+      "pick": "Cleveland Cavaliers Win",
+      "result": "win",
+      "final_score": "135-123"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "bb-21718400",
+      "sport": "Basketball",
+      "match": "Indiana Pacers vs Orlando Magic",
+      "league": "NBA",
+      "pick": "Over 224.4 Points",
+      "result": "win",
+      "final_score": "110-135"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "bb-21718401",
+      "sport": "Basketball",
+      "match": "Minnesota Timberwolves vs Denver Nuggets",
+      "league": "NBA",
+      "pick": "Minnesota Timberwolves Win",
+      "result": "loss",
+      "final_score": "114-123"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "bb-21718402",
+      "sport": "Basketball",
+      "match": "Sacramento Kings vs Brooklyn Nets",
+      "league": "NBA",
+      "pick": "Over 227.1 Points",
+      "result": "win",
+      "final_score": "105-129"
+    },
     {
       "date": "2026-12-16",
       "id": 560712,
@@ -4936,66 +4996,6 @@
       "id": 560663,
       "sport": "Football",
       "match": "Liverpool FC vs Sunderland AFC",
-      "league": "Premier League",
-      "pick": "Under 2.5 Goals",
-      "result": "loss",
-      "final_score": "2-1"
-    },
-    {
-      "date": "2026-11-18",
-      "id": 560664,
-      "sport": "Football",
-      "match": "Hull City AFC vs Nottingham Forest FC",
-      "league": "Premier League",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "1-1"
-    },
-    {
-      "date": "2026-11-18",
-      "id": 560665,
-      "sport": "Football",
-      "match": "Chelsea FC vs Crystal Palace FC",
-      "league": "Premier League",
-      "pick": "Chelsea FC Win",
-      "result": "win",
-      "final_score": "2-1"
-    },
-    {
-      "date": "2026-11-18",
-      "id": 560669,
-      "sport": "Football",
-      "match": "Manchester City FC vs Leeds United FC",
-      "league": "Premier League",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "2-0"
-    },
-    {
-      "date": "2026-11-18",
-      "id": 560666,
-      "sport": "Football",
-      "match": "Aston Villa FC vs Everton FC",
-      "league": "Premier League",
-      "pick": "Under 2.5 Goals",
-      "result": "loss",
-      "final_score": "2-1"
-    },
-    {
-      "date": "2026-11-18",
-      "id": 560667,
-      "sport": "Football",
-      "match": "Brentford FC vs Arsenal FC",
-      "league": "Premier League",
-      "pick": "Under 2.5 Goals",
-      "result": "win",
-      "final_score": "1-1"
-    },
-    {
-      "date": "2026-11-18",
-      "id": 560670,
-      "sport": "Football",
-      "match": "Newcastle United FC vs Manchester United FC",
       "league": "Premier League",
       "pick": "Under 2.5 Goals",
       "result": "loss",
