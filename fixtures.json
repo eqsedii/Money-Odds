@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:43:32.495219Z",
+  "generated_at": "2027-01-01T19:29:01.403681Z",
   "fixtures": [
     {
       "id": "bb-21718407",
@@ -82,21 +82,6 @@
       "away_team_id": 2,
       "league": "NBA",
       "kickoff": "2027-01-01",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 562059,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Millwall FC vs Wolverhampton Wanderers FC",
-      "home_team": "Millwall FC",
-      "away_team": "Wolverhampton Wanderers FC",
-      "home_team_id": 384,
-      "away_team_id": 76,
-      "league": "Championship",
-      "comp_code": "ELC",
-      "kickoff": "2027-01-01T12:30:00Z",
       "has_pick": true,
       "locked": true
     },
