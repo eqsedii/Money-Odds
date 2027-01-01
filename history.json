@@ -62,6 +62,36 @@
       "final_score": "105-129"
     },
     {
+      "date": "2026-12-17",
+      "id": "bb-21718403",
+      "sport": "Basketball",
+      "match": "New Orleans Pelicans vs Los Angeles Lakers",
+      "league": "NBA",
+      "pick": "Los Angeles Lakers Win",
+      "result": "win",
+      "final_score": "111-116"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "bb-21718404",
+      "sport": "Basketball",
+      "match": "Oklahoma City Thunder vs Miami Heat",
+      "league": "NBA",
+      "pick": "Oklahoma City Thunder Win",
+      "result": "win",
+      "final_score": "114-109"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "bb-21718406",
+      "sport": "Basketball",
+      "match": "Phoenix Suns vs New York Knicks",
+      "league": "NBA",
+      "pick": "Over 222.6 Points",
+      "result": "win",
+      "final_score": "121-102"
+    },
+    {
       "date": "2026-12-16",
       "id": 560712,
       "sport": "Football",
@@ -4970,36 +5000,6 @@
       "pick": "Under 2.5 Goals",
       "result": "win",
       "final_score": "1-1"
-    },
-    {
-      "date": "2026-11-19",
-      "id": "bb-21718248",
-      "sport": "Basketball",
-      "match": "Portland Trail Blazers vs Utah Jazz",
-      "league": "NBA",
-      "pick": "Portland Trail Blazers Win",
-      "result": "win",
-      "final_score": "118-109"
-    },
-    {
-      "date": "2026-11-18",
-      "id": 564855,
-      "sport": "Football",
-      "match": "Real Sociedad de F\u00fatbol vs Real Madrid CF",
-      "league": "Primera Division",
-      "pick": "Real Madrid CF Win",
-      "result": "win",
-      "final_score": "0-4"
-    },
-    {
-      "date": "2026-11-18",
-      "id": 560663,
-      "sport": "Football",
-      "match": "Liverpool FC vs Sunderland AFC",
-      "league": "Premier League",
-      "pick": "Under 2.5 Goals",
-      "result": "loss",
-      "final_score": "2-1"
     }
   ]
 }
