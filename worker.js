@@ -1200,6 +1200,7 @@ const JACKPOTS = {
   "sp-jp": { brand: "sportpesa", title: "SportPesa Jackpot", price: 300, size: 13 },
   "mz": { brand: "mozzart", title: "Mozzart Weekly Jackpot", price: 299 },
 };
+const BUNDLE = { id: "sp-both", ids: ["sp-mega", "sp-jp"], price: 700, title: "Both SportPesa Jackpots" };
 const SP_FEED = "https://jackpot-offer-api.ke.sportpesa.com/api/jackpots/active";
 
 async function readJackpot(env, id) {
@@ -1266,9 +1267,12 @@ async function handleJackpots(request, env) {
 async function handleJackpotPicks(url, env) {
   const raw = await env.UNLOCKS.get(`jp-token:${url.searchParams.get("token") || ""}`);
   if (!raw) return json({ error: "not_unlocked" }, 403);
-  const { id, round } = JSON.parse(raw);
+  const rec = JSON.parse(raw);
+  const id = rec.rounds ? url.searchParams.get("id") : rec.id;
+  const round = rec.rounds ? rec.rounds[id] : rec.round;
+  if (!round) return json({ error: "not_unlocked" }, 403);
   const j = await readJackpot(env, id);
-  const snap = j.round === round && j.picks.length ? j : JSON.parse((await env.UNLOCKS.get(`jp-snap:${id}:${raw.length}:${await sha(round)}`)) || "null");
+  const snap = j.round === round && j.picks.length ? j : JSON.parse((await env.UNLOCKS.get(`jp-snap:${id}:${JSON.stringify({ id, round }).length}:${await sha(round)}`)) || "null");
   if (!snap) return json({ error: "not_unlocked" }, 403);
   return json({ id, games: snap.games, picks: snap.picks });
 }
@@ -1283,9 +1287,9 @@ async function finalizeJackpot(env, pending, { phone, transactionCode } = {}) {
   const expiry = Date.now() + 14 * 86400000;
   const finalPhone = phone || pending.phone;
   const opts = { expirationTtl: 14 * 86400 };
-  await env.UNLOCKS.put(`jp-token:${token}`, JSON.stringify({ id: pending.slip_id, round: pending.round }), opts);
-  if (transactionCode) await env.UNLOCKS.put(`jp-code:${transactionCode.toUpperCase()}`, JSON.stringify({ token, phone: finalPhone }), opts);
-  await recordSale(env, pending.externalRef || token, transactionCode ? "w" : "p", { plan: "jackpot", item: JACKPOTS[pending.slip_id]?.title, name: pending.name || "", phone: finalPhone, ref: pending.ref || "", code: transactionCode || "" });
+  await env.UNLOCKS.put(`jp-token:${token}`, JSON.stringify(pending.slip_id === BUNDLE.id ? { rounds: pending.round } : { id: pending.slip_id, round: pending.round }), opts);
+  if (transactionCode) await env.UNLOCKS.put(`jp-code:${transactionCode.toUpperCase()}`, JSON.stringify({ token, phone: finalPhone, id: pending.slip_id }), opts);
+  await recordSale(env, pending.externalRef || token, transactionCode ? "w" : "p", { plan: "jackpot", item: pending.slip_id === BUNDLE.id ? BUNDLE.title : JACKPOTS[pending.slip_id]?.title, name: pending.name || "", phone: finalPhone, ref: pending.ref || "", code: transactionCode || "" });
   return { token, expiry };
 }
 
@@ -1297,7 +1301,7 @@ async function handleJackpotRestore(request, env) {
   if (await tooMany(env, `jpr:${phone}`, 6, 900)) return json({ error: "too_many_attempts" }, 429);
   const rec = JSON.parse((await env.UNLOCKS.get(`jp-code:${String(body.code || "").trim().toUpperCase()}`)) || "null");
   if (!rec || normalizePhone(rec.phone) !== phone) return json({ error: "not_found" }, 404);
-  return json({ token: rec.token });
+  return json({ token: rec.token, id: rec.id });
 }
 
 async function handleAdminJackpotRead(request, env) {
@@ -1417,7 +1421,17 @@ async function handlePayheroInitiate(request, env) {
   }
 
   let round = null;
-  if (kind === "jackpot") {
+  if (kind === "jackpot" && body.jackpot === BUNDLE.id) {
+    round = {};
+    for (const id of BUNDLE.ids) {
+      const j = await readJackpot(env, id);
+      if (!jackpotReady(j)) return json({ error: "jackpot_not_ready" }, 400);
+      round[id] = j.round;
+    }
+    amount = BUNDLE.price;
+    slipId = BUNDLE.id;
+    desc = BUNDLE.title;
+  } else if (kind === "jackpot") {
     const cfg = JACKPOTS[body.jackpot];
     const j = cfg && await readJackpot(env, body.jackpot);
     if (!j || !jackpotReady(j)) return json({ error: "jackpot_not_ready" }, 400);
