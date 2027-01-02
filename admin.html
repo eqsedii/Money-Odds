@@ -68,6 +68,26 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan);}
 .leg-grade-row select{width:110px;margin-bottom:0;}
 .note{font-size:12px;color:var(--text-dim);margin-top:4px;}
 </style>
+<style>
+h2{color:#c4a8ff;font-family:Georgia,serif;letter-spacing:.3px;border-bottom:2px solid #8b5cf6;padding-bottom:8px;margin-bottom:14px}
+.sec{border:1px solid #8b5cf655;border-radius:12px;padding:0 12px;margin:14px 0}
+.sec[open]{padding-bottom:12px}
+.sec>summary{cursor:pointer;color:#c4a8ff;font:700 17px Georgia,serif;padding:12px 0}
+.sec[open]>summary{border-bottom:1px solid #8b5cf655;margin-bottom:10px}
+.round{border-left:3px solid #8b5cf6;padding:0 0 0 10px;margin:10px 0}
+.round>summary{cursor:pointer;font-weight:700;padding:8px 0}
+.slip{width:100%;border-collapse:collapse;font-size:13px;line-height:1.35}
+.slip th{color:#c4a8ff;text-align:left}
+.slip th,.slip td{padding:7px 4px;border-bottom:1px solid #ffffff1a;vertical-align:top}
+.slip td:nth-child(n+3){white-space:nowrap;font-weight:700}
+.danger{color:#ff7b7b!important}
+button.busy{opacity:.6;pointer-events:none}
+button.busy::after{content:"";display:inline-block;width:12px;height:12px;margin-left:8px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#toast:empty{display:none}
+#toast{position:fixed;left:12px;right:12px;bottom:110px;z-index:9999;max-width:520px;margin:auto;padding:12px 16px;border-radius:12px;font-weight:700;color:#fff;background:#5b3fb0;box-shadow:0 8px 24px #0009}
+#toast.ok{background:#17703f}#toast.bad{background:#a52a2a}
+</style>
 </head>
 <body>
 
@@ -247,6 +267,16 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan);}
 <button data-f="expired" onclick="setAdFilter('expired')">Expired</button>
 </div>
 <div id="adList" class="note">Loading…</div>
+</div>
+
+<div class="card">
+<h2>Jackpot unlock</h2>
+<label for="juJp">Jackpot paid for</label>
+<select id="juJp"><option value="sp-mega">SportPesa Mega</option><option value="sp-jp">SportPesa Jackpot</option><option value="sp-both">Both SportPesa (700)</option><option value="mz">Mozzart</option></select>
+<label for="juPhone">Number used to pay</label>
+<input type="tel" id="juPhone" placeholder="0712345678">
+<div class="btn-row"><button class="btn btn-gold" onclick="jackpotUnlock()">Unlock jackpot</button></div>
+<div class="status-msg" id="juStatus"></div>
 </div>
 
 <div class="card">
@@ -1040,6 +1070,17 @@ async function creditAgent(){
   } catch(e){ setStatus("creditStatus", false, "Request failed: " + e.message); }
 }
 
+async function jackpotUnlock(){
+  const jackpot = document.getElementById("juJp").value, phone = document.getElementById("juPhone").value.trim();
+  if(!phone){ toast(false, "Enter the number used to pay."); return; }
+  if(!confirm(`Confirmed the M-Pesa payment from ${phone}? Unlock now?`)) return;
+  try {
+    const res = await fetch(`${WORKER_BASE}/admin/jackpot-unlock`, { method: "POST", headers: adminHeaders(), body: JSON.stringify({ jackpot, phone }) });
+    const data = await res.json();
+    setStatus("juStatus", !!data.ok, data.message || data.error);
+  } catch(e){ setStatus("juStatus", false, "Request failed: " + e.message); }
+}
+
 async function debitAgent(){
   const code = document.getElementById("debitCode").value.trim().toUpperCase();
   const amount = Number(document.getElementById("debitAmount").value);
@@ -1436,6 +1477,6 @@ loadAds();
 </script>
 
 <script src="/effects.js?v=7" defer></script>
-<script src="/admin-ui.js?v=9"></script>
+<script src="/admin-ui.js?v=10"></script>
 </body>
 </html>

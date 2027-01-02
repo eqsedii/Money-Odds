@@ -555,6 +555,12 @@ async function handleAdminAdsUpdate(request, env) {
   const idx = ads.findIndex((a) => a.id === body.id);
   if (idx === -1) return json({ error: "not_found" }, 404);
 
+  if (body.dropRound) {
+    j.history = j.history.filter((r) => r.round !== body.dropRound);
+    await save();
+    return json({ message: "Results deleted.", jackpot: j });
+  }
+
   if (body.remove) {
     const gone = ads[idx];
     if (gone.has_video) await env.UNLOCKS.delete(`ad-media:${gone.id}`);
@@ -1300,8 +1306,32 @@ async function handleJackpotRestore(request, env) {
   if (!phone) return json({ error: "missing_phone" }, 400);
   if (await tooMany(env, `jpr:${phone}`, 6, 900)) return json({ error: "too_many_attempts" }, 429);
   const rec = JSON.parse((await env.UNLOCKS.get(`jp-code:${String(body.code || "").trim().toUpperCase()}`)) || "null");
-  if (!rec || normalizePhone(rec.phone) !== phone) return json({ error: "not_found" }, 404);
+  if (!rec || normalizePhone(rec.phone) !== phone) {
+    // One-time unlock opened by the admin for this number.
+    const grant = JSON.parse((await env.UNLOCKS.get(`jp-grant:${phone}`)) || "null");
+    if (!grant) return json({ error: "not_found" }, 404);
+    await env.UNLOCKS.delete(`jp-grant:${phone}`);
+    return json(grant);
+  }
   return json({ token: rec.token, id: rec.id });
+}
+
+async function handleAdminJackpotUnlock(request, env) {
+  if (!isAdmin(request, env)) return json({ error: "unauthorized" }, 401);
+  const body = await request.json().catch(() => ({}));
+  const phone = normalizePhone(body.phone);
+  if (!phone) return json({ error: "That phone number is not valid" }, 400);
+  const ids = body.jackpot === BUNDLE.id ? BUNDLE.ids : [body.jackpot];
+  const rounds = {};
+  for (const id of ids) {
+    const j = JACKPOTS[id] && await readJackpot(env, id);
+    if (!j || !j.games.length || j.picks.length !== j.games.length || !j.picks.every(Boolean)) return json({ error: "That jackpot is not published" }, 400);
+    rounds[id] = j.round;
+  }
+  const round = body.jackpot === BUNDLE.id ? rounds : rounds[body.jackpot];
+  const { token } = await finalizeJackpot(env, { slip_id: body.jackpot, round, phone, name: "Admin unlock" });
+  await env.UNLOCKS.put(`jp-grant:${phone}`, JSON.stringify({ token, id: body.jackpot }), { expirationTtl: 172800 });
+  return json({ ok: true, message: "Unlocked. Customer taps Already paid? Restore and enters this number (valid 48 hours, once)." });
 }
 
 async function handleAdminJackpotRead(request, env) {
@@ -2211,6 +2241,7 @@ export default {
       if (url.pathname === "/admin/agent-terminate" && request.method === "POST") return await handleAdminAgentTerminate(request, env);
       if (url.pathname === "/jackpots") return await handleJackpots(request, env);
       if (url.pathname === "/jackpot-picks") return await handleJackpotPicks(url, env);
+      if (url.pathname === "/admin/jackpot-unlock" && request.method === "POST") return await handleAdminJackpotUnlock(request, env);
       if (url.pathname === "/jackpot-restore" && request.method === "POST") return await handleJackpotRestore(request, env);
       if (url.pathname === "/admin/jackpot" && request.method === "POST") return await handleAdminJackpot(request, env);
       if (url.pathname === "/admin/jackpot-read" && request.method === "POST") return await handleAdminJackpotRead(request, env);
