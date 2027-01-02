@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:29:01.420295Z",
+  "generated_at": "2027-01-02T02:00:58.590432Z",
   "predictions": [
     {
       "id": 564798,
@@ -47,6 +47,21 @@
       "locked": true
     },
     {
+      "id": 564827,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Club Atl\u00e9tico de Madrid vs Real Sociedad de F\u00fatbol",
+      "home_team": "Club Atl\u00e9tico de Madrid",
+      "away_team": "Real Sociedad de F\u00fatbol",
+      "home_team_id": 78,
+      "away_team_id": 92,
+      "league": "Primera Division",
+      "comp_code": "PD",
+      "kickoff": "2027-01-16T15:15:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
       "id": 558471,
       "sport": "Football",
       "icon": "\u26bd",
@@ -73,6 +88,21 @@
       "league": "Primera Division",
       "comp_code": "PD",
       "kickoff": "2027-01-09T13:00:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 564818,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "M\u00e1laga CF vs Real Madrid CF",
+      "home_team": "M\u00e1laga CF",
+      "away_team": "Real Madrid CF",
+      "home_team_id": 84,
+      "away_team_id": 86,
+      "league": "Primera Division",
+      "comp_code": "PD",
+      "kickoff": "2027-01-16T20:00:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -107,17 +137,17 @@
       "locked": true
     },
     {
-      "id": 562060,
+      "id": 564810,
       "sport": "Football",
       "icon": "\u26bd",
-      "match": "Bristol City FC vs West Ham United FC",
-      "home_team": "Bristol City FC",
-      "away_team": "West Ham United FC",
-      "home_team_id": 387,
-      "away_team_id": 563,
-      "league": "Championship",
-      "comp_code": "ELC",
-      "kickoff": "2027-01-01T15:00:00Z",
+      "match": "Real Madrid CF vs Levante UD",
+      "home_team": "Real Madrid CF",
+      "away_team": "Levante UD",
+      "home_team_id": 86,
+      "away_team_id": 88,
+      "league": "Primera Division",
+      "comp_code": "PD",
+      "kickoff": "2027-01-09T20:00:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -133,21 +163,6 @@
       "league": "Premier League",
       "comp_code": "PL",
       "kickoff": "2027-01-02T12:30:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 564810,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Real Madrid CF vs Levante UD",
-      "home_team": "Real Madrid CF",
-      "away_team": "Levante UD",
-      "home_team_id": 86,
-      "away_team_id": 88,
-      "league": "Primera Division",
-      "comp_code": "PD",
-      "kickoff": "2027-01-09T20:00:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -178,6 +193,36 @@
       "league": "Premier League",
       "comp_code": "PL",
       "kickoff": "2027-01-05T19:30:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 559584,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Angers SCO vs Paris Saint-Germain FC",
+      "home_team": "Angers SCO",
+      "away_team": "Paris Saint-Germain FC",
+      "home_team_id": 532,
+      "away_team_id": 524,
+      "league": "Ligue 1",
+      "comp_code": "FL1",
+      "kickoff": "2027-01-16T16:15:00Z",
+      "has_pick": true,
+      "locked": true
+    },
+    {
+      "id": 559579,
+      "sport": "Football",
+      "icon": "\u26bd",
+      "match": "Stade Rennais FC 1901 vs Racing Club de Lens",
+      "home_team": "Stade Rennais FC 1901",
+      "away_team": "Racing Club de Lens",
+      "home_team_id": 529,
+      "away_team_id": 546,
+      "league": "Ligue 1",
+      "comp_code": "FL1",
+      "kickoff": "2027-01-16T19:45:00Z",
       "has_pick": true,
       "locked": true
     },
@@ -255,51 +300,6 @@
       "kickoff": "2027-01-15T17:30:00Z",
       "has_pick": true,
       "locked": true
-    },
-    {
-      "id": 558478,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "ACF Fiorentina vs SS Lazio",
-      "home_team": "ACF Fiorentina",
-      "away_team": "SS Lazio",
-      "home_team_id": 99,
-      "away_team_id": 110,
-      "league": "Serie A",
-      "comp_code": "SA",
-      "kickoff": "2027-01-02T14:00:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 559588,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "ES Troyes AC vs Stade Rennais FC 1901",
-      "home_team": "ES Troyes AC",
-      "away_team": "Stade Rennais FC 1901",
-      "home_team_id": 531,
-      "away_team_id": 529,
-      "league": "Ligue 1",
-      "comp_code": "FL1",
-      "kickoff": "2027-01-02T20:00:00Z",
-      "has_pick": true,
-      "locked": true
-    },
-    {
-      "id": 560740,
-      "sport": "Football",
-      "icon": "\u26bd",
-      "match": "Crystal Palace FC vs Chelsea FC",
-      "home_team": "Crystal Palace FC",
-      "away_team": "Chelsea FC",
-      "home_team_id": 354,
-      "away_team_id": 61,
-      "league": "Premier League",
-      "comp_code": "PL",
-      "kickoff": "2027-01-06T19:30:00Z",
-      "has_pick": true,
-      "locked": true
     }
   ],
   "multi_bets": [
@@ -332,16 +332,16 @@
           "meta": "Serie A"
         },
         {
+          "id": 564827,
+          "icon": "\u26bd",
+          "match": "Club Atl\u00e9tico de Madrid vs Real Sociedad de F\u00fatbol",
+          "meta": "Primera Division"
+        },
+        {
           "id": 558471,
           "icon": "\u26bd",
           "match": "AS Roma vs Frosinone Calcio",
           "meta": "Serie A"
-        },
-        {
-          "id": 564813,
-          "icon": "\u26bd",
-          "match": "Club Atl\u00e9tico de Madrid vs Real Racing Club de Santander",
-          "meta": "Primera Division"
         }
       ]
     }
